@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html data-src-ver="23226890" lang="zh-CN" data-inspector-id="html:23226890:0">
+<head data-inspector-id="html:23226890:1"><base href="/app/app_17jz8dmmk3t/"><script src="https://lf3-short.ibytedapm.com/slardar/fe/sdk-web/browser.cn.js" crossorigin="anonymous"></script><script>if(window.Slardar){Slardar("context.merge",{app_id:"app_17jz8dmmk3t",user_id:"",tenant_id:"5907354914",app_type:"9",arch_type:"4"});Slardar("init",{bid:"flow_web",env:"cn-release-production-samantha"});Slardar("start")}</script><script>(function(e,t){e.LogAnalyticsObject=t;if(!e[t]){function c(){c.q.push(arguments)}c.q=[];e[t]=c}e[t].l=+new Date})(window,"collectEvent");var s=document.createElement("script");s.src="https://lf3-cdn-tos.bytescm.com/obj/static/log-sdk/collect/5.1/collect.js";s.crossOrigin="anonymous";s.async=true;s.onerror=function(){console.warn("Failed to load Tea script")};document.head.appendChild(s)</script><script>window.appId="app_17jz8dmmk3t";window.userId="";window.tenantId="5907354914";window.csrfToken="6ee9935aee90d84735f61c62e9cd15be6e22f1e021e6d9af05c191c74998892f";window.appEnv="runtime";window.__teaChannelDomain__="https://mcs-bd.feishu.cn";window.__miaodaCommentIframeOrigin__="https://comment.doubao.link";globalThis.CLIENT_BASE_PATH="/app/app_17jz8dmmk3t";globalThis.ENVIRONMENT="online"</script><script>"use strict";var MiaodaRuntime=(()=>{var Ne=Object.create;var M=Object.defineProperty;var Fe=Object.getOwnPropertyDescriptor;var He=Object.getOwnPropertyNames;var xe=Object.getPrototypeOf,Oe=Object.prototype.hasOwnProperty;var D=(t,e)=>()=>(e||t((e={exports:{}}).exports,e),e.exports),G=(t,e)=>{for(var o in e)M(t,o,{get:e[o],enumerable:!0})},Q=(t,e,o,h)=>{if(e&&typeof e=="object"||typeof e=="function")for(let l of He(e))!Oe.call(t,l)&&l!==o&&M(t,l,{get:()=>e[l],enumerable:!(h=Fe(e,l))||h.enumerable});return t};var Z=(t,e,o)=>(o=t!=null?Ne(xe(t)):{},Q(e||!t||!t.__esModule?M(o,"default",{value:t,enumerable:!0}):o,t)),De=t=>Q(M({},"__esModule",{value:!0}),t);var ee=D((Y,B)=>{"use strict";(function(t){"use strict";function e(n,m){var r=(n&65535)+(m&65535),I=(n>>16)+(m>>16)+(r>>16);return I<<16|r&65535}function o(n,m){return n<<m|n>>>32-m}function h(n,m,r,I,k,S){return e(o(e(e(m,n),e(I,S)),k),r)}function l(n,m,r,I,k,S,E){return h(m&r|~m&I,n,m,k,S,E)}function p(n,m,r,I,k,S,E){return h(m&I|r&~I,n,m,k,S,E)}function f(n,m,r,I,k,S,E){return h(m^r^I,n,m,k,S,E)}function g(n,m,r,I,k,S,E){return h(r^(m|~I),n,m,k,S,E)}function v(n,m){n[m>>5]|=128<<m%32,n[(m+64>>>9<<4)+14]=m;var r,I,k,S,E,c=1732584193,s=-271733879,d=-1732584194,a=271733878;for(r=0;r<n.length;r+=16)I=c,k=s,S=d,E=a,c=l(c,s,d,a,n[r],7,-680876936),a=l(a,c,s,d,n[r+1],12,-389564586),d=l(d,a,c,s,n[r+2],17,606105819),s=l(s,d,a,c,n[r+3],22,-1044525330),c=l(c,s,d,a,n[r+4],7,-176418897),a=l(a,c,s,d,n[r+5],12,1200080426),d=l(d,a,c,s,n[r+6],17,-1473231341),s=l(s,d,a,c,n[r+7],22,-45705983),c=l(c,s,d,a,n[r+8],7,1770035416),a=l(a,c,s,d,n[r+9],12,-1958414417),d=l(d,a,c,s,n[r+10],17,-42063),s=l(s,d,a,c,n[r+11],22,-1990404162),c=l(c,s,d,a,n[r+12],7,1804603682),a=l(a,c,s,d,n[r+13],12,-40341101),d=l(d,a,c,s,n[r+14],17,-1502002290),s=l(s,d,a,c,n[r+15],22,1236535329),c=p(c,s,d,a,n[r+1],5,-165796510),a=p(a,c,s,d,n[r+6],9,-1069501632),d=p(d,a,c,s,n[r+11],14,643717713),s=p(s,d,a,c,n[r],20,-373897302),c=p(c,s,d,a,n[r+5],5,-701558691),a=p(a,c,s,d,n[r+10],9,38016083),d=p(d,a,c,s,n[r+15],14,-660478335),s=p(s,d,a,c,n[r+4],20,-405537848),c=p(c,s,d,a,n[r+9],5,568446438),a=p(a,c,s,d,n[r+14],9,-1019803690),d=p(d,a,c,s,n[r+3],14,-187363961),s=p(s,d,a,c,n[r+8],20,1163531501),c=p(c,s,d,a,n[r+13],5,-1444681467),a=p(a,c,s,d,n[r+2],9,-51403784),d=p(d,a,c,s,n[r+7],14,1735328473),s=p(s,d,a,c,n[r+12],20,-1926607734),c=f(c,s,d,a,n[r+5],4,-378558),a=f(a,c,s,d,n[r+8],11,-2022574463),d=f(d,a,c,s,n[r+11],16,1839030562),s=f(s,d,a,c,n[r+14],23,-35309556),c=f(c,s,d,a,n[r+1],4,-1530992060),a=f(a,c,s,d,n[r+4],11,1272893353),d=f(d,a,c,s,n[r+7],16,-155497632),s=f(s,d,a,c,n[r+10],23,-1094730640),c=f(c,s,d,a,n[r+13],4,681279174),a=f(a,c,s,d,n[r],11,-358537222),d=f(d,a,c,s,n[r+3],16,-722521979),s=f(s,d,a,c,n[r+6],23,76029189),c=f(c,s,d,a,n[r+9],4,-640364487),a=f(a,c,s,d,n[r+12],11,-421815835),d=f(d,a,c,s,n[r+15],16,530742520),s=f(s,d,a,c,n[r+2],23,-995338651),c=g(c,s,d,a,n[r],6,-198630844),a=g(a,c,s,d,n[r+7],10,1126891415),d=g(d,a,c,s,n[r+14],15,-1416354905),s=g(s,d,a,c,n[r+5],21,-57434055),c=g(c,s,d,a,n[r+12],6,1700485571),a=g(a,c,s,d,n[r+3],10,-1894986606),d=g(d,a,c,s,n[r+10],15,-1051523),s=g(s,d,a,c,n[r+1],21,-2054922799),c=g(c,s,d,a,n[r+8],6,1873313359),a=g(a,c,s,d,n[r+15],10,-30611744),d=g(d,a,c,s,n[r+6],15,-1560198380),s=g(s,d,a,c,n[r+13],21,1309151649),c=g(c,s,d,a,n[r+4],6,-145523070),a=g(a,c,s,d,n[r+11],10,-1120210379),d=g(d,a,c,s,n[r+2],15,718787259),s=g(s,d,a,c,n[r+9],21,-343485551),c=e(c,I),s=e(s,k),d=e(d,S),a=e(a,E);return[c,s,d,a]}function L(n){var m,r="",I=n.length*32;for(m=0;m<I;m+=8)r+=String.fromCharCode(n[m>>5]>>>m%32&255);return r}function w(n){var m,r=[];for(r[(n.length>>2)-1]=void 0,m=0;m<r.length;m+=1)r[m]=0;var I=n.length*8;for(m=0;m<I;m+=8)r[m>>5]|=(n.charCodeAt(m/8)&255)<<m%32;return r}function C(n){return L(v(w(n),n.length*8))}function T(n,m){var r,I=w(n),k=[],S=[],E;for(k[15]=S[15]=void 0,I.length>16&&(I=v(I,n.length*8)),r=0;r<16;r+=1)k[r]=I[r]^909522486,S[r]=I[r]^1549556828;return E=v(k.concat(w(m)),512+m.length*8),L(v(S.concat(E),640))}function _(n){var m="0123456789abcdef",r="",I,k;for(k=0;k<n.length;k+=1)I=n.charCodeAt(k),r+=m.charAt(I>>>4&15)+m.charAt(I&15);return r}function R(n){return unescape(encodeURIComponent(n))}function i(n){return C(R(n))}function u(n){return _(i(n))}function b(n,m){return T(R(n),R(m))}function y(n,m){return _(b(n,m))}function P(n,m,r){return m?r?b(m,n):y(m,n):r?i(n):u(n)}typeof define=="function"&&define.amd?define(function(){return P}):typeof B=="object"&&B.exports?B.exports=P:t.md5=P})(Y)});var ne=D((N,te)=>{"use strict";(function(t,e){typeof N=="object"?te.exports=N=e():typeof define=="function"&&define.amd?define([],e):t.CryptoJS=e()})(N,function(){var t=t||(function(e,o){var h=Object.create||(function(){function i(){}return function(u){var b;return i.prototype=u,b=new i,i.prototype=null,b}})(),l={},p=l.lib={},f=p.Base=(function(){return{extend:function(i){var u=h(this);return i&&u.mixIn(i),(!u.hasOwnProperty("init")||this.init===u.init)&&(u.init=function(){u.$super.init.apply(this,arguments)}),u.init.prototype=u,u.$super=this,u},create:function(){var i=this.extend();return i.init.apply(i,arguments),i},init:function(){},mixIn:function(i){for(var u in i)i.hasOwnProperty(u)&&(this[u]=i[u]);i.hasOwnProperty("toString")&&(this.toString=i.toString)},clone:function(){return this.init.prototype.extend(this)}}})(),g=p.WordArray=f.extend({init:function(i,u){i=this.words=i||[],u!=o?this.sigBytes=u:this.sigBytes=i.length*4},toString:function(i){return(i||L).stringify(this)},concat:function(i){var u=this.words,b=i.words,y=this.sigBytes,P=i.sigBytes;if(this.clamp(),y%4)for(var n=0;n<P;n++){var m=b[n>>>2]>>>24-n%4*8&255;u[y+n>>>2]|=m<<24-(y+n)%4*8}else for(var n=0;n<P;n+=4)u[y+n>>>2]=b[n>>>2];return this.sigBytes+=P,this},clamp:function(){var i=this.words,u=this.sigBytes;i[u>>>2]&=4294967295<<32-u%4*8,i.length=e.ceil(u/4)},clone:function(){var i=f.clone.call(this);return i.words=this.words.slice(0),i},random:function(i){for(var u=[],b=(function(r){var r=r,I=987654321,k=4294967295;return function(){I=36969*(I&65535)+(I>>16)&k,r=18e3*(r&65535)+(r>>16)&k;var S=(I<<16)+r&k;return S/=4294967296,S+=.5,S*(e.random()>.5?1:-1)}}),y=0,P;y<i;y+=4){var n=b((P||e.random())*4294967296);P=n()*987654071,u.push(n()*4294967296|0)}return new g.init(u,i)}}),v=l.enc={},L=v.Hex={stringify:function(i){for(var u=i.words,b=i.sigBytes,y=[],P=0;P<b;P++){var n=u[P>>>2]>>>24-P%4*8&255;y.push((n>>>4).toString(16)),y.push((n&15).toString(16))}return y.join("")},parse:function(i){for(var u=i.length,b=[],y=0;y<u;y+=2)b[y>>>3]|=parseInt(i.substr(y,2),16)<<24-y%8*4;return new g.init(b,u/2)}},w=v.Latin1={stringify:function(i){for(var u=i.words,b=i.sigBytes,y=[],P=0;P<b;P++){var n=u[P>>>2]>>>24-P%4*8&255;y.push(String.fromCharCode(n))}return y.join("")},parse:function(i){for(var u=i.length,b=[],y=0;y<u;y++)b[y>>>2]|=(i.charCodeAt(y)&255)<<24-y%4*8;return new g.init(b,u)}},C=v.Utf8={stringify:function(i){try{return decodeURIComponent(escape(w.stringify(i)))}catch{throw new Error("Malformed UTF-8 data")}},parse:function(i){return w.parse(unescape(encodeURIComponent(i)))}},T=p.BufferedBlockAlgorithm=f.extend({reset:function(){this._data=new g.init,this._nDataBytes=0},_append:function(i){typeof i=="string"&&(i=C.parse(i)),this._data.concat(i),this._nDataBytes+=i.sigBytes},_process:function(i){var u=this._data,b=u.words,y=u.sigBytes,P=this.blockSize,n=P*4,m=y/n;i?m=e.ceil(m):m=e.max((m|0)-this._minBufferSize,0);var r=m*P,I=e.min(r*4,y);if(r){for(var k=0;k<r;k+=P)this._doProcessBlock(b,k);var S=b.splice(0,r);u.sigBytes-=I}return new g.init(S,I)},clone:function(){var i=f.clone.call(this);return i._data=this._data.clone(),i},_minBufferSize:0}),_=p.Hasher=T.extend({cfg:f.extend(),init:function(i){this.cfg=this.cfg.extend(i),this.reset()},reset:function(){T.reset.call(this),this._doReset()},update:function(i){return this._append(i),this._process(),this},finalize:function(i){i&&this._append(i);var u=this._doFinalize();return u},blockSize:512/32,_createHelper:function(i){return function(u,b){return new i.init(b).finalize(u)}},_createHmacHelper:function(i){return function(u,b){return new R.HMAC.init(i,b).finalize(u)}}}),R=l.algo={};return l})(Math);return t})});var oe=D((F,re)=>{"use strict";(function(t,e){typeof F=="object"?re.exports=F=e(ne()):typeof define=="function"&&define.amd?define(["./core"],e):e(t.CryptoJS)})(F,function(t){return(function(){var e=t,o=e.lib,h=o.WordArray,l=o.Hasher,p=e.algo,f=[],g=p.SHA1=l.extend({_doReset:function(){this._hash=new h.init([1732584193,4023233417,2562383102,271733878,3285377520])},_doProcessBlock:function(v,L){for(var w=this._hash.words,C=w[0],T=w[1],_=w[2],R=w[3],i=w[4],u=0;u<80;u++){if(u<16)f[u]=v[L+u]|0;else{var b=f[u-3]^f[u-8]^f[u-14]^f[u-16];f[u]=b<<1|b>>>31}var y=(C<<5|C>>>27)+i+f[u];u<20?y+=(T&_|~T&R)+1518500249:u<40?y+=(T^_^R)+1859775393:u<60?y+=(T&_|T&R|_&R)-1894007588:y+=(T^_^R)-899497514,i=R,R=_,_=T<<30|T>>>2,T=C,C=y}w[0]=w[0]+C|0,w[1]=w[1]+T|0,w[2]=w[2]+_|0,w[3]=w[3]+R|0,w[4]=w[4]+i|0},_doFinalize:function(){var v=this._data,L=v.words,w=this._nDataBytes*8,C=v.sigBytes*8;return L[C>>>5]|=128<<24-C%32,L[(C+64>>>9<<4)+14]=Math.floor(w/4294967296),L[(C+64>>>9<<4)+15]=w,v.sigBytes=L.length*4,this._process(),this._hash},clone:function(){var v=l.clone.call(this);return v._hash=this._hash.clone(),v}});e.SHA1=l._createHelper(g),e.HmacSHA1=l._createHmacHelper(g)})(),t.SHA1})});var wt={};G(wt,{TrackKey:()=>V,comments:()=>O,name:()=>vt,reportTeaEvent:()=>j,version:()=>gt});var ue=Z(ee(),1),fe=Z(oe(),1);function A(){return window.appId||null}function U(){var o;let t="suda-csrf-token",e=document.cookie.split("; ");for(let h of e){let[l,p]=h.split("=");if(l===t)return decodeURIComponent(p)}return(o=window.csrfToken)!=null?o:null}function $(){let t=globalThis.CLIENT_BASE_PATH||"/";return/^\/app\/[^/]/.test(t)}function ie(){switch(globalThis.ENVIRONMENT){case"gray":return"PRE";case"online":return"ONLINE";default:return"BOE"}}function se(){return window.appEnv!=null?window.appEnv==="runtime":!0}function ae(){let t=navigator.userAgent,e=/(phone|pad|pod|iPhone|iPod|ios|iPad|Android|Mobile|BlackBerry|IEMobile|MQQBrowser|JUC|Fennec|wOSBrowser|BrowserNG|WebOS|Symbian|Windows Phone)/i.test(t),o=/iPad|Tab|Tablet/i.test(t)&&navigator.maxTouchPoints>1;return e||o}async function ce(){var h;let t=A();if(!t)return{code:1,msg:"appId is required",data:{}};let e=$()?`/app/${t}/__runtime__/api/v1/studio/lark/user_info`:`/spark/b/${t}/lark/user_info`;return await(await fetch(e,{headers:{"X-Suda-Csrf-Token":(h=U())!=null?h:""}})).json()}var V={VIEW:"aily_agent_artifact_page_view"},Ue="08a441",$e="42b91e";function de(t){let e=String(t);return(0,fe.default)(Ue+(0,ue.default)(e+$e)).toString()}var W=!1;async function We(){var p,f,g,v;let{data:t}=await ce(),{tenantID:e,userID:o}=t||{},h=o&&o!=="0"?de(o):void 0,l=e&&e!=="0"?de(e):void 0;(p=window.collectEvent)==null||p.call(window,"init",{app_id:788827,channel:"cn",disable_auto_pv:!1,enable_ab_test:!1,enable_debug:!1,enable_stay_duration:!0,reportTime:1e3}),(g=window.collectEvent)==null||g.call(window,"config",{user_unique_id:h,device_type:ae()?"mobile":"pc",evtParams:{open_from:(f=new URLSearchParams(window.location.search).get("open-from"))!=null?f:void 0,env:ie(),user_id:h,tenant_id:l}}),W=!0,(v=window.collectEvent)==null||v.call(window,"start")}async function j({trackKey:t,trackParams:e={}}){var o;try{W||(W=!0,await We()),(o=window.collectEvent)==null||o.call(window,t,e)}catch(h){console.error(h)}}function le(){return j({trackKey:V.VIEW,trackParams:{artifact_uid:A(),agent_id:"agent_miaoda",url:window.location.href}})}function pe(){if(typeof crypto!="undefined"&&crypto.getRandomValues){let e=new Uint8Array(8);return crypto.getRandomValues(e),Array.from(e).map(o=>o.toString(16).padStart(2,"0")).join("")}let t="";for(let e=0;e<16;e++)t+=Math.floor(Math.random()*16).toString(16);return t}var me="x_sdk_device_id";function Ve(){try{let t=localStorage.getItem(me);return t||(t=pe(),localStorage.setItem(me,t)),t}catch{return pe()}}function je(){let t=typeof navigator!="undefined"?navigator.userAgent:"";return t&&(/Android/i.test(t)&&/Mobile/i.test(t)||/iPhone|iPod/i.test(t)||/BlackBerry|IEMobile|Opera Mini/i.test(t))?"mobile":"desktop"}var ze="pageSessionID";function Je(){try{return new URLSearchParams(window.location.search).get(ze)||""}catch{return""}}function Xe(t={}){let e=t.pvId||Je();return{app_id:window.appId||"",tenant_id:window.tenantId||"",user_id:window.userId||"",did:Ve(),module:"app_web",app_env:"runtime",source_type:"user",device_type:je(),release_commit_id:window.__RELEASE_COMMIT_ID__||"",...e?{pv_id:e}:{}}}function he(t){let e=Math.round(t);if(!Number.isFinite(e))throw new RangeError(`toNanoString: \u975E\u6CD5\u65F6\u95F4\u6233 ${t}`);return typeof BigInt!="function"?e===0?"0":`${e}000000`:String(BigInt(e)*BigInt(1e6))}var Ke="1.0.2";function qe(t,e){let o=Xe(e),h=he(Date.now());return{metricsData:{resource:{attributes:{sdk_version:Ke,sdk_lang:"javascript",sdk_type:"client-frontend"}},metrics:[{name:"apaas_internal_metrics_pv_uv",description:"Count of page views",unit:"",scopeName:"apaas_internal_metrics_pv_uv",sum:{aggregationTemporality:1,isMonotonic:!0,dataPoints:t.map(l=>({attributes:{...o,url:l.url,path:l.path,referrer:l.referrer},startTimeUnixNano:he(l.timestampMs),timeUnixNano:h,asDouble:1}))}}]}}}function Ge(t,e,o={},h){if(e.length===0)return;let l;try{l=JSON.stringify(qe(e,h))}catch{return}try{fetch(t,{method:"POST",headers:{"Content-Type":"application/json","X-Suda-Csrf-Token":window.csrfToken||"",...o},body:l,keepalive:!0}).catch(()=>{})}catch{}}var z="__APAAS_PV_TRACKER_STARTED__";function Qe(){try{let t=window;return t[z]?!1:(t[z]=!0,!0)}catch{return!0}}function ge(){try{window[z]=!1}catch{}}var Ze=class ve{constructor(){this.started=!1,this.disposers=[],this.holdsPvReporting=!1,this.buffer=[]}static get instance(){return this._instance||(this._instance=new ve),this._instance}start(e){var o;if(!this.started&&Qe()){this.holdsPvReporting=!0,this.config=e,this.started=!0;try{this.listenRouteChanges(),this.registerLifecycleListeners();let h=(o=e.flushIntervalMs)!=null?o:1e4;this.flushTimer=setInterval(()=>this.flush(),h)}catch(h){throw this.started=!1,this.flushTimer&&(clearInterval(this.flushTimer),this.flushTimer=void 0),this.holdsPvReporting=!1,ge(),h}}}shutdown(){this.flush(),this.flushTimer&&(clearInterval(this.flushTimer),this.flushTimer=void 0),this.firstFlushTimer&&(clearTimeout(this.firstFlushTimer),this.firstFlushTimer=void 0),this.started=!1;for(let e of this.disposers.splice(0))try{e()}catch{}this.holdsPvReporting&&(this.holdsPvReporting=!1,ge())}pageKey(){let{origin:e,pathname:o,search:h}=window.location;return`${e}${o}${h}`}scheduleFirstFlush(){var e;let o=(e=this.config)==null?void 0:e.firstFlushDelayMs;o==null||this.firstFlushTimer||(this.firstFlushTimer=setTimeout(()=>this.flush(),o))}recordPv(){let e=this.pageKey();this.lastKey!==e&&(this.lastKey=e,this.buffer.push({url:window.location.href,path:window.location.pathname,referrer:document.referrer,timestampMs:Date.now()}),this.scheduleFirstFlush())}flush(){if(!this.config||this.buffer.length===0)return;let e=this.buffer.splice(0);Ge(this.config.collectorUrl,e,this.config.headers,{pvId:this.config.pvId})}listenRouteChanges(){this.recordPv();let e=()=>this.recordPv();window.addEventListener("popstate",e),this.disposers.push(()=>window.removeEventListener("popstate",e)),this.patchHistory("pushState"),this.patchHistory("replaceState")}patchHistory(e){let o=history[e],h=()=>this.recordPv();history[e]=function(...l){let p=o.apply(this,l);return h(),p},this.disposers.push(()=>{history[e]=o})}registerLifecycleListeners(){let e=()=>{document.visibilityState==="hidden"&&this.flush()};document.addEventListener("visibilitychange",e),this.disposers.push(()=>document.removeEventListener("visibilitychange",e));let o=()=>this.flush();window.addEventListener("pagehide",o),this.disposers.push(()=>window.removeEventListener("pagehide",o))}},we=Ze.instance;function ye(){var o;let t=(o=A())!=null?o:"",e=$()?`/app/${t}/__runtime__/api/v1/observability/metrics/collect`:`/spark/app/${t}/runtime/api/v1/observability/metrics/collect`;we.start({collectorUrl:e})}var Ye=/\bLark\//i;function _e(){var e,o,h,l;let t=window;return typeof((h=(o=(e=t.webkit)==null?void 0:e.messageHandlers)==null?void 0:o.invokeNative)==null?void 0:h.postMessage)=="function"||typeof((l=t.Lark_Bridge)==null?void 0:l.invokeNative)=="function"?!0:Ye.test(navigator.userAgent)}function be({messageIds:t,token:e,docType:o=113}){var g,v;if(t.length===0||!e)return!1;let h={apiName:"markMiaodaFeedMessagesRead",data:{__v2__:!0,messageIds:t.map(String),token:e,docType:o}},l=window,p=(v=(g=l.webkit)==null?void 0:g.messageHandlers)==null?void 0:v.invokeNative;if(p!=null&&p.postMessage)return p.postMessage(h),!0;let f=l.Lark_Bridge;return f!=null&&f.invokeNative?(f.invokeNative(JSON.stringify(h)),!0):!1}var et=113,tt="/app/",nt="/__runtime__/api/v1/devops/read_lark_messages";function rt(t){if(!t||typeof t!="object")return[];let{data:e}=t;return Array.isArray(e)?e.map(String):e&&Array.isArray(e.message_ids)?e.message_ids.map(String):[]}var Ie=!1;async function ot(t){var h;let e=await fetch(`${tt}${t}${nt}`,{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json","X-Suda-Csrf-Token":(h=U())!=null?h:""}});if(!e.ok)return[];let o=await e.json();return rt(o)}async function Se(){if(Ie||!_e())return;Ie=!0;let t=A();if(t)try{let e=await ot(t);if(!e.length)return;be({messageIds:e,token:t,docType:et})}catch{}}function Ee(){let t="inspector-id";document.addEventListener("DOMContentLoaded",()=>{let e=window.Babel;if(!e||!e.registerPlugin)return;let o=null,h=()=>{let p={},f=0;return document.querySelectorAll('script[type="text/babel"],script[type="text/jsx"]').forEach(g=>{let v=g.getAttribute("src");if(v){let L=v.split("?")[0],w=L.split("/").pop()||L;p[w]=w in p?"":L}else{f++;let L=f===1?"Inline Babel script":`Inline Babel script (${f})`;p[L]=g.getAttribute("data-filename")||`inline-${f-1}`}}),p};e.availablePlugins&&delete e.availablePlugins[t],e.registerPlugin(t,({types:p})=>({visitor:{JSXOpeningElement(f,g){let v=f.node;if(v.name&&v.name.type==="JSXMemberExpression")return;for(let y=0;y<v.attributes.length;y++){let P=v.attributes[y];if(P.type==="JSXAttribute"&&P.name&&P.name.name==="data-inspector-id")return}let L=g.file&&g.file.opts&&g.file.opts.filename||"?";o===null&&(o=h());let w=L.split("?")[0],C=w.split("/").pop()||w,T=o[L]||o[C]||w.replace(/^\/?[a-z][a-z0-9+.-]*:\/{1,2}[^/]+/i,"").replace(/^\/+/,"")||L,_=v.loc&&v.loc.start,R=_?_.line:0,i=_?_.column+1:0,u=v.name&&v.name.type==="JSXIdentifier"?v.name.name:T,b=`jsx:${T}:${u}:${R}:${i}`;v.attributes.push(p.jsxAttribute(p.jsxIdentifier("data-inspector-id"),p.stringLiteral(b)))}}}));let l="";try{let p=document.getElementById("__srcmap");if(p&&p.textContent){let f=JSON.parse(p.textContent),g=f==null?void 0:f.file;typeof g=="string"&&(l=g)}}catch{}document.querySelectorAll('script[type="text/babel"],script[type="text/jsx"]').forEach((p,f)=>{let g=p.getAttribute("data-plugins")||"";if(g.indexOf(t)<0&&p.setAttribute("data-plugins",g?`${g},${t}`:t),!p.hasAttribute("data-filename")){let v=l?`${l}#inline-${f}`:`inline-${f}`;p.setAttribute("data-filename",p.getAttribute("src")||v)}})})}var O={};G(O,{destroy:()=>ut,init:()=>X,version:()=>dt});var it=new Set(["https://comment.feishuapp.cn","https://comment.aiforce.cloud","https://comment.doubaoapps.com","https://comment.feishu.link","https://comment.feishuapp.com","https://comment.doubaowork.link","https://comment.doubao.link"]);function H(t,e){try{let o=new URL(t.src,document.URL);return!t.isConnected||t.hasAttribute("srcdoc")||!(e?o.origin===e:it.has(o.origin))||o.username||o.password?void 0:o}catch{return}}function x(){try{let t=window.__miaodaCommentIframeOrigin__;if(!t)return;let e=new URL(t);return e.protocol==="https:"&&!e.username&&!e.password&&e.origin===t?t:void 0}catch{return}}var ke="ccm-comment-bootstrap",st=x();function Ce(){return(t,e,o)=>{let h=H(t,st);return h?new Promise((l,p)=>{var C;let f=()=>{clearTimeout(w),window.removeEventListener("message",L),o.removeEventListener("abort",v)},g=T=>{f(),p(T)},v=()=>g(new Error("Comment session destroyed")),L=T=>{let _=T.data;if(T.source!==t.contentWindow||T.origin!==h.origin||(_==null?void 0:_.channel)!==ke||_.version!==1||_.type!=="waiting"||_.bootstrapSource===void 0)return;if(typeof _.bootstrapSource!="string"||!_.bootstrapSource.length||_.bootstrapSource.length>65536||typeof _.bootstrapVersion!="string"||!/^\d+\.\d+\.\d+(?:-[a-zA-Z0-9]+(?:\.[a-zA-Z0-9]+)*)?$/.test(_.bootstrapVersion)||_.bootstrapVersion.length>64||typeof _.buildId!="string"||!_.buildId.length||_.buildId.length>128){g(new Error("Invalid comment bootstrap payload"));return}f();let R=window,i=R.CCMCommentBootstrap,u=document.createElement("script");e&&(u.nonce=e),u.textContent=_.bootstrapSource;try{R.CCMCommentBootstrap=void 0,document.head.appendChild(u);let b=R.CCMCommentBootstrap;if(!b||typeof b.init!="function"||b.version!==_.bootstrapVersion||b.buildId!==_.buildId)throw new Error("Comment bootstrap blocked or version/buildId mismatch");l(b)}catch(b){R.CCMCommentBootstrap=i,p(b)}finally{u.remove()}},w=setTimeout(()=>g(new Error("Comment bootstrap announcement timed out")),15e3);if(window.addEventListener("message",L),o.addEventListener("abort",v,{once:!0}),o.aborted){v();return}(C=t.contentWindow)==null||C.postMessage({channel:ke,version:1,type:"request-bootstrap"},h.origin)}):Promise.reject(new Error("Untrusted comment iframe"))}}function Pe(t){let e;function o(){e==null||e.session.destroy()}function h(l){let{iframe:p}=l;if(!(p instanceof HTMLIFrameElement))throw new Error("A comment iframe is required");if((e==null?void 0:e.iframe)===p)return e.session;o();let f=new AbortController,g,v=new Promise((C,T)=>{let _=()=>{i(),C()},R=()=>{i(),T(new Error("Comment session destroyed"))},i=()=>{document.removeEventListener("DOMContentLoaded",_),f.signal.removeEventListener("abort",R)};f.signal.addEventListener("abort",R,{once:!0}),document.readyState==="loading"?document.addEventListener("DOMContentLoaded",_,{once:!0}):_()}).then(async()=>{if(f.signal.aborted)throw new Error("Comment session destroyed");let C=await t(l,f.signal);if(g=C,f.signal.aborted)throw C.destroy(),new Error("Comment session destroyed");return C.ready}),L=C=>{C.persisted||w.destroy()},w={ready:v,destroy(){f.abort(),g==null||g.destroy(),window.removeEventListener("pagehide",L),(e==null?void 0:e.session)===w&&(e=void 0)}};return e={iframe:p,session:w},window.addEventListener("pagehide",L),v.catch(()=>w.destroy()),w}return{init:h,destroy:o}}var at=document.currentScript instanceof HTMLScriptElement?document.currentScript.nonce:void 0,Te="__miaodaCommentRuntime__",Re=window,ct=Ce(),Le,J=(Le=Re[Te])!=null?Le:Pe(async(t,e)=>{let o=await ct(t.iframe,t.nonce,e);if(e.aborted)throw new Error("Comment session destroyed");return o.init(t)});Re[Te]=J;var dt="alpha.20261125112151";function X({iframe:t,nonce:e=at}){return J.init({iframe:t,nonce:e})}var ut=J.destroy;function Ae(){let t=()=>{let e=document.getElementById("miaoda-html-comment");if(e instanceof HTMLIFrameElement)try{X({iframe:e}).ready.catch(o=>{console.warn("[MiaodaComments] initialization failed",o)})}catch(o){console.warn("[MiaodaComments] initialization failed",o)}};document.readyState==="loading"?document.addEventListener("DOMContentLoaded",t,{once:!0}):t()}var ft=/^[MmLlHhVvCcSsQqTtAaZz0-9.,\- ]+$/,lt=/^app_[a-zA-Z0-9]+$/;function Me(t){return typeof t=="string"&&lt.test(t)?t:""}function pt(t,e){try{let o=new URL(String(t)),h=e?"https://accounts.doubao.com":"https://open.feishu.cn",l=e?"/authorize":"/open-apis/authen/v1/authorize";return o.protocol==="https:"&&!o.username&&!o.password&&o.origin===h&&o.pathname===l?o.href:""}catch{return""}}function mt(t){if(!t||typeof t!="object")return!1;let e=t;return[e.top,e.right,e.bottom,e.left].every(o=>typeof o=="number"&&Number.isFinite(o)&&o>=0)}function ht(t,e={}){var m,r,I,k;let o=H(t,e.trustedOrigin);if(!o)return()=>{};let h=(m=e.location)!=null?m:window.location,l=(r=e.fetch)!=null?r:window.fetch.bind(window),p=(I=e.navigate)!=null?I:(S=>window.location.assign(S)),f=Me((k=e.appId)!=null?k:window.appId),g=document.documentElement,v=g.style.getPropertyValue("overflow"),L=g.style.getPropertyPriority("overflow"),w=!1,C=!1,T=!1,_=!1,R=()=>{var S;(S=t.contentWindow)==null||S.postMessage({type:"ccm-share-init",pageUrl:h.href},o.origin)},i=S=>{S&&!w?(w=!0,g.style.setProperty("overflow","hidden")):!S&&w&&(w=!1,v?g.style.setProperty("overflow",v,L):g.style.removeProperty("overflow"))},u=async()=>{var s;if(C||!f)return;let S=h.hostname.toLowerCase(),E=S.endsWith(".doubao.link"),c=S.endsWith(".feishu.link");if(!(!E&&!c)){C=!0;try{let d=E?`${o.origin}/iframe/login?app_id=${encodeURIComponent(f)}&redirect_uri=${encodeURIComponent(h.href)}`:`/app/${encodeURIComponent(f)}/__runtime__/api/v1/account/login/url?acceptedPolicy=true&redirectURI=${encodeURIComponent(h.href)}`,a=await l(d,{credentials:"include",cache:"no-store"});if(!a.ok)throw new Error("LOGIN_URL_REQUEST_FAILED");let K=await a.json(),q=pt(K.status_code==="0"?(s=K.data)==null?void 0:s.loginURL:void 0,E);if(!q)throw new Error("INVALID_LOGIN_URL");p(q)}catch{C=!1}}},b=()=>{T||!f||(T=!0,p(`/app/${encodeURIComponent(f)}/runtime/page/logout?redirect=${encodeURIComponent(h.href)}`))},y=S=>{if(S.source!==t.contentWindow||S.origin!==o.origin)return;let E=S.data||{};if(E.version===1&&E.type==="ccm-share-login"){u();return}if(E.version===1&&E.type==="ccm-share-logout"){b();return}if(E.type==="ccm-share-ready"){R();return}if(E.type==="ccm-share-clip"){if(E.mode==="none")t.style.clipPath="none";else if(E.mode==="inset"&&mt(E.rect)){let{top:c,right:s,bottom:d,left:a}=E.rect;t.style.clipPath=`inset(${c}px ${s}px ${d}px ${a}px)`}else E.mode==="path"&&typeof E.path=="string"&&ft.test(E.path)&&(t.style.clipPath=`path("${E.path}")`);return}E.type==="ccm-share-scroll-lock"&&typeof E.locked=="boolean"&&i(E.locked)},P=()=>{_||(_=!0,t.removeEventListener("load",R),window.removeEventListener("message",y),window.removeEventListener("pagehide",n),i(!1))},n=S=>{S.persisted||P()};return t.addEventListener("load",R),window.addEventListener("message",y),window.addEventListener("pagehide",n),R(),P}function Be(t={}){let e=Me(window.appId),o=x();if(!e||!o)return()=>{};let h=!1,l=()=>{},p=()=>{if(h)return;let f=document.getElementById("miaoda-html-comment");f instanceof HTMLIFrameElement&&(l=ht(f,{...t,appId:e,trustedOrigin:o}))};return document.readyState==="loading"?document.addEventListener("DOMContentLoaded",p,{once:!0}):p(),()=>{h=!0,document.removeEventListener("DOMContentLoaded",p),l()}}var gt="alpha.20261125112151",vt="@lark-apaas/miaoda-coding-sdk";Ee();Be();se()&&(le(),ye());Se();Ae();return De(wt);})();
+</script><meta property="og:title" content="妈妈生日"><meta property="og:image" content="https://lf3-static.bytednsdoc.com/obj/eden-cn/ylcylz_fsph_ryhs/ljhwZthlaukjlkulzlp/feisuda/avatar/6.svg"><link rel="icon" href="https://lf3-static.bytednsdoc.com/obj/eden-cn/ylcylz_fsph_ryhs/ljhwZthlaukjlkulzlp/feisuda/avatar/6.svg"><script type="application/json" id="__srcmap">{"gen":"23226890","file":"index.html","entries":[{"id":"html:23226890:0","tag":"html","openStart":16,"attrEnd":34,"openEnd":35,"textRuns":[[35,36],[26205,26206],[64480,64481]],"parentId":null,"childIds":["html:23226890:1","html:23226890:5"],"line":2,"column":1,"closeStart":64481,"closeEnd":64488},{"id":"html:23226890:1","tag":"head","openStart":36,"attrEnd":41,"openEnd":42,"textRuns":[[42,43],[65,66],[154,155],[192,193],[351,352],[26197,26198]],"parentId":"html:23226890:0","childIds":["html:23226890:2","html:23226890:3","html:23226890:4"],"line":3,"column":1,"closeStart":26198,"closeEnd":26205},{"id":"html:23226890:2","tag":"meta","openStart":43,"attrEnd":64,"openEnd":65,"textRuns":[],"parentId":"html:23226890:1","childIds":[],"line":4,"column":1,"closeEnd":65},{"id":"html:23226890:3","tag":"meta","openStart":66,"attrEnd":153,"openEnd":154,"textRuns":[],"parentId":"html:23226890:1","childIds":[],"line":5,"column":1,"closeEnd":154},{"id":"html:23226890:4","tag":"link","openStart":193,"attrEnd":350,"openEnd":351,"textRuns":[],"parentId":"html:23226890:1","childIds":[],"line":7,"column":1,"closeEnd":351},{"id":"html:23226890:5","tag":"body","openStart":26206,"attrEnd":26211,"openEnd":26212,"textRuns":[[26212,26214],[26238,26239],[28314,28316],[28341,28343],[28358,28359],[29596,29598],[29613,29614],[29730,29731],[29760,29761],[29792,29794],[29815,29816],[29951,29953],[29974,29975],[30337,30339],[30354,30355],[31182,31184],[41738,41740],[42259,42261],[64472,64473]],"parentId":"html:23226890:0","childIds":["html:23226890:6","html:23226890:33","html:23226890:34","html:23226890:54","html:23226890:58","html:23226890:59","html:23226890:60","html:23226890:66","html:23226890:73","html:23226890:94","html:23226890:336"],"line":432,"column":1,"closeStart":64473,"closeEnd":64480},{"id":"html:23226890:6","tag":"svg","openStart":26239,"attrEnd":26309,"openEnd":26310,"textRuns":[[26310,26313],[28307,28308]],"parentId":"html:23226890:5","childIds":["html:23226890:7"],"line":435,"column":1,"closeStart":28308,"closeEnd":28314,"styleAttr":[26272,26289]},{"id":"html:23226890:7","tag":"defs","openStart":26313,"attrEnd":26318,"openEnd":26319,"textRuns":[[26319,26324],[28297,28300]],"parentId":"html:23226890:6","childIds":["html:23226890:8"],"line":436,"column":3,"closeStart":28300,"closeEnd":28307},{"id":"html:23226890:8","tag":"symbol","openStart":26324,"attrEnd":26363,"openEnd":26364,"textRuns":[[26364,26371]],"parentId":"html:23226890:7","childIds":["html:23226890:9"],"line":437,"column":5,"closeStart":28288,"closeEnd":28297},{"id":"html:23226890:9","tag":"path","openStart":26371,"attrEnd":26484,"openEnd":26486,"textRuns":[[26486,26493]],"parentId":"html:23226890:8","childIds":["html:23226890:10"],"line":438,"column":7},{"id":"html:23226890:10","tag":"path","openStart":26493,"attrEnd":26596,"openEnd":26598,"textRuns":[[26598,26605]],"parentId":"html:23226890:9","childIds":["html:23226890:11"],"line":439,"column":7},{"id":"html:23226890:11","tag":"path","openStart":26605,"attrEnd":26708,"openEnd":26710,"textRuns":[[26710,26717],[27385,27392],[28133,28140]],"parentId":"html:23226890:10","childIds":["html:23226890:12","html:23226890:21","html:23226890:31"],"line":440,"column":7},{"id":"html:23226890:12","tag":"g","openStart":26717,"attrEnd":26757,"openEnd":26758,"textRuns":[[26758,26767]],"parentId":"html:23226890:11","childIds":["html:23226890:13"],"line":441,"column":7,"closeStart":27381,"closeEnd":27385},{"id":"html:23226890:13","tag":"ellipse","openStart":26767,"attrEnd":26807,"openEnd":26809,"textRuns":[[26809,26818]],"parentId":"html:23226890:12","childIds":["html:23226890:14"],"line":442,"column":9},{"id":"html:23226890:14","tag":"ellipse","openStart":26818,"attrEnd":26887,"openEnd":26889,"textRuns":[[26889,26898]],"parentId":"html:23226890:13","childIds":["html:23226890:15"],"line":443,"column":9},{"id":"html:23226890:15","tag":"ellipse","openStart":26898,"attrEnd":26967,"openEnd":26969,"textRuns":[[26969,26978]],"parentId":"html:23226890:14","childIds":["html:23226890:16"],"line":444,"column":9},{"id":"html:23226890:16","tag":"ellipse","openStart":26978,"attrEnd":27048,"openEnd":27050,"textRuns":[[27050,27059]],"parentId":"html:23226890:15","childIds":["html:23226890:17"],"line":445,"column":9},{"id":"html:23226890:17","tag":"ellipse","openStart":27059,"attrEnd":27129,"openEnd":27131,"textRuns":[[27131,27140]],"parentId":"html:23226890:16","childIds":["html:23226890:18"],"line":446,"column":9},{"id":"html:23226890:18","tag":"ellipse","openStart":27140,"attrEnd":27210,"openEnd":27212,"textRuns":[[27212,27221]],"parentId":"html:23226890:17","childIds":["html:23226890:19"],"line":447,"column":9},{"id":"html:23226890:19","tag":"ellipse","openStart":27221,"attrEnd":27291,"openEnd":27293,"textRuns":[[27293,27302]],"parentId":"html:23226890:18","childIds":["html:23226890:20"],"line":448,"column":9},{"id":"html:23226890:20","tag":"ellipse","openStart":27302,"attrEnd":27372,"openEnd":27374,"textRuns":[[27374,27381]],"parentId":"html:23226890:19","childIds":[],"line":449,"column":9},{"id":"html:23226890:21","tag":"g","openStart":27392,"attrEnd":27433,"openEnd":27434,"textRuns":[[27434,27443]],"parentId":"html:23226890:11","childIds":["html:23226890:22"],"line":451,"column":7,"closeStart":28129,"closeEnd":28133},{"id":"html:23226890:22","tag":"ellipse","openStart":27443,"attrEnd":27482,"openEnd":27484,"textRuns":[[27484,27493]],"parentId":"html:23226890:21","childIds":["html:23226890:23"],"line":452,"column":9},{"id":"html:23226890:23","tag":"ellipse","openStart":27493,"attrEnd":27561,"openEnd":27563,"textRuns":[[27563,27572]],"parentId":"html:23226890:22","childIds":["html:23226890:24"],"line":453,"column":9},{"id":"html:23226890:24","tag":"ellipse","openStart":27572,"attrEnd":27640,"openEnd":27642,"textRuns":[[27642,27651]],"parentId":"html:23226890:23","childIds":["html:23226890:25"],"line":454,"column":9},{"id":"html:23226890:25","tag":"ellipse","openStart":27651,"attrEnd":27720,"openEnd":27722,"textRuns":[[27722,27731]],"parentId":"html:23226890:24","childIds":["html:23226890:26"],"line":455,"column":9},{"id":"html:23226890:26","tag":"ellipse","openStart":27731,"attrEnd":27800,"openEnd":27802,"textRuns":[[27802,27811]],"parentId":"html:23226890:25","childIds":["html:23226890:27"],"line":456,"column":9},{"id":"html:23226890:27","tag":"ellipse","openStart":27811,"attrEnd":27880,"openEnd":27882,"textRuns":[[27882,27891]],"parentId":"html:23226890:26","childIds":["html:23226890:28"],"line":457,"column":9},{"id":"html:23226890:28","tag":"ellipse","openStart":27891,"attrEnd":27960,"openEnd":27962,"textRuns":[[27962,27971]],"parentId":"html:23226890:27","childIds":["html:23226890:29"],"line":458,"column":9},{"id":"html:23226890:29","tag":"ellipse","openStart":27971,"attrEnd":28040,"openEnd":28042,"textRuns":[[28042,28051]],"parentId":"html:23226890:28","childIds":["html:23226890:30"],"line":459,"column":9},{"id":"html:23226890:30","tag":"ellipse","openStart":28051,"attrEnd":28120,"openEnd":28122,"textRuns":[[28122,28129]],"parentId":"html:23226890:29","childIds":[],"line":460,"column":9},{"id":"html:23226890:31","tag":"circle","openStart":28140,"attrEnd":28208,"openEnd":28210,"textRuns":[[28210,28217]],"parentId":"html:23226890:11","childIds":["html:23226890:32"],"line":462,"column":7},{"id":"html:23226890:32","tag":"circle","openStart":28217,"attrEnd":28281,"openEnd":28283,"textRuns":[[28283,28288]],"parentId":"html:23226890:31","childIds":[],"line":463,"column":7},{"id":"html:23226890:33","tag":"div","openStart":28316,"attrEnd":28334,"openEnd":28335,"textRuns":[],"parentId":"html:23226890:5","childIds":[],"line":468,"column":1,"closeStart":28335,"closeEnd":28341},{"id":"html:23226890:34","tag":"div","openStart":28359,"attrEnd":28373,"openEnd":28374,"textRuns":[[28374,28377],[29589,29590]],"parentId":"html:23226890:5","childIds":["html:23226890:35"],"line":471,"column":1,"closeStart":29590,"closeEnd":29596},{"id":"html:23226890:35","tag":"div","openStart":28377,"attrEnd":28400,"openEnd":28401,"textRuns":[[28401,28406],[29243,29248],[29312,29317],[29359,29364],[29444,29449],[29514,29519],[29580,29583]],"parentId":"html:23226890:34","childIds":["html:23226890:36","html:23226890:49","html:23226890:50","html:23226890:51","html:23226890:52","html:23226890:53"],"line":472,"column":3,"closeStart":29583,"closeEnd":29589},{"id":"html:23226890:36","tag":"div","openStart":28406,"attrEnd":28424,"openEnd":28425,"textRuns":[[28425,28432],[28456,28463],[29232,29237]],"parentId":"html:23226890:35","childIds":["html:23226890:37","html:23226890:38"],"line":473,"column":5,"closeStart":29237,"closeEnd":29243},{"id":"html:23226890:37","tag":"div","openStart":28432,"attrEnd":28449,"openEnd":28450,"textRuns":[],"parentId":"html:23226890:36","childIds":[],"line":474,"column":7,"closeStart":28450,"closeEnd":28456},{"id":"html:23226890:38","tag":"svg","openStart":28463,"attrEnd":28489,"openEnd":28490,"textRuns":[[28490,28499]],"parentId":"html:23226890:36","childIds":["html:23226890:39"],"line":475,"column":7,"closeStart":29226,"closeEnd":29232},{"id":"html:23226890:39","tag":"circle","openStart":28499,"attrEnd":28531,"openEnd":28533,"textRuns":[[28533,28542]],"parentId":"html:23226890:38","childIds":["html:23226890:40"],"line":476,"column":9},{"id":"html:23226890:40","tag":"circle","openStart":28542,"attrEnd":28587,"openEnd":28589,"textRuns":[[28589,28598]],"parentId":"html:23226890:39","childIds":["html:23226890:41"],"line":477,"column":9},{"id":"html:23226890:41","tag":"path","openStart":28598,"attrEnd":28663,"openEnd":28665,"textRuns":[[28665,28674]],"parentId":"html:23226890:40","childIds":["html:23226890:42"],"line":478,"column":9},{"id":"html:23226890:42","tag":"path","openStart":28674,"attrEnd":28746,"openEnd":28748,"textRuns":[[28748,28757]],"parentId":"html:23226890:41","childIds":["html:23226890:43"],"line":479,"column":9},{"id":"html:23226890:43","tag":"path","openStart":28757,"attrEnd":28829,"openEnd":28831,"textRuns":[[28831,28840]],"parentId":"html:23226890:42","childIds":["html:23226890:44"],"line":480,"column":9},{"id":"html:23226890:44","tag":"path","openStart":28840,"attrEnd":28905,"openEnd":28907,"textRuns":[[28907,28916]],"parentId":"html:23226890:43","childIds":["html:23226890:45"],"line":481,"column":9},{"id":"html:23226890:45","tag":"path","openStart":28916,"attrEnd":28983,"openEnd":28985,"textRuns":[[28985,28994]],"parentId":"html:23226890:44","childIds":["html:23226890:46"],"line":482,"column":9},{"id":"html:23226890:46","tag":"path","openStart":28994,"attrEnd":29061,"openEnd":29063,"textRuns":[[29063,29072]],"parentId":"html:23226890:45","childIds":["html:23226890:47"],"line":483,"column":9},{"id":"html:23226890:47","tag":"path","openStart":29072,"attrEnd":29132,"openEnd":29134,"textRuns":[[29134,29143]],"parentId":"html:23226890:46","childIds":["html:23226890:48"],"line":484,"column":9},{"id":"html:23226890:48","tag":"path","openStart":29143,"attrEnd":29217,"openEnd":29219,"textRuns":[[29219,29226]],"parentId":"html:23226890:47","childIds":[],"line":485,"column":9},{"id":"html:23226890:49","tag":"div","openStart":29248,"attrEnd":29272,"openEnd":29273,"textRuns":[[29273,29306]],"parentId":"html:23226890:35","childIds":[],"line":488,"column":5,"closeStart":29306,"closeEnd":29312},{"id":"html:23226890:50","tag":"div","openStart":29317,"attrEnd":29345,"openEnd":29346,"textRuns":[[29346,29353]],"parentId":"html:23226890:35","childIds":[],"line":489,"column":5,"closeStart":29353,"closeEnd":29359},{"id":"html:23226890:51","tag":"div","openStart":29364,"attrEnd":29385,"openEnd":29386,"textRuns":[[29386,29438]],"parentId":"html:23226890:35","childIds":[],"line":490,"column":5,"closeStart":29438,"closeEnd":29444},{"id":"html:23226890:52","tag":"button","openStart":29449,"attrEnd":29486,"openEnd":29487,"textRuns":[[29487,29505]],"parentId":"html:23226890:35","childIds":[],"line":491,"column":5,"closeStart":29505,"closeEnd":29514},{"id":"html:23226890:53","tag":"button","openStart":29519,"attrEnd":29558,"openEnd":29559,"textRuns":[[29559,29571]],"parentId":"html:23226890:35","childIds":[],"line":492,"column":5,"closeStart":29571,"closeEnd":29580},{"id":"html:23226890:54","tag":"div","openStart":29614,"attrEnd":29629,"openEnd":29630,"textRuns":[[29630,29633],[29661,29664],[29692,29695],[29723,29724]],"parentId":"html:23226890:5","childIds":["html:23226890:55","html:23226890:56","html:23226890:57"],"line":497,"column":1,"closeStart":29724,"closeEnd":29730},{"id":"html:23226890:55","tag":"div","openStart":29633,"attrEnd":29654,"openEnd":29655,"textRuns":[],"parentId":"html:23226890:54","childIds":[],"line":498,"column":3,"closeStart":29655,"closeEnd":29661},{"id":"html:23226890:56","tag":"div","openStart":29664,"attrEnd":29685,"openEnd":29686,"textRuns":[],"parentId":"html:23226890:54","childIds":[],"line":499,"column":3,"closeStart":29686,"closeEnd":29692},{"id":"html:23226890:57","tag":"div","openStart":29695,"attrEnd":29716,"openEnd":29717,"textRuns":[],"parentId":"html:23226890:54","childIds":[],"line":500,"column":3,"closeStart":29717,"closeEnd":29723},{"id":"html:23226890:58","tag":"canvas","openStart":29731,"attrEnd":29750,"openEnd":29751,"textRuns":[],"parentId":"html:23226890:5","childIds":[],"line":502,"column":1,"closeStart":29751,"closeEnd":29760},{"id":"html:23226890:59","tag":"canvas","openStart":29761,"attrEnd":29782,"openEnd":29783,"textRuns":[],"parentId":"html:23226890:5","childIds":[],"line":503,"column":1,"closeStart":29783,"closeEnd":29792},{"id":"html:23226890:60","tag":"div","openStart":29816,"attrEnd":29837,"openEnd":29838,"textRuns":[[29838,29841],[29878,29881],[29944,29945]],"parentId":"html:23226890:5","childIds":["html:23226890:61","html:23226890:62"],"line":506,"column":1,"closeStart":29945,"closeEnd":29951},{"id":"html:23226890:61","tag":"span","openStart":29841,"attrEnd":29846,"openEnd":29847,"textRuns":[[29847,29871]],"parentId":"html:23226890:60","childIds":[],"line":507,"column":3,"closeStart":29871,"closeEnd":29878},{"id":"html:23226890:62","tag":"div","openStart":29881,"attrEnd":29898,"openEnd":29899,"textRuns":[],"parentId":"html:23226890:60","childIds":["html:23226890:63","html:23226890:64","html:23226890:65"],"line":508,"column":3,"closeStart":29938,"closeEnd":29944},{"id":"html:23226890:63","tag":"span","openStart":29899,"attrEnd":29904,"openEnd":29905,"textRuns":[],"parentId":"html:23226890:62","childIds":[],"line":508,"column":21,"closeStart":29905,"closeEnd":29912},{"id":"html:23226890:64","tag":"span","openStart":29912,"attrEnd":29917,"openEnd":29918,"textRuns":[],"parentId":"html:23226890:62","childIds":[],"line":508,"column":34,"closeStart":29918,"closeEnd":29925},{"id":"html:23226890:65","tag":"span","openStart":29925,"attrEnd":29930,"openEnd":29931,"textRuns":[],"parentId":"html:23226890:62","childIds":[],"line":508,"column":47,"closeStart":29931,"closeEnd":29938},{"id":"html:23226890:66","tag":"div","openStart":29975,"attrEnd":29990,"openEnd":29991,"textRuns":[[29991,29994],[30185,30188],[30330,30331]],"parentId":"html:23226890:5","childIds":["html:23226890:67","html:23226890:70"],"line":512,"column":1,"closeStart":30331,"closeEnd":30337},{"id":"html:23226890:67","tag":"button","openStart":29994,"attrEnd":30047,"openEnd":30048,"textRuns":[[30048,30053],[30173,30176]],"parentId":"html:23226890:66","childIds":["html:23226890:68"],"line":513,"column":3,"closeStart":30176,"closeEnd":30185},{"id":"html:23226890:68","tag":"svg","openStart":30053,"attrEnd":30077,"openEnd":30078,"textRuns":[],"parentId":"html:23226890:67","childIds":["html:23226890:69"],"line":514,"column":5,"closeStart":30167,"closeEnd":30173},{"id":"html:23226890:69","tag":"path","openStart":30078,"attrEnd":30165,"openEnd":30167,"textRuns":[],"parentId":"html:23226890:68","childIds":[],"line":514,"column":30},{"id":"html:23226890:70","tag":"button","openStart":30188,"attrEnd":30246,"openEnd":30247,"textRuns":[[30247,30252],[30318,30321]],"parentId":"html:23226890:66","childIds":["html:23226890:71"],"line":516,"column":3,"closeStart":30321,"closeEnd":30330},{"id":"html:23226890:71","tag":"svg","openStart":30252,"attrEnd":30276,"openEnd":30277,"textRuns":[],"parentId":"html:23226890:70","childIds":["html:23226890:72"],"line":517,"column":5,"closeStart":30312,"closeEnd":30318},{"id":"html:23226890:72","tag":"path","openStart":30277,"attrEnd":30310,"openEnd":30312,"textRuns":[],"parentId":"html:23226890:71","childIds":[],"line":517,"column":30},{"id":"html:23226890:73","tag":"div","openStart":30355,"attrEnd":30371,"openEnd":30372,"textRuns":[[30372,30375],[30414,30417],[30605,30608],[30757,30760],[30910,30913],[31063,31066],[31175,31176]],"parentId":"html:23226890:5","childIds":["html:23226890:74","html:23226890:75","html:23226890:83","html:23226890:86","html:23226890:89","html:23226890:92"],"line":522,"column":1,"closeStart":31176,"closeEnd":31182},{"id":"html:23226890:74","tag":"div","openStart":30375,"attrEnd":30407,"openEnd":30408,"textRuns":[],"parentId":"html:23226890:73","childIds":[],"line":523,"column":3,"closeStart":30408,"closeEnd":30414},{"id":"html:23226890:75","tag":"div","openStart":30417,"attrEnd":30436,"openEnd":30437,"textRuns":[[30437,30442],[30487,30492],[30596,30599]],"parentId":"html:23226890:73","childIds":["html:23226890:76","html:23226890:77"],"line":524,"column":3,"closeStart":30599,"closeEnd":30605},{"id":"html:23226890:76","tag":"div","openStart":30442,"attrEnd":30474,"openEnd":30475,"textRuns":[[30475,30481]],"parentId":"html:23226890:75","childIds":[],"line":525,"column":5,"closeStart":30481,"closeEnd":30487},{"id":"html:23226890:77","tag":"div","openStart":30492,"attrEnd":30524,"openEnd":30525,"textRuns":[],"parentId":"html:23226890:75","childIds":["html:23226890:78","html:23226890:79","html:23226890:80","html:23226890:81","html:23226890:82"],"line":526,"column":5,"closeStart":30590,"closeEnd":30596},{"id":"html:23226890:78","tag":"span","openStart":30525,"attrEnd":30530,"openEnd":30531,"textRuns":[],"parentId":"html:23226890:77","childIds":[],"line":526,"column":38,"closeStart":30531,"closeEnd":30538},{"id":"html:23226890:79","tag":"span","openStart":30538,"attrEnd":30543,"openEnd":30544,"textRuns":[],"parentId":"html:23226890:77","childIds":[],"line":526,"column":51,"closeStart":30544,"closeEnd":30551},{"id":"html:23226890:80","tag":"span","openStart":30551,"attrEnd":30556,"openEnd":30557,"textRuns":[],"parentId":"html:23226890:77","childIds":[],"line":526,"column":64,"closeStart":30557,"closeEnd":30564},{"id":"html:23226890:81","tag":"span","openStart":30564,"attrEnd":30569,"openEnd":30570,"textRuns":[],"parentId":"html:23226890:77","childIds":[],"line":526,"column":77,"closeStart":30570,"closeEnd":30577},{"id":"html:23226890:82","tag":"span","openStart":30577,"attrEnd":30582,"openEnd":30583,"textRuns":[],"parentId":"html:23226890:77","childIds":[],"line":526,"column":90,"closeStart":30583,"closeEnd":30590},{"id":"html:23226890:83","tag":"button","openStart":30608,"attrEnd":30669,"openEnd":30670,"textRuns":[[30670,30675],[30745,30748]],"parentId":"html:23226890:73","childIds":["html:23226890:84"],"line":528,"column":3,"closeStart":30748,"closeEnd":30757},{"id":"html:23226890:84","tag":"svg","openStart":30675,"attrEnd":30713,"openEnd":30714,"textRuns":[],"parentId":"html:23226890:83","childIds":["html:23226890:85"],"line":529,"column":5,"closeStart":30739,"closeEnd":30745},{"id":"html:23226890:85","tag":"path","openStart":30714,"attrEnd":30737,"openEnd":30739,"textRuns":[],"parentId":"html:23226890:84","childIds":[],"line":529,"column":44},{"id":"html:23226890:86","tag":"button","openStart":30760,"attrEnd":30818,"openEnd":30819,"textRuns":[[30819,30824],[30898,30901]],"parentId":"html:23226890:73","childIds":["html:23226890:87"],"line":531,"column":3,"closeStart":30901,"closeEnd":30910},{"id":"html:23226890:87","tag":"svg","openStart":30824,"attrEnd":30848,"openEnd":30849,"textRuns":[],"parentId":"html:23226890:86","childIds":["html:23226890:88"],"line":532,"column":5,"closeStart":30892,"closeEnd":30898},{"id":"html:23226890:88","tag":"path","openStart":30849,"attrEnd":30890,"openEnd":30892,"textRuns":[],"parentId":"html:23226890:87","childIds":[],"line":532,"column":30},{"id":"html:23226890:89","tag":"button","openStart":30913,"attrEnd":30968,"openEnd":30969,"textRuns":[[30969,30974],[31051,31054]],"parentId":"html:23226890:73","childIds":["html:23226890:90"],"line":534,"column":3,"closeStart":31054,"closeEnd":31063},{"id":"html:23226890:90","tag":"svg","openStart":30974,"attrEnd":31011,"openEnd":31012,"textRuns":[],"parentId":"html:23226890:89","childIds":["html:23226890:91"],"line":535,"column":5,"closeStart":31045,"closeEnd":31051},{"id":"html:23226890:91","tag":"path","openStart":31012,"attrEnd":31043,"openEnd":31045,"textRuns":[],"parentId":"html:23226890:90","childIds":[],"line":535,"column":43},{"id":"html:23226890:92","tag":"div","openStart":31066,"attrEnd":31085,"openEnd":31086,"textRuns":[],"parentId":"html:23226890:73","childIds":["html:23226890:93"],"line":537,"column":3,"closeStart":31169,"closeEnd":31175},{"id":"html:23226890:93","tag":"input","openStart":31086,"attrEnd":31168,"openEnd":31169,"textRuns":[],"parentId":"html:23226890:92","childIds":[],"line":537,"column":23,"closeEnd":31169},{"id":"html:23226890:94","tag":"main","openStart":31184,"attrEnd":31189,"openEnd":31190,"textRuns":[[31190,31193],[31208,31211],[32304,32308],[32338,32341],[34210,34214],[34229,34232],[35022,35026],[35047,35050],[36351,36355],[36373,36376],[37908,37912],[37930,37933],[40379,40383],[40395,40398],[40757,40761],[40776,40779],[41314,41318],[41339,41342],[41730,41731]],"parentId":"html:23226890:5","childIds":["html:23226890:95","html:23226890:121","html:23226890:164","html:23226890:184","html:23226890:217","html:23226890:251","html:23226890:311","html:23226890:319","html:23226890:329"],"line":540,"column":1,"closeStart":41731,"closeEnd":41738},{"id":"html:23226890:95","tag":"section","openStart":31211,"attrEnd":31232,"openEnd":31233,"textRuns":[[31233,31238],[31268,31273],[31374,31379],[31480,31485],[31586,31592],[31667,31672],[31720,31725],[31771,31776],[31805,31810],[31955,31960],[32102,32107],[32291,32294]],"parentId":"html:23226890:94","childIds":["html:23226890:96","html:23226890:97","html:23226890:100","html:23226890:103","html:23226890:106","html:23226890:107","html:23226890:108","html:23226890:109","html:23226890:110","html:23226890:113","html:23226890:119"],"line":542,"column":3,"closeStart":32294,"closeEnd":32304},{"id":"html:23226890:96","tag":"div","openStart":31238,"attrEnd":31261,"openEnd":31262,"textRuns":[],"parentId":"html:23226890:95","childIds":[],"line":543,"column":5,"closeStart":31262,"closeEnd":31268},{"id":"html:23226890:97","tag":"div","openStart":31273,"attrEnd":31298,"openEnd":31299,"textRuns":[],"parentId":"html:23226890:95","childIds":["html:23226890:98"],"line":544,"column":5,"closeStart":31368,"closeEnd":31374},{"id":"html:23226890:98","tag":"svg","openStart":31299,"attrEnd":31342,"openEnd":31343,"textRuns":[],"parentId":"html:23226890:97","childIds":["html:23226890:99"],"line":544,"column":31,"closeStart":31362,"closeEnd":31368},{"id":"html:23226890:99","tag":"use","openStart":31343,"attrEnd":31360,"openEnd":31362,"textRuns":[],"parentId":"html:23226890:98","childIds":[],"line":544,"column":75},{"id":"html:23226890:100","tag":"div","openStart":31379,"attrEnd":31404,"openEnd":31405,"textRuns":[],"parentId":"html:23226890:95","childIds":["html:23226890:101"],"line":545,"column":5,"closeStart":31474,"closeEnd":31480},{"id":"html:23226890:101","tag":"svg","openStart":31405,"attrEnd":31448,"openEnd":31449,"textRuns":[],"parentId":"html:23226890:100","childIds":["html:23226890:102"],"line":545,"column":31,"closeStart":31468,"closeEnd":31474},{"id":"html:23226890:102","tag":"use","openStart":31449,"attrEnd":31466,"openEnd":31468,"textRuns":[],"parentId":"html:23226890:101","childIds":[],"line":545,"column":75},{"id":"html:23226890:103","tag":"div","openStart":31485,"attrEnd":31510,"openEnd":31511,"textRuns":[],"parentId":"html:23226890:95","childIds":["html:23226890:104"],"line":546,"column":5,"closeStart":31580,"closeEnd":31586},{"id":"html:23226890:104","tag":"svg","openStart":31511,"attrEnd":31554,"openEnd":31555,"textRuns":[],"parentId":"html:23226890:103","childIds":["html:23226890:105"],"line":546,"column":31,"closeStart":31574,"closeEnd":31580},{"id":"html:23226890:105","tag":"use","openStart":31555,"attrEnd":31572,"openEnd":31574,"textRuns":[],"parentId":"html:23226890:104","childIds":[],"line":546,"column":75},{"id":"html:23226890:106","tag":"div","openStart":31592,"attrEnd":31616,"openEnd":31617,"textRuns":[[31617,31661]],"parentId":"html:23226890:95","childIds":[],"line":548,"column":5,"closeStart":31661,"closeEnd":31667},{"id":"html:23226890:107","tag":"div","openStart":31672,"attrEnd":31694,"openEnd":31695,"textRuns":[[31695,31714]],"parentId":"html:23226890:95","childIds":[],"line":549,"column":5,"closeStart":31714,"closeEnd":31720},{"id":"html:23226890:108","tag":"h1","openStart":31725,"attrEnd":31753,"openEnd":31754,"textRuns":[[31754,31766]],"parentId":"html:23226890:95","childIds":[],"line":550,"column":5,"closeStart":31766,"closeEnd":31771},{"id":"html:23226890:109","tag":"div","openStart":31776,"attrEnd":31798,"openEnd":31799,"textRuns":[],"parentId":"html:23226890:95","childIds":[],"line":551,"column":5,"closeStart":31799,"closeEnd":31805},{"id":"html:23226890:110","tag":"p","openStart":31810,"attrEnd":31829,"openEnd":31830,"textRuns":[[31830,31844],[31882,31951]],"parentId":"html:23226890:95","childIds":["html:23226890:111","html:23226890:112"],"line":552,"column":5,"closeStart":31951,"closeEnd":31955},{"id":"html:23226890:111","tag":"b","openStart":31844,"attrEnd":31846,"openEnd":31847,"textRuns":[[31847,31874]],"parentId":"html:23226890:110","childIds":[],"line":553,"column":10,"closeStart":31874,"closeEnd":31878},{"id":"html:23226890:112","tag":"br","openStart":31878,"attrEnd":31881,"openEnd":31882,"textRuns":[],"parentId":"html:23226890:110","childIds":[],"line":553,"column":26,"closeEnd":31882},{"id":"html:23226890:113","tag":"div","openStart":31960,"attrEnd":31982,"openEnd":31983,"textRuns":[[31983,31990],[32091,32096]],"parentId":"html:23226890:95","childIds":["html:23226890:114","html:23226890:115","html:23226890:116","html:23226890:117","html:23226890:118"],"line":556,"column":5,"closeStart":32096,"closeEnd":32102},{"id":"html:23226890:114","tag":"span","openStart":31990,"attrEnd":31995,"openEnd":31996,"textRuns":[[31996,32002]],"parentId":"html:23226890:113","childIds":[],"line":557,"column":7,"closeStart":32002,"closeEnd":32009},{"id":"html:23226890:115","tag":"span","openStart":32009,"attrEnd":32014,"openEnd":32015,"textRuns":[[32015,32021]],"parentId":"html:23226890:113","childIds":[],"line":557,"column":22,"closeStart":32021,"closeEnd":32028},{"id":"html:23226890:116","tag":"span","openStart":32028,"attrEnd":32033,"openEnd":32034,"textRuns":[[32034,32040]],"parentId":"html:23226890:113","childIds":[],"line":557,"column":37,"closeStart":32040,"closeEnd":32047},{"id":"html:23226890:117","tag":"span","openStart":32047,"attrEnd":32052,"openEnd":32053,"textRuns":[[32053,32062]],"parentId":"html:23226890:113","childIds":[],"line":557,"column":52,"closeStart":32062,"closeEnd":32069},{"id":"html:23226890:118","tag":"span","openStart":32069,"attrEnd":32074,"openEnd":32075,"textRuns":[[32075,32084]],"parentId":"html:23226890:113","childIds":[],"line":557,"column":68,"closeStart":32084,"closeEnd":32091},{"id":"html:23226890:119","tag":"button","openStart":32107,"attrEnd":32214,"openEnd":32215,"textRuns":[[32215,32247],[32277,32282]],"parentId":"html:23226890:95","childIds":["html:23226890:120"],"line":559,"column":5,"closeStart":32282,"closeEnd":32291},{"id":"html:23226890:120","tag":"span","openStart":32247,"attrEnd":32266,"openEnd":32267,"textRuns":[[32267,32270]],"parentId":"html:23226890:119","childIds":[],"line":560,"column":16,"closeStart":32270,"closeEnd":32277},{"id":"html:23226890:121","tag":"section","openStart":32341,"attrEnd":32384,"openEnd":32385,"textRuns":[[32385,32390],[34197,34200]],"parentId":"html:23226890:94","childIds":["html:23226890:122"],"line":565,"column":3,"closeStart":34200,"closeEnd":34210},{"id":"html:23226890:122","tag":"div","openStart":32390,"attrEnd":32416,"openEnd":32417,"textRuns":[[32417,32424],[32957,32965],[34186,34191]],"parentId":"html:23226890:121","childIds":["html:23226890:123","html:23226890:133"],"line":566,"column":5,"closeStart":34191,"closeEnd":34197},{"id":"html:23226890:123","tag":"div","openStart":32424,"attrEnd":32454,"openEnd":32455,"textRuns":[[32455,32464],[32878,32887],[32944,32951]],"parentId":"html:23226890:122","childIds":["html:23226890:124","html:23226890:132"],"line":567,"column":7,"closeStart":32951,"closeEnd":32957},{"id":"html:23226890:124","tag":"div","openStart":32464,"attrEnd":32482,"openEnd":32483,"textRuns":[[32483,32494],[32635,32646],[32749,32760],[32863,32872]],"parentId":"html:23226890:123","childIds":["html:23226890:125","html:23226890:126","html:23226890:129"],"line":568,"column":9,"closeStart":32872,"closeEnd":32878},{"id":"html:23226890:125","tag":"img","openStart":32494,"attrEnd":32634,"openEnd":32635,"textRuns":[],"parentId":"html:23226890:124","childIds":[],"line":569,"column":11,"closeEnd":32635},{"id":"html:23226890:126","tag":"div","openStart":32646,"attrEnd":32673,"openEnd":32674,"textRuns":[],"parentId":"html:23226890:124","childIds":["html:23226890:127"],"line":570,"column":11,"closeStart":32743,"closeEnd":32749},{"id":"html:23226890:127","tag":"svg","openStart":32674,"attrEnd":32717,"openEnd":32718,"textRuns":[],"parentId":"html:23226890:126","childIds":["html:23226890:128"],"line":570,"column":39,"closeStart":32737,"closeEnd":32743},{"id":"html:23226890:128","tag":"use","openStart":32718,"attrEnd":32735,"openEnd":32737,"textRuns":[],"parentId":"html:23226890:127","childIds":[],"line":570,"column":83},{"id":"html:23226890:129","tag":"div","openStart":32760,"attrEnd":32787,"openEnd":32788,"textRuns":[],"parentId":"html:23226890:124","childIds":["html:23226890:130"],"line":571,"column":11,"closeStart":32857,"closeEnd":32863},{"id":"html:23226890:130","tag":"svg","openStart":32788,"attrEnd":32831,"openEnd":32832,"textRuns":[],"parentId":"html:23226890:129","childIds":["html:23226890:131"],"line":571,"column":39,"closeStart":32851,"closeEnd":32857},{"id":"html:23226890:131","tag":"use","openStart":32832,"attrEnd":32849,"openEnd":32851,"textRuns":[],"parentId":"html:23226890:130","childIds":[],"line":571,"column":83},{"id":"html:23226890:132","tag":"p","openStart":32887,"attrEnd":32905,"openEnd":32906,"textRuns":[[32906,32940]],"parentId":"html:23226890:123","childIds":[],"line":573,"column":9,"closeStart":32940,"closeEnd":32944},{"id":"html:23226890:133","tag":"div","openStart":32965,"attrEnd":33001,"openEnd":33002,"textRuns":[[33002,33011],[33044,33053],[33119,33128],[33289,33299],[34173,34180]],"parentId":"html:23226890:122","childIds":["html:23226890:134","html:23226890:135","html:23226890:137","html:23226890:140"],"line":576,"column":7,"closeStart":34180,"closeEnd":34186},{"id":"html:23226890:134","tag":"div","openStart":33011,"attrEnd":33030,"openEnd":33031,"textRuns":[[33031,33038]],"parentId":"html:23226890:133","childIds":[],"line":577,"column":9,"closeStart":33038,"closeEnd":33044},{"id":"html:23226890:135","tag":"h2","openStart":33053,"attrEnd":33070,"openEnd":33071,"textRuns":[[33071,33095],[33099,33114]],"parentId":"html:23226890:133","childIds":["html:23226890:136"],"line":578,"column":9,"closeStart":33114,"closeEnd":33119},{"id":"html:23226890:136","tag":"br","openStart":33095,"attrEnd":33098,"openEnd":33099,"textRuns":[],"parentId":"html:23226890:135","childIds":[],"line":578,"column":35,"closeEnd":33099},{"id":"html:23226890:137","tag":"p","openStart":33128,"attrEnd":33144,"openEnd":33145,"textRuns":[[33145,33186],[33190,33234],[33238,33285]],"parentId":"html:23226890:133","childIds":["html:23226890:138","html:23226890:139"],"line":579,"column":9,"closeStart":33285,"closeEnd":33289},{"id":"html:23226890:138","tag":"br","openStart":33186,"attrEnd":33189,"openEnd":33190,"textRuns":[],"parentId":"html:23226890:137","childIds":[],"line":580,"column":21,"closeEnd":33190},{"id":"html:23226890:139","tag":"br","openStart":33234,"attrEnd":33237,"openEnd":33238,"textRuns":[],"parentId":"html:23226890:137","childIds":[],"line":581,"column":22,"closeEnd":33238},{"id":"html:23226890:140","tag":"div","openStart":33299,"attrEnd":33322,"openEnd":33323,"textRuns":[[33323,33334],[33429,33440],[33536,33547],[34079,34090],[34158,34167]],"parentId":"html:23226890:133","childIds":["html:23226890:141","html:23226890:144","html:23226890:146","html:23226890:162"],"line":585,"column":9,"closeStart":34167,"closeEnd":34173},{"id":"html:23226890:141","tag":"div","openStart":33334,"attrEnd":33357,"openEnd":33358,"textRuns":[],"parentId":"html:23226890:140","childIds":["html:23226890:142","html:23226890:143"],"line":586,"column":11,"closeStart":33423,"closeEnd":33429},{"id":"html:23226890:142","tag":"span","openStart":33358,"attrEnd":33380,"openEnd":33381,"textRuns":[],"parentId":"html:23226890:141","childIds":[],"line":586,"column":35,"closeStart":33381,"closeEnd":33388},{"id":"html:23226890:143","tag":"span","openStart":33388,"attrEnd":33393,"openEnd":33394,"textRuns":[[33394,33416]],"parentId":"html:23226890:141","childIds":[],"line":586,"column":65,"closeStart":33416,"closeEnd":33423},{"id":"html:23226890:144","tag":"p","openStart":33440,"attrEnd":33461,"openEnd":33462,"textRuns":[[33462,33504],[33508,33532]],"parentId":"html:23226890:140","childIds":["html:23226890:145"],"line":587,"column":11,"closeStart":33532,"closeEnd":33536},{"id":"html:23226890:145","tag":"br","openStart":33504,"attrEnd":33507,"openEnd":33508,"textRuns":[],"parentId":"html:23226890:144","childIds":[],"line":587,"column":47,"closeEnd":33508},{"id":"html:23226890:146","tag":"div","openStart":33547,"attrEnd":33569,"openEnd":33570,"textRuns":[[33570,33583],[33669,33682],[33767,33780],[33866,33879],[33964,33977],[34062,34073]],"parentId":"html:23226890:140","childIds":["html:23226890:147","html:23226890:150","html:23226890:153","html:23226890:156","html:23226890:159"],"line":588,"column":11,"closeStart":34073,"closeEnd":34079},{"id":"html:23226890:147","tag":"div","openStart":33583,"attrEnd":33605,"openEnd":33606,"textRuns":[],"parentId":"html:23226890:146","childIds":["html:23226890:148","html:23226890:149"],"line":589,"column":13,"closeStart":33663,"closeEnd":33669},{"id":"html:23226890:148","tag":"div","openStart":33606,"attrEnd":33631,"openEnd":33632,"textRuns":[[33632,33633]],"parentId":"html:23226890:147","childIds":[],"line":589,"column":36,"closeStart":33633,"closeEnd":33639},{"id":"html:23226890:149","tag":"div","openStart":33639,"attrEnd":33653,"openEnd":33654,"textRuns":[[33654,33657]],"parentId":"html:23226890:147","childIds":[],"line":589,"column":69,"closeStart":33657,"closeEnd":33663},{"id":"html:23226890:150","tag":"div","openStart":33682,"attrEnd":33704,"openEnd":33705,"textRuns":[],"parentId":"html:23226890:146","childIds":["html:23226890:151","html:23226890:152"],"line":590,"column":13,"closeStart":33761,"closeEnd":33767},{"id":"html:23226890:151","tag":"div","openStart":33705,"attrEnd":33729,"openEnd":33730,"textRuns":[[33730,33731]],"parentId":"html:23226890:150","childIds":[],"line":590,"column":36,"closeStart":33731,"closeEnd":33737},{"id":"html:23226890:152","tag":"div","openStart":33737,"attrEnd":33751,"openEnd":33752,"textRuns":[[33752,33755]],"parentId":"html:23226890:150","childIds":[],"line":590,"column":68,"closeStart":33755,"closeEnd":33761},{"id":"html:23226890:153","tag":"div","openStart":33780,"attrEnd":33802,"openEnd":33803,"textRuns":[],"parentId":"html:23226890:146","childIds":["html:23226890:154","html:23226890:155"],"line":591,"column":13,"closeStart":33860,"closeEnd":33866},{"id":"html:23226890:154","tag":"div","openStart":33803,"attrEnd":33828,"openEnd":33829,"textRuns":[[33829,33830]],"parentId":"html:23226890:153","childIds":[],"line":591,"column":36,"closeStart":33830,"closeEnd":33836},{"id":"html:23226890:155","tag":"div","openStart":33836,"attrEnd":33850,"openEnd":33851,"textRuns":[[33851,33854]],"parentId":"html:23226890:153","childIds":[],"line":591,"column":69,"closeStart":33854,"closeEnd":33860},{"id":"html:23226890:156","tag":"div","openStart":33879,"attrEnd":33901,"openEnd":33902,"textRuns":[],"parentId":"html:23226890:146","childIds":["html:23226890:157","html:23226890:158"],"line":592,"column":13,"closeStart":33958,"closeEnd":33964},{"id":"html:23226890:157","tag":"div","openStart":33902,"attrEnd":33926,"openEnd":33927,"textRuns":[[33927,33928]],"parentId":"html:23226890:156","childIds":[],"line":592,"column":36,"closeStart":33928,"closeEnd":33934},{"id":"html:23226890:158","tag":"div","openStart":33934,"attrEnd":33948,"openEnd":33949,"textRuns":[[33949,33952]],"parentId":"html:23226890:156","childIds":[],"line":592,"column":68,"closeStart":33952,"closeEnd":33958},{"id":"html:23226890:159","tag":"div","openStart":33977,"attrEnd":33999,"openEnd":34000,"textRuns":[],"parentId":"html:23226890:146","childIds":["html:23226890:160","html:23226890:161"],"line":593,"column":13,"closeStart":34056,"closeEnd":34062},{"id":"html:23226890:160","tag":"div","openStart":34000,"attrEnd":34024,"openEnd":34025,"textRuns":[[34025,34026]],"parentId":"html:23226890:159","childIds":[],"line":593,"column":36,"closeStart":34026,"closeEnd":34032},{"id":"html:23226890:161","tag":"div","openStart":34032,"attrEnd":34046,"openEnd":34047,"textRuns":[[34047,34050]],"parentId":"html:23226890:159","childIds":[],"line":593,"column":68,"closeStart":34050,"closeEnd":34056},{"id":"html:23226890:162","tag":"div","openStart":34090,"attrEnd":34110,"openEnd":34111,"textRuns":[[34111,34124]],"parentId":"html:23226890:140","childIds":["html:23226890:163"],"line":595,"column":11,"closeStart":34152,"closeEnd":34158},{"id":"html:23226890:163","tag":"b","openStart":34124,"attrEnd":34139,"openEnd":34140,"textRuns":[[34140,34148]],"parentId":"html:23226890:162","childIds":[],"line":595,"column":37,"closeStart":34148,"closeEnd":34152},{"id":"html:23226890:164","tag":"section","openStart":34232,"attrEnd":34254,"openEnd":34255,"textRuns":[[34255,34260],[34396,34401],[35009,35012]],"parentId":"html:23226890:94","childIds":["html:23226890:165","html:23226890:168"],"line":602,"column":3,"closeStart":35012,"closeEnd":35022},{"id":"html:23226890:165","tag":"div","openStart":34260,"attrEnd":34284,"openEnd":34285,"textRuns":[[34285,34292],[34337,34344],[34385,34390]],"parentId":"html:23226890:164","childIds":["html:23226890:166","html:23226890:167"],"line":603,"column":5,"closeStart":34390,"closeEnd":34396},{"id":"html:23226890:166","tag":"div","openStart":34292,"attrEnd":34311,"openEnd":34312,"textRuns":[[34312,34331]],"parentId":"html:23226890:165","childIds":[],"line":604,"column":7,"closeStart":34331,"closeEnd":34337},{"id":"html:23226890:167","tag":"h2","openStart":34344,"attrEnd":34361,"openEnd":34362,"textRuns":[[34362,34380]],"parentId":"html:23226890:165","childIds":[],"line":605,"column":7,"closeStart":34380,"closeEnd":34385},{"id":"html:23226890:168","tag":"div","openStart":34401,"attrEnd":34424,"openEnd":34425,"textRuns":[[34425,34432],[34616,34623],[34807,34814],[34998,35003]],"parentId":"html:23226890:164","childIds":["html:23226890:169","html:23226890:174","html:23226890:179"],"line":607,"column":5,"closeStart":35003,"closeEnd":35009},{"id":"html:23226890:169","tag":"div","openStart":34432,"attrEnd":34456,"openEnd":34457,"textRuns":[[34457,34466],[34550,34559],[34603,34610]],"parentId":"html:23226890:168","childIds":["html:23226890:170","html:23226890:173"],"line":608,"column":7,"closeStart":34610,"closeEnd":34616},{"id":"html:23226890:170","tag":"div","openStart":34466,"attrEnd":34488,"openEnd":34489,"textRuns":[],"parentId":"html:23226890:169","childIds":["html:23226890:171","html:23226890:172"],"line":609,"column":9,"closeStart":34544,"closeEnd":34550},{"id":"html:23226890:171","tag":"span","openStart":34489,"attrEnd":34506,"openEnd":34507,"textRuns":[[34507,34508]],"parentId":"html:23226890:170","childIds":[],"line":609,"column":32,"closeStart":34508,"closeEnd":34515},{"id":"html:23226890:172","tag":"span","openStart":34515,"attrEnd":34533,"openEnd":34534,"textRuns":[[34534,34537]],"parentId":"html:23226890:170","childIds":[],"line":609,"column":58,"closeStart":34537,"closeEnd":34544},{"id":"html:23226890:173","tag":"div","openStart":34559,"attrEnd":34575,"openEnd":34576,"textRuns":[[34576,34597]],"parentId":"html:23226890:169","childIds":[],"line":610,"column":9,"closeStart":34597,"closeEnd":34603},{"id":"html:23226890:174","tag":"div","openStart":34623,"attrEnd":34650,"openEnd":34651,"textRuns":[[34651,34660],[34744,34753],[34794,34801]],"parentId":"html:23226890:168","childIds":["html:23226890:175","html:23226890:178"],"line":612,"column":7,"closeStart":34801,"closeEnd":34807},{"id":"html:23226890:175","tag":"div","openStart":34660,"attrEnd":34682,"openEnd":34683,"textRuns":[],"parentId":"html:23226890:174","childIds":["html:23226890:176","html:23226890:177"],"line":613,"column":9,"closeStart":34738,"closeEnd":34744},{"id":"html:23226890:176","tag":"span","openStart":34683,"attrEnd":34700,"openEnd":34701,"textRuns":[[34701,34702]],"parentId":"html:23226890:175","childIds":[],"line":613,"column":32,"closeStart":34702,"closeEnd":34709},{"id":"html:23226890:177","tag":"span","openStart":34709,"attrEnd":34727,"openEnd":34728,"textRuns":[[34728,34731]],"parentId":"html:23226890:175","childIds":[],"line":613,"column":58,"closeStart":34731,"closeEnd":34738},{"id":"html:23226890:178","tag":"div","openStart":34753,"attrEnd":34769,"openEnd":34770,"textRuns":[[34770,34788]],"parentId":"html:23226890:174","childIds":[],"line":614,"column":9,"closeStart":34788,"closeEnd":34794},{"id":"html:23226890:179","tag":"div","openStart":34814,"attrEnd":34841,"openEnd":34842,"textRuns":[[34842,34851],[34931,34940],[34985,34992]],"parentId":"html:23226890:168","childIds":["html:23226890:180","html:23226890:183"],"line":616,"column":7,"closeStart":34992,"closeEnd":34998},{"id":"html:23226890:180","tag":"div","openStart":34851,"attrEnd":34873,"openEnd":34874,"textRuns":[],"parentId":"html:23226890:179","childIds":["html:23226890:181","html:23226890:182"],"line":617,"column":9,"closeStart":34925,"closeEnd":34931},{"id":"html:23226890:181","tag":"span","openStart":34874,"attrEnd":34879,"openEnd":34880,"textRuns":[[34880,34889]],"parentId":"html:23226890:180","childIds":[],"line":617,"column":32,"closeStart":34889,"closeEnd":34896},{"id":"html:23226890:182","tag":"span","openStart":34896,"attrEnd":34914,"openEnd":34915,"textRuns":[[34915,34918]],"parentId":"html:23226890:180","childIds":[],"line":617,"column":48,"closeStart":34918,"closeEnd":34925},{"id":"html:23226890:183","tag":"div","openStart":34940,"attrEnd":34956,"openEnd":34957,"textRuns":[[34957,34979]],"parentId":"html:23226890:179","childIds":[],"line":618,"column":9,"closeStart":34979,"closeEnd":34985},{"id":"html:23226890:184","tag":"section","openStart":35050,"attrEnd":35075,"openEnd":35076,"textRuns":[[35076,35081],[35281,35287],[36122,36128],[36230,36235],[36338,36341]],"parentId":"html:23226890:94","childIds":["html:23226890:185","html:23226890:189","html:23226890:213","html:23226890:215"],"line":624,"column":3,"closeStart":36341,"closeEnd":36351},{"id":"html:23226890:185","tag":"div","openStart":35081,"attrEnd":35105,"openEnd":35106,"textRuns":[[35106,35113],[35154,35161],[35202,35209],[35270,35275]],"parentId":"html:23226890:184","childIds":["html:23226890:186","html:23226890:187","html:23226890:188"],"line":625,"column":5,"closeStart":35275,"closeEnd":35281},{"id":"html:23226890:186","tag":"div","openStart":35113,"attrEnd":35132,"openEnd":35133,"textRuns":[[35133,35148]],"parentId":"html:23226890:185","childIds":[],"line":626,"column":7,"closeStart":35148,"closeEnd":35154},{"id":"html:23226890:187","tag":"h2","openStart":35161,"attrEnd":35178,"openEnd":35179,"textRuns":[[35179,35197]],"parentId":"html:23226890:185","childIds":[],"line":627,"column":7,"closeStart":35197,"closeEnd":35202},{"id":"html:23226890:188","tag":"p","openStart":35209,"attrEnd":35211,"openEnd":35212,"textRuns":[[35212,35266]],"parentId":"html:23226890:185","childIds":[],"line":628,"column":7,"closeStart":35266,"closeEnd":35270},{"id":"html:23226890:189","tag":"div","openStart":35287,"attrEnd":35332,"openEnd":35333,"textRuns":[[35333,35340],[35369,35376],[35401,35408],[35436,35443],[35471,35478],[35506,35513],[35542,35549],[35578,35585],[35614,35621],[35650,35657],[35702,35709],[35971,35978],[36006,36013],[36041,36048],[36076,36083],[36111,36116]],"parentId":"html:23226890:184","childIds":["html:23226890:190","html:23226890:191","html:23226890:192","html:23226890:193","html:23226890:194","html:23226890:195","html:23226890:196","html:23226890:197","html:23226890:198","html:23226890:199","html:23226890:200","html:23226890:209","html:23226890:210","html:23226890:211","html:23226890:212"],"line":631,"column":5,"closeStart":36116,"closeEnd":36122},{"id":"html:23226890:190","tag":"div","openStart":35340,"attrEnd":35362,"openEnd":35363,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":632,"column":7,"closeStart":35363,"closeEnd":35369},{"id":"html:23226890:191","tag":"div","openStart":35376,"attrEnd":35394,"openEnd":35395,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":633,"column":7,"closeStart":35395,"closeEnd":35401},{"id":"html:23226890:192","tag":"div","openStart":35408,"attrEnd":35429,"openEnd":35430,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":634,"column":7,"closeStart":35430,"closeEnd":35436},{"id":"html:23226890:193","tag":"div","openStart":35443,"attrEnd":35464,"openEnd":35465,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":635,"column":7,"closeStart":35465,"closeEnd":35471},{"id":"html:23226890:194","tag":"div","openStart":35478,"attrEnd":35499,"openEnd":35500,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":636,"column":7,"closeStart":35500,"closeEnd":35506},{"id":"html:23226890:195","tag":"div","openStart":35513,"attrEnd":35535,"openEnd":35536,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":637,"column":7,"closeStart":35536,"closeEnd":35542},{"id":"html:23226890:196","tag":"div","openStart":35549,"attrEnd":35571,"openEnd":35572,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":638,"column":7,"closeStart":35572,"closeEnd":35578},{"id":"html:23226890:197","tag":"div","openStart":35585,"attrEnd":35607,"openEnd":35608,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":639,"column":7,"closeStart":35608,"closeEnd":35614},{"id":"html:23226890:198","tag":"div","openStart":35621,"attrEnd":35643,"openEnd":35644,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":640,"column":7,"closeStart":35644,"closeEnd":35650},{"id":"html:23226890:199","tag":"div","openStart":35657,"attrEnd":35676,"openEnd":35677,"textRuns":[[35677,35696]],"parentId":"html:23226890:189","childIds":[],"line":641,"column":7,"closeStart":35696,"closeEnd":35702},{"id":"html:23226890:200","tag":"div","openStart":35709,"attrEnd":35729,"openEnd":35730,"textRuns":[[35730,35739],[35787,35796],[35844,35853],[35901,35910],[35958,35965]],"parentId":"html:23226890:189","childIds":["html:23226890:201","html:23226890:203","html:23226890:205","html:23226890:207"],"line":642,"column":7,"closeStart":35965,"closeEnd":35971},{"id":"html:23226890:201","tag":"div","openStart":35739,"attrEnd":35758,"openEnd":35759,"textRuns":[],"parentId":"html:23226890:200","childIds":["html:23226890:202"],"line":643,"column":9,"closeStart":35781,"closeEnd":35787},{"id":"html:23226890:202","tag":"div","openStart":35759,"attrEnd":35774,"openEnd":35775,"textRuns":[],"parentId":"html:23226890:201","childIds":[],"line":643,"column":29,"closeStart":35775,"closeEnd":35781},{"id":"html:23226890:203","tag":"div","openStart":35796,"attrEnd":35815,"openEnd":35816,"textRuns":[],"parentId":"html:23226890:200","childIds":["html:23226890:204"],"line":644,"column":9,"closeStart":35838,"closeEnd":35844},{"id":"html:23226890:204","tag":"div","openStart":35816,"attrEnd":35831,"openEnd":35832,"textRuns":[],"parentId":"html:23226890:203","childIds":[],"line":644,"column":29,"closeStart":35832,"closeEnd":35838},{"id":"html:23226890:205","tag":"div","openStart":35853,"attrEnd":35872,"openEnd":35873,"textRuns":[],"parentId":"html:23226890:200","childIds":["html:23226890:206"],"line":645,"column":9,"closeStart":35895,"closeEnd":35901},{"id":"html:23226890:206","tag":"div","openStart":35873,"attrEnd":35888,"openEnd":35889,"textRuns":[],"parentId":"html:23226890:205","childIds":[],"line":645,"column":29,"closeStart":35889,"closeEnd":35895},{"id":"html:23226890:207","tag":"div","openStart":35910,"attrEnd":35929,"openEnd":35930,"textRuns":[],"parentId":"html:23226890:200","childIds":["html:23226890:208"],"line":646,"column":9,"closeStart":35952,"closeEnd":35958},{"id":"html:23226890:208","tag":"div","openStart":35930,"attrEnd":35945,"openEnd":35946,"textRuns":[],"parentId":"html:23226890:207","childIds":[],"line":646,"column":29,"closeStart":35946,"closeEnd":35952},{"id":"html:23226890:209","tag":"div","openStart":35978,"attrEnd":35999,"openEnd":36000,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":648,"column":7,"closeStart":36000,"closeEnd":36006},{"id":"html:23226890:210","tag":"div","openStart":36013,"attrEnd":36034,"openEnd":36035,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":649,"column":7,"closeStart":36035,"closeEnd":36041},{"id":"html:23226890:211","tag":"div","openStart":36048,"attrEnd":36069,"openEnd":36070,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":650,"column":7,"closeStart":36070,"closeEnd":36076},{"id":"html:23226890:212","tag":"div","openStart":36083,"attrEnd":36104,"openEnd":36105,"textRuns":[],"parentId":"html:23226890:189","childIds":[],"line":651,"column":7,"closeStart":36105,"closeEnd":36111},{"id":"html:23226890:213","tag":"div","openStart":36128,"attrEnd":36153,"openEnd":36154,"textRuns":[[36154,36161],[36219,36224]],"parentId":"html:23226890:184","childIds":["html:23226890:214"],"line":654,"column":5,"closeStart":36224,"closeEnd":36230},{"id":"html:23226890:214","tag":"button","openStart":36161,"attrEnd":36194,"openEnd":36195,"textRuns":[[36195,36210]],"parentId":"html:23226890:213","childIds":[],"line":655,"column":7,"closeStart":36210,"closeEnd":36219},{"id":"html:23226890:215","tag":"p","openStart":36235,"attrEnd":36269,"openEnd":36270,"textRuns":[[36270,36294],[36298,36334]],"parentId":"html:23226890:184","childIds":["html:23226890:216"],"line":657,"column":5,"closeStart":36334,"closeEnd":36338},{"id":"html:23226890:216","tag":"br","openStart":36294,"attrEnd":36297,"openEnd":36298,"textRuns":[],"parentId":"html:23226890:215","childIds":[],"line":657,"column":48,"closeEnd":36298},{"id":"html:23226890:217","tag":"section","openStart":36376,"attrEnd":36402,"openEnd":36403,"textRuns":[[36403,36408],[36653,36659],[37693,37699],[37808,37813],[37895,37898]],"parentId":"html:23226890:94","childIds":["html:23226890:218","html:23226890:223","html:23226890:247","html:23226890:249"],"line":661,"column":3,"closeStart":37898,"closeEnd":37908},{"id":"html:23226890:218","tag":"div","openStart":36408,"attrEnd":36432,"openEnd":36433,"textRuns":[[36433,36440],[36477,36484],[36528,36535],[36642,36647]],"parentId":"html:23226890:217","childIds":["html:23226890:219","html:23226890:220","html:23226890:221"],"line":662,"column":5,"closeStart":36647,"closeEnd":36653},{"id":"html:23226890:219","tag":"div","openStart":36440,"attrEnd":36459,"openEnd":36460,"textRuns":[[36460,36471]],"parentId":"html:23226890:218","childIds":[],"line":663,"column":7,"closeStart":36471,"closeEnd":36477},{"id":"html:23226890:220","tag":"h2","openStart":36484,"attrEnd":36501,"openEnd":36502,"textRuns":[[36502,36523]],"parentId":"html:23226890:218","childIds":[],"line":664,"column":7,"closeStart":36523,"closeEnd":36528},{"id":"html:23226890:221","tag":"p","openStart":36535,"attrEnd":36537,"openEnd":36538,"textRuns":[[36538,36595],[36599,36638]],"parentId":"html:23226890:218","childIds":["html:23226890:222"],"line":665,"column":7,"closeStart":36638,"closeEnd":36642},{"id":"html:23226890:222","tag":"br","openStart":36595,"attrEnd":36598,"openEnd":36599,"textRuns":[],"parentId":"html:23226890:221","childIds":[],"line":665,"column":29,"closeEnd":36599},{"id":"html:23226890:223","tag":"div","openStart":36659,"attrEnd":36692,"openEnd":36693,"textRuns":[[36693,36700],[36826,36833],[36958,36965],[37090,37097],[37222,37229],[37354,37361],[37486,37493],[37618,37625],[37649,37656],[37682,37687]],"parentId":"html:23226890:217","childIds":["html:23226890:224","html:23226890:227","html:23226890:230","html:23226890:233","html:23226890:236","html:23226890:239","html:23226890:242","html:23226890:245","html:23226890:246"],"line":668,"column":5,"closeStart":37687,"closeEnd":37693},{"id":"html:23226890:224","tag":"div","openStart":36700,"attrEnd":36750,"openEnd":36751,"textRuns":[],"parentId":"html:23226890:223","childIds":["html:23226890:225"],"line":669,"column":7,"closeStart":36820,"closeEnd":36826,"styleAttr":[36727,36749]},{"id":"html:23226890:225","tag":"svg","openStart":36751,"attrEnd":36794,"openEnd":36795,"textRuns":[],"parentId":"html:23226890:224","childIds":["html:23226890:226"],"line":669,"column":58,"closeStart":36814,"closeEnd":36820},{"id":"html:23226890:226","tag":"use","openStart":36795,"attrEnd":36812,"openEnd":36814,"textRuns":[],"parentId":"html:23226890:225","childIds":[],"line":669,"column":102},{"id":"html:23226890:227","tag":"div","openStart":36833,"attrEnd":36882,"openEnd":36883,"textRuns":[],"parentId":"html:23226890:223","childIds":["html:23226890:228"],"line":670,"column":7,"closeStart":36952,"closeEnd":36958,"styleAttr":[36860,36881]},{"id":"html:23226890:228","tag":"svg","openStart":36883,"attrEnd":36926,"openEnd":36927,"textRuns":[],"parentId":"html:23226890:227","childIds":["html:23226890:229"],"line":670,"column":57,"closeStart":36946,"closeEnd":36952},{"id":"html:23226890:229","tag":"use","openStart":36927,"attrEnd":36944,"openEnd":36946,"textRuns":[],"parentId":"html:23226890:228","childIds":[],"line":670,"column":101},{"id":"html:23226890:230","tag":"div","openStart":36965,"attrEnd":37014,"openEnd":37015,"textRuns":[],"parentId":"html:23226890:223","childIds":["html:23226890:231"],"line":671,"column":7,"closeStart":37084,"closeEnd":37090,"styleAttr":[36992,37013]},{"id":"html:23226890:231","tag":"svg","openStart":37015,"attrEnd":37058,"openEnd":37059,"textRuns":[],"parentId":"html:23226890:230","childIds":["html:23226890:232"],"line":671,"column":57,"closeStart":37078,"closeEnd":37084},{"id":"html:23226890:232","tag":"use","openStart":37059,"attrEnd":37076,"openEnd":37078,"textRuns":[],"parentId":"html:23226890:231","childIds":[],"line":671,"column":101},{"id":"html:23226890:233","tag":"div","openStart":37097,"attrEnd":37146,"openEnd":37147,"textRuns":[],"parentId":"html:23226890:223","childIds":["html:23226890:234"],"line":672,"column":7,"closeStart":37216,"closeEnd":37222,"styleAttr":[37124,37145]},{"id":"html:23226890:234","tag":"svg","openStart":37147,"attrEnd":37190,"openEnd":37191,"textRuns":[],"parentId":"html:23226890:233","childIds":["html:23226890:235"],"line":672,"column":57,"closeStart":37210,"closeEnd":37216},{"id":"html:23226890:235","tag":"use","openStart":37191,"attrEnd":37208,"openEnd":37210,"textRuns":[],"parentId":"html:23226890:234","childIds":[],"line":672,"column":101},{"id":"html:23226890:236","tag":"div","openStart":37229,"attrEnd":37278,"openEnd":37279,"textRuns":[],"parentId":"html:23226890:223","childIds":["html:23226890:237"],"line":673,"column":7,"closeStart":37348,"closeEnd":37354,"styleAttr":[37256,37277]},{"id":"html:23226890:237","tag":"svg","openStart":37279,"attrEnd":37322,"openEnd":37323,"textRuns":[],"parentId":"html:23226890:236","childIds":["html:23226890:238"],"line":673,"column":57,"closeStart":37342,"closeEnd":37348},{"id":"html:23226890:238","tag":"use","openStart":37323,"attrEnd":37340,"openEnd":37342,"textRuns":[],"parentId":"html:23226890:237","childIds":[],"line":673,"column":101},{"id":"html:23226890:239","tag":"div","openStart":37361,"attrEnd":37410,"openEnd":37411,"textRuns":[],"parentId":"html:23226890:223","childIds":["html:23226890:240"],"line":674,"column":7,"closeStart":37480,"closeEnd":37486,"styleAttr":[37388,37409]},{"id":"html:23226890:240","tag":"svg","openStart":37411,"attrEnd":37454,"openEnd":37455,"textRuns":[],"parentId":"html:23226890:239","childIds":["html:23226890:241"],"line":674,"column":57,"closeStart":37474,"closeEnd":37480},{"id":"html:23226890:241","tag":"use","openStart":37455,"attrEnd":37472,"openEnd":37474,"textRuns":[],"parentId":"html:23226890:240","childIds":[],"line":674,"column":101},{"id":"html:23226890:242","tag":"div","openStart":37493,"attrEnd":37542,"openEnd":37543,"textRuns":[],"parentId":"html:23226890:223","childIds":["html:23226890:243"],"line":675,"column":7,"closeStart":37612,"closeEnd":37618,"styleAttr":[37520,37541]},{"id":"html:23226890:243","tag":"svg","openStart":37543,"attrEnd":37586,"openEnd":37587,"textRuns":[],"parentId":"html:23226890:242","childIds":["html:23226890:244"],"line":675,"column":57,"closeStart":37606,"closeEnd":37612},{"id":"html:23226890:244","tag":"use","openStart":37587,"attrEnd":37604,"openEnd":37606,"textRuns":[],"parentId":"html:23226890:243","childIds":[],"line":675,"column":101},{"id":"html:23226890:245","tag":"div","openStart":37625,"attrEnd":37642,"openEnd":37643,"textRuns":[],"parentId":"html:23226890:223","childIds":[],"line":676,"column":7,"closeStart":37643,"closeEnd":37649},{"id":"html:23226890:246","tag":"div","openStart":37656,"attrEnd":37675,"openEnd":37676,"textRuns":[],"parentId":"html:23226890:223","childIds":[],"line":677,"column":7,"closeStart":37676,"closeEnd":37682},{"id":"html:23226890:247","tag":"div","openStart":37699,"attrEnd":37724,"openEnd":37725,"textRuns":[[37725,37732],[37797,37802]],"parentId":"html:23226890:217","childIds":["html:23226890:248"],"line":680,"column":5,"closeStart":37802,"closeEnd":37808},{"id":"html:23226890:248","tag":"button","openStart":37732,"attrEnd":37764,"openEnd":37765,"textRuns":[[37765,37788]],"parentId":"html:23226890:247","childIds":[],"line":681,"column":7,"closeStart":37788,"closeEnd":37797},{"id":"html:23226890:249","tag":"div","openStart":37813,"attrEnd":37836,"openEnd":37837,"textRuns":[[37837,37853],[37876,37889]],"parentId":"html:23226890:217","childIds":["html:23226890:250"],"line":683,"column":5,"closeStart":37889,"closeEnd":37895},{"id":"html:23226890:250","tag":"b","openStart":37853,"attrEnd":37870,"openEnd":37871,"textRuns":[[37871,37872]],"parentId":"html:23226890:249","childIds":[],"line":683,"column":35,"closeStart":37872,"closeEnd":37876},{"id":"html:23226890:251","tag":"section","openStart":37933,"attrEnd":37956,"openEnd":37957,"textRuns":[[37957,37962],[38144,38149],[40366,40369]],"parentId":"html:23226890:94","childIds":["html:23226890:252","html:23226890:256"],"line":687,"column":3,"closeStart":40369,"closeEnd":40379},{"id":"html:23226890:252","tag":"div","openStart":37962,"attrEnd":37986,"openEnd":37987,"textRuns":[[37987,37994],[38035,38042],[38086,38093],[38133,38138]],"parentId":"html:23226890:251","childIds":["html:23226890:253","html:23226890:254","html:23226890:255"],"line":688,"column":5,"closeStart":38138,"closeEnd":38144},{"id":"html:23226890:253","tag":"div","openStart":37994,"attrEnd":38013,"openEnd":38014,"textRuns":[[38014,38029]],"parentId":"html:23226890:252","childIds":[],"line":689,"column":7,"closeStart":38029,"closeEnd":38035},{"id":"html:23226890:254","tag":"h2","openStart":38042,"attrEnd":38059,"openEnd":38060,"textRuns":[[38060,38081]],"parentId":"html:23226890:252","childIds":[],"line":690,"column":7,"closeStart":38081,"closeEnd":38086},{"id":"html:23226890:255","tag":"p","openStart":38093,"attrEnd":38095,"openEnd":38096,"textRuns":[[38096,38129]],"parentId":"html:23226890:252","childIds":[],"line":691,"column":7,"closeStart":38129,"closeEnd":38133},{"id":"html:23226890:256","tag":"div","openStart":38149,"attrEnd":38167,"openEnd":38168,"textRuns":[[38168,38175],[38539,38546],[38910,38917],[39284,39291],[39640,39647],[39993,40000],[40355,40360]],"parentId":"html:23226890:251","childIds":["html:23226890:257","html:23226890:266","html:23226890:275","html:23226890:284","html:23226890:293","html:23226890:302"],"line":693,"column":5,"closeStart":40360,"closeEnd":40366},{"id":"html:23226890:257","tag":"article","openStart":38175,"attrEnd":38203,"openEnd":38204,"textRuns":[[38204,38213],[38244,38253],[38350,38359],[38420,38429],[38522,38529]],"parentId":"html:23226890:256","childIds":["html:23226890:258","html:23226890:259","html:23226890:262","html:23226890:263"],"line":694,"column":7,"closeStart":38529,"closeEnd":38539},{"id":"html:23226890:258","tag":"span","openStart":38213,"attrEnd":38230,"openEnd":38231,"textRuns":[[38231,38237]],"parentId":"html:23226890:257","childIds":[],"line":695,"column":9,"closeStart":38237,"closeEnd":38244},{"id":"html:23226890:259","tag":"h3","openStart":38253,"attrEnd":38270,"openEnd":38271,"textRuns":[[38271,38277],[38300,38345]],"parentId":"html:23226890:257","childIds":["html:23226890:260","html:23226890:261"],"line":696,"column":9,"closeStart":38345,"closeEnd":38350},{"id":"html:23226890:260","tag":"b","openStart":38277,"attrEnd":38279,"openEnd":38280,"textRuns":[[38280,38292]],"parentId":"html:23226890:259","childIds":[],"line":696,"column":29,"closeStart":38292,"closeEnd":38296},{"id":"html:23226890:261","tag":"br","openStart":38296,"attrEnd":38299,"openEnd":38300,"textRuns":[],"parentId":"html:23226890:259","childIds":[],"line":696,"column":40,"closeEnd":38300},{"id":"html:23226890:262","tag":"p","openStart":38359,"attrEnd":38361,"openEnd":38362,"textRuns":[[38362,38416]],"parentId":"html:23226890:257","childIds":[],"line":697,"column":9,"closeStart":38416,"closeEnd":38420},{"id":"html:23226890:263","tag":"div","openStart":38429,"attrEnd":38446,"openEnd":38447,"textRuns":[],"parentId":"html:23226890:257","childIds":["html:23226890:264"],"line":698,"column":9,"closeStart":38516,"closeEnd":38522},{"id":"html:23226890:264","tag":"svg","openStart":38447,"attrEnd":38490,"openEnd":38491,"textRuns":[],"parentId":"html:23226890:263","childIds":["html:23226890:265"],"line":698,"column":27,"closeStart":38510,"closeEnd":38516},{"id":"html:23226890:265","tag":"use","openStart":38491,"attrEnd":38508,"openEnd":38510,"textRuns":[],"parentId":"html:23226890:264","childIds":[],"line":698,"column":71},{"id":"html:23226890:266","tag":"article","openStart":38546,"attrEnd":38577,"openEnd":38578,"textRuns":[[38578,38587],[38618,38627],[38721,38730],[38791,38800],[38893,38900]],"parentId":"html:23226890:256","childIds":["html:23226890:267","html:23226890:268","html:23226890:271","html:23226890:272"],"line":700,"column":7,"closeStart":38900,"closeEnd":38910},{"id":"html:23226890:267","tag":"span","openStart":38587,"attrEnd":38604,"openEnd":38605,"textRuns":[[38605,38611]],"parentId":"html:23226890:266","childIds":[],"line":701,"column":9,"closeStart":38611,"closeEnd":38618},{"id":"html:23226890:268","tag":"h3","openStart":38627,"attrEnd":38644,"openEnd":38645,"textRuns":[[38645,38651],[38674,38716]],"parentId":"html:23226890:266","childIds":["html:23226890:269","html:23226890:270"],"line":702,"column":9,"closeStart":38716,"closeEnd":38721},{"id":"html:23226890:269","tag":"b","openStart":38651,"attrEnd":38653,"openEnd":38654,"textRuns":[[38654,38666]],"parentId":"html:23226890:268","childIds":[],"line":702,"column":29,"closeStart":38666,"closeEnd":38670},{"id":"html:23226890:270","tag":"br","openStart":38670,"attrEnd":38673,"openEnd":38674,"textRuns":[],"parentId":"html:23226890:268","childIds":[],"line":702,"column":40,"closeEnd":38674},{"id":"html:23226890:271","tag":"p","openStart":38730,"attrEnd":38732,"openEnd":38733,"textRuns":[[38733,38787]],"parentId":"html:23226890:266","childIds":[],"line":703,"column":9,"closeStart":38787,"closeEnd":38791},{"id":"html:23226890:272","tag":"div","openStart":38800,"attrEnd":38817,"openEnd":38818,"textRuns":[],"parentId":"html:23226890:266","childIds":["html:23226890:273"],"line":704,"column":9,"closeStart":38887,"closeEnd":38893},{"id":"html:23226890:273","tag":"svg","openStart":38818,"attrEnd":38861,"openEnd":38862,"textRuns":[],"parentId":"html:23226890:272","childIds":["html:23226890:274"],"line":704,"column":27,"closeStart":38881,"closeEnd":38887},{"id":"html:23226890:274","tag":"use","openStart":38862,"attrEnd":38879,"openEnd":38881,"textRuns":[],"parentId":"html:23226890:273","childIds":[],"line":704,"column":71},{"id":"html:23226890:275","tag":"article","openStart":38917,"attrEnd":38948,"openEnd":38949,"textRuns":[[38949,38958],[38989,38998],[39089,39098],[39165,39174],[39267,39274]],"parentId":"html:23226890:256","childIds":["html:23226890:276","html:23226890:277","html:23226890:280","html:23226890:281"],"line":706,"column":7,"closeStart":39274,"closeEnd":39284},{"id":"html:23226890:276","tag":"span","openStart":38958,"attrEnd":38975,"openEnd":38976,"textRuns":[[38976,38982]],"parentId":"html:23226890:275","childIds":[],"line":707,"column":9,"closeStart":38982,"closeEnd":38989},{"id":"html:23226890:277","tag":"h3","openStart":38998,"attrEnd":39015,"openEnd":39016,"textRuns":[[39016,39022],[39042,39084]],"parentId":"html:23226890:275","childIds":["html:23226890:278","html:23226890:279"],"line":708,"column":9,"closeStart":39084,"closeEnd":39089},{"id":"html:23226890:278","tag":"b","openStart":39022,"attrEnd":39024,"openEnd":39025,"textRuns":[[39025,39034]],"parentId":"html:23226890:277","childIds":[],"line":708,"column":29,"closeStart":39034,"closeEnd":39038},{"id":"html:23226890:279","tag":"br","openStart":39038,"attrEnd":39041,"openEnd":39042,"textRuns":[],"parentId":"html:23226890:277","childIds":[],"line":708,"column":39,"closeEnd":39042},{"id":"html:23226890:280","tag":"p","openStart":39098,"attrEnd":39100,"openEnd":39101,"textRuns":[[39101,39161]],"parentId":"html:23226890:275","childIds":[],"line":709,"column":9,"closeStart":39161,"closeEnd":39165},{"id":"html:23226890:281","tag":"div","openStart":39174,"attrEnd":39191,"openEnd":39192,"textRuns":[],"parentId":"html:23226890:275","childIds":["html:23226890:282"],"line":710,"column":9,"closeStart":39261,"closeEnd":39267},{"id":"html:23226890:282","tag":"svg","openStart":39192,"attrEnd":39235,"openEnd":39236,"textRuns":[],"parentId":"html:23226890:281","childIds":["html:23226890:283"],"line":710,"column":27,"closeStart":39255,"closeEnd":39261},{"id":"html:23226890:283","tag":"use","openStart":39236,"attrEnd":39253,"openEnd":39255,"textRuns":[],"parentId":"html:23226890:282","childIds":[],"line":710,"column":71},{"id":"html:23226890:284","tag":"article","openStart":39291,"attrEnd":39319,"openEnd":39320,"textRuns":[[39320,39329],[39360,39369],[39460,39469],[39521,39530],[39623,39630]],"parentId":"html:23226890:256","childIds":["html:23226890:285","html:23226890:286","html:23226890:289","html:23226890:290"],"line":712,"column":7,"closeStart":39630,"closeEnd":39640},{"id":"html:23226890:285","tag":"span","openStart":39329,"attrEnd":39346,"openEnd":39347,"textRuns":[[39347,39353]],"parentId":"html:23226890:284","childIds":[],"line":713,"column":9,"closeStart":39353,"closeEnd":39360},{"id":"html:23226890:286","tag":"h3","openStart":39369,"attrEnd":39386,"openEnd":39387,"textRuns":[[39387,39393],[39413,39455]],"parentId":"html:23226890:284","childIds":["html:23226890:287","html:23226890:288"],"line":714,"column":9,"closeStart":39455,"closeEnd":39460},{"id":"html:23226890:287","tag":"b","openStart":39393,"attrEnd":39395,"openEnd":39396,"textRuns":[[39396,39405]],"parentId":"html:23226890:286","childIds":[],"line":714,"column":29,"closeStart":39405,"closeEnd":39409},{"id":"html:23226890:288","tag":"br","openStart":39409,"attrEnd":39412,"openEnd":39413,"textRuns":[],"parentId":"html:23226890:286","childIds":[],"line":714,"column":39,"closeEnd":39413},{"id":"html:23226890:289","tag":"p","openStart":39469,"attrEnd":39471,"openEnd":39472,"textRuns":[[39472,39517]],"parentId":"html:23226890:284","childIds":[],"line":715,"column":9,"closeStart":39517,"closeEnd":39521},{"id":"html:23226890:290","tag":"div","openStart":39530,"attrEnd":39547,"openEnd":39548,"textRuns":[],"parentId":"html:23226890:284","childIds":["html:23226890:291"],"line":716,"column":9,"closeStart":39617,"closeEnd":39623},{"id":"html:23226890:291","tag":"svg","openStart":39548,"attrEnd":39591,"openEnd":39592,"textRuns":[],"parentId":"html:23226890:290","childIds":["html:23226890:292"],"line":716,"column":27,"closeStart":39611,"closeEnd":39617},{"id":"html:23226890:292","tag":"use","openStart":39592,"attrEnd":39609,"openEnd":39611,"textRuns":[],"parentId":"html:23226890:291","childIds":[],"line":716,"column":71},{"id":"html:23226890:293","tag":"article","openStart":39647,"attrEnd":39678,"openEnd":39679,"textRuns":[[39679,39688],[39719,39728],[39819,39828],[39874,39883],[39976,39983]],"parentId":"html:23226890:256","childIds":["html:23226890:294","html:23226890:295","html:23226890:298","html:23226890:299"],"line":718,"column":7,"closeStart":39983,"closeEnd":39993},{"id":"html:23226890:294","tag":"span","openStart":39688,"attrEnd":39705,"openEnd":39706,"textRuns":[[39706,39712]],"parentId":"html:23226890:293","childIds":[],"line":719,"column":9,"closeStart":39712,"closeEnd":39719},{"id":"html:23226890:295","tag":"h3","openStart":39728,"attrEnd":39745,"openEnd":39746,"textRuns":[[39746,39752],[39778,39814]],"parentId":"html:23226890:293","childIds":["html:23226890:296","html:23226890:297"],"line":720,"column":9,"closeStart":39814,"closeEnd":39819},{"id":"html:23226890:296","tag":"b","openStart":39752,"attrEnd":39754,"openEnd":39755,"textRuns":[[39755,39770]],"parentId":"html:23226890:295","childIds":[],"line":720,"column":29,"closeStart":39770,"closeEnd":39774},{"id":"html:23226890:297","tag":"br","openStart":39774,"attrEnd":39777,"openEnd":39778,"textRuns":[],"parentId":"html:23226890:295","childIds":[],"line":720,"column":41,"closeEnd":39778},{"id":"html:23226890:298","tag":"p","openStart":39828,"attrEnd":39830,"openEnd":39831,"textRuns":[[39831,39870]],"parentId":"html:23226890:293","childIds":[],"line":721,"column":9,"closeStart":39870,"closeEnd":39874},{"id":"html:23226890:299","tag":"div","openStart":39883,"attrEnd":39900,"openEnd":39901,"textRuns":[],"parentId":"html:23226890:293","childIds":["html:23226890:300"],"line":722,"column":9,"closeStart":39970,"closeEnd":39976},{"id":"html:23226890:300","tag":"svg","openStart":39901,"attrEnd":39944,"openEnd":39945,"textRuns":[],"parentId":"html:23226890:299","childIds":["html:23226890:301"],"line":722,"column":27,"closeStart":39964,"closeEnd":39970},{"id":"html:23226890:301","tag":"use","openStart":39945,"attrEnd":39962,"openEnd":39964,"textRuns":[],"parentId":"html:23226890:300","childIds":[],"line":722,"column":71},{"id":"html:23226890:302","tag":"article","openStart":40000,"attrEnd":40031,"openEnd":40032,"textRuns":[[40032,40041],[40072,40081],[40169,40178],[40236,40245],[40338,40345]],"parentId":"html:23226890:256","childIds":["html:23226890:303","html:23226890:304","html:23226890:307","html:23226890:308"],"line":724,"column":7,"closeStart":40345,"closeEnd":40355},{"id":"html:23226890:303","tag":"span","openStart":40041,"attrEnd":40058,"openEnd":40059,"textRuns":[[40059,40065]],"parentId":"html:23226890:302","childIds":[],"line":725,"column":9,"closeStart":40065,"closeEnd":40072},{"id":"html:23226890:304","tag":"h3","openStart":40081,"attrEnd":40098,"openEnd":40099,"textRuns":[[40099,40105],[40131,40164]],"parentId":"html:23226890:302","childIds":["html:23226890:305","html:23226890:306"],"line":726,"column":9,"closeStart":40164,"closeEnd":40169},{"id":"html:23226890:305","tag":"b","openStart":40105,"attrEnd":40107,"openEnd":40108,"textRuns":[[40108,40123]],"parentId":"html:23226890:304","childIds":[],"line":726,"column":29,"closeStart":40123,"closeEnd":40127},{"id":"html:23226890:306","tag":"br","openStart":40127,"attrEnd":40130,"openEnd":40131,"textRuns":[],"parentId":"html:23226890:304","childIds":[],"line":726,"column":41,"closeEnd":40131},{"id":"html:23226890:307","tag":"p","openStart":40178,"attrEnd":40180,"openEnd":40181,"textRuns":[[40181,40232]],"parentId":"html:23226890:302","childIds":[],"line":727,"column":9,"closeStart":40232,"closeEnd":40236},{"id":"html:23226890:308","tag":"div","openStart":40245,"attrEnd":40262,"openEnd":40263,"textRuns":[],"parentId":"html:23226890:302","childIds":["html:23226890:309"],"line":728,"column":9,"closeStart":40332,"closeEnd":40338},{"id":"html:23226890:309","tag":"svg","openStart":40263,"attrEnd":40306,"openEnd":40307,"textRuns":[],"parentId":"html:23226890:308","childIds":["html:23226890:310"],"line":728,"column":27,"closeStart":40326,"closeEnd":40332},{"id":"html:23226890:310","tag":"use","openStart":40307,"attrEnd":40324,"openEnd":40326,"textRuns":[],"parentId":"html:23226890:309","childIds":[],"line":728,"column":71},{"id":"html:23226890:311","tag":"section","openStart":40398,"attrEnd":40421,"openEnd":40422,"textRuns":[[40422,40427],[40556,40561],[40744,40747]],"parentId":"html:23226890:94","childIds":["html:23226890:312","html:23226890:315"],"line":734,"column":3,"closeStart":40747,"closeEnd":40757},{"id":"html:23226890:312","tag":"div","openStart":40427,"attrEnd":40451,"openEnd":40452,"textRuns":[[40452,40459],[40500,40507],[40545,40550]],"parentId":"html:23226890:311","childIds":["html:23226890:313","html:23226890:314"],"line":735,"column":5,"closeStart":40550,"closeEnd":40556},{"id":"html:23226890:313","tag":"div","openStart":40459,"attrEnd":40478,"openEnd":40479,"textRuns":[[40479,40494]],"parentId":"html:23226890:312","childIds":[],"line":736,"column":7,"closeStart":40494,"closeEnd":40500},{"id":"html:23226890:314","tag":"h2","openStart":40507,"attrEnd":40524,"openEnd":40525,"textRuns":[[40525,40540]],"parentId":"html:23226890:312","childIds":[],"line":737,"column":7,"closeStart":40540,"closeEnd":40545},{"id":"html:23226890:315","tag":"div","openStart":40561,"attrEnd":40597,"openEnd":40598,"textRuns":[[40598,40605],[40633,40640],[40667,40674],[40733,40738]],"parentId":"html:23226890:311","childIds":["html:23226890:316","html:23226890:317","html:23226890:318"],"line":739,"column":5,"closeStart":40738,"closeEnd":40744},{"id":"html:23226890:316","tag":"div","openStart":40605,"attrEnd":40620,"openEnd":40621,"textRuns":[[40621,40627]],"parentId":"html:23226890:315","childIds":[],"line":740,"column":7,"closeStart":40627,"closeEnd":40633},{"id":"html:23226890:317","tag":"div","openStart":40640,"attrEnd":40660,"openEnd":40661,"textRuns":[],"parentId":"html:23226890:315","childIds":[],"line":741,"column":7,"closeStart":40661,"closeEnd":40667},{"id":"html:23226890:318","tag":"div","openStart":40674,"attrEnd":40707,"openEnd":40708,"textRuns":[[40708,40727]],"parentId":"html:23226890:315","childIds":[],"line":742,"column":7,"closeStart":40727,"closeEnd":40733},{"id":"html:23226890:319","tag":"section","openStart":40779,"attrEnd":40803,"openEnd":40804,"textRuns":[[40804,40809],[40947,40952],[41214,41219],[41301,41304]],"parentId":"html:23226890:94","childIds":["html:23226890:320","html:23226890:323","html:23226890:328"],"line":747,"column":3,"closeStart":41304,"closeEnd":41314},{"id":"html:23226890:320","tag":"div","openStart":40809,"attrEnd":40833,"openEnd":40834,"textRuns":[[40834,40841],[40882,40889],[40936,40941]],"parentId":"html:23226890:319","childIds":["html:23226890:321","html:23226890:322"],"line":748,"column":5,"closeStart":40941,"closeEnd":40947},{"id":"html:23226890:321","tag":"div","openStart":40841,"attrEnd":40860,"openEnd":40861,"textRuns":[[40861,40876]],"parentId":"html:23226890:320","childIds":[],"line":749,"column":7,"closeStart":40876,"closeEnd":40882},{"id":"html:23226890:322","tag":"h2","openStart":40889,"attrEnd":40906,"openEnd":40907,"textRuns":[[40907,40931]],"parentId":"html:23226890:320","childIds":[],"line":750,"column":7,"closeStart":40931,"closeEnd":40936},{"id":"html:23226890:323","tag":"div","openStart":40952,"attrEnd":41001,"openEnd":41002,"textRuns":[[41002,41009],[41052,41059],[41135,41142],[41203,41208]],"parentId":"html:23226890:319","childIds":["html:23226890:324","html:23226890:325","html:23226890:327"],"line":752,"column":5,"closeStart":41208,"closeEnd":41214},{"id":"html:23226890:324","tag":"div","openStart":41009,"attrEnd":41030,"openEnd":41031,"textRuns":[[41031,41046]],"parentId":"html:23226890:323","childIds":[],"line":753,"column":7,"closeStart":41046,"closeEnd":41052},{"id":"html:23226890:325","tag":"div","openStart":41059,"attrEnd":41091,"openEnd":41092,"textRuns":[[41092,41107],[41111,41129]],"parentId":"html:23226890:323","childIds":["html:23226890:326"],"line":754,"column":7,"closeStart":41129,"closeEnd":41135},{"id":"html:23226890:326","tag":"br","openStart":41107,"attrEnd":41110,"openEnd":41111,"textRuns":[],"parentId":"html:23226890:325","childIds":[],"line":754,"column":45,"closeEnd":41111},{"id":"html:23226890:327","tag":"div","openStart":41142,"attrEnd":41172,"openEnd":41173,"textRuns":[[41173,41197]],"parentId":"html:23226890:323","childIds":[],"line":755,"column":7,"closeStart":41197,"closeEnd":41203},{"id":"html:23226890:328","tag":"button","openStart":41219,"attrEnd":41276,"openEnd":41277,"textRuns":[[41277,41292]],"parentId":"html:23226890:319","childIds":[],"line":757,"column":5,"closeStart":41292,"closeEnd":41301,"styleAttr":[41259,41275]},{"id":"html:23226890:329","tag":"section","openStart":41342,"attrEnd":41364,"openEnd":41365,"textRuns":[[41365,41370],[41573,41578],[41646,41651],[41717,41720]],"parentId":"html:23226890:94","childIds":["html:23226890:330","html:23226890:334","html:23226890:335"],"line":761,"column":3,"closeStart":41720,"closeEnd":41730},{"id":"html:23226890:330","tag":"div","openStart":41370,"attrEnd":41394,"openEnd":41395,"textRuns":[[41395,41402],[41443,41450],[41497,41504],[41562,41567]],"parentId":"html:23226890:329","childIds":["html:23226890:331","html:23226890:332","html:23226890:333"],"line":762,"column":5,"closeStart":41567,"closeEnd":41573},{"id":"html:23226890:331","tag":"div","openStart":41402,"attrEnd":41421,"openEnd":41422,"textRuns":[[41422,41437]],"parentId":"html:23226890:330","childIds":[],"line":763,"column":7,"closeStart":41437,"closeEnd":41443},{"id":"html:23226890:332","tag":"h2","openStart":41450,"attrEnd":41467,"openEnd":41468,"textRuns":[[41468,41492]],"parentId":"html:23226890:330","childIds":[],"line":764,"column":7,"closeStart":41492,"closeEnd":41497},{"id":"html:23226890:333","tag":"p","openStart":41504,"attrEnd":41506,"openEnd":41507,"textRuns":[[41507,41558]],"parentId":"html:23226890:330","childIds":[],"line":765,"column":7,"closeStart":41558,"closeEnd":41562},{"id":"html:23226890:334","tag":"button","openStart":41578,"attrEnd":41617,"openEnd":41618,"textRuns":[[41618,41637]],"parentId":"html:23226890:329","childIds":[],"line":767,"column":5,"closeStart":41637,"closeEnd":41646},{"id":"html:23226890:335","tag":"p","openStart":41651,"attrEnd":41679,"openEnd":41680,"textRuns":[[41680,41713]],"parentId":"html:23226890:329","childIds":[],"line":768,"column":5,"closeStart":41713,"closeEnd":41717},{"id":"html:23226890:336","tag":"footer","openStart":41740,"attrEnd":41747,"openEnd":41748,"textRuns":[[41748,41751],[41846,41849],[41917,41920],[41969,41972],[42005,42008],[42249,42250]],"parentId":"html:23226890:5","childIds":["html:23226890:337","html:23226890:340","html:23226890:341","html:23226890:342","html:23226890:343"],"line":772,"column":1,"closeStart":42250,"closeEnd":42259},{"id":"html:23226890:337","tag":"div","openStart":41751,"attrEnd":41770,"openEnd":41771,"textRuns":[],"parentId":"html:23226890:336","childIds":["html:23226890:338"],"line":773,"column":3,"closeStart":41840,"closeEnd":41846},{"id":"html:23226890:338","tag":"svg","openStart":41771,"attrEnd":41814,"openEnd":41815,"textRuns":[],"parentId":"html:23226890:337","childIds":["html:23226890:339"],"line":773,"column":23,"closeStart":41834,"closeEnd":41840},{"id":"html:23226890:339","tag":"use","openStart":41815,"attrEnd":41832,"openEnd":41834,"textRuns":[],"parentId":"html:23226890:338","childIds":[],"line":773,"column":67},{"id":"html:23226890:340","tag":"p","openStart":41849,"attrEnd":41862,"openEnd":41863,"textRuns":[[41863,41913]],"parentId":"html:23226890:336","childIds":[],"line":774,"column":3,"closeStart":41913,"closeEnd":41917},{"id":"html:23226890:341","tag":"p","openStart":41920,"attrEnd":41939,"openEnd":41940,"textRuns":[[41940,41965]],"parentId":"html:23226890:336","childIds":[],"line":775,"column":3,"closeStart":41965,"closeEnd":41969},{"id":"html:23226890:342","tag":"p","openStart":41972,"attrEnd":41985,"openEnd":41986,"textRuns":[[41986,42001]],"parentId":"html:23226890:336","childIds":[],"line":776,"column":3,"closeStart":42001,"closeEnd":42005},{"id":"html:23226890:343","tag":"div","openStart":42008,"attrEnd":42030,"openEnd":42031,"textRuns":[[42031,42036],[42082,42177],[42181,42243]],"parentId":"html:23226890:336","childIds":["html:23226890:344","html:23226890:345"],"line":777,"column":3,"closeStart":42243,"closeEnd":42249},{"id":"html:23226890:344","tag":"strong","openStart":42036,"attrEnd":42043,"openEnd":42044,"textRuns":[[42044,42073]],"parentId":"html:23226890:343","childIds":[],"line":778,"column":5,"closeStart":42073,"closeEnd":42082},{"id":"html:23226890:345","tag":"br","openStart":42177,"attrEnd":42180,"openEnd":42181,"textRuns":[],"parentId":"html:23226890:343","childIds":[],"line":779,"column":35,"closeEnd":42181}]}</script>
+<meta charset="UTF-8" data-inspector-id="html:23226890:2">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" data-inspector-id="html:23226890:3">
+<title>妈妈 · 生日快乐</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@200;300;400;600&family=Noto+Sans+SC:wght@300;400;500&display=swap" data-inspector-id="html:23226890:4">
+<style>
+:root{
+  --bg:#fffaf3;
+  --ink:#3a2d26;
+  --ink-2:#6b5a4e;
+  --ink-3:#a08d7e;
+  --gold:#b98f4e;
+  --gold-2:#dcc094;
+  --gold-3:#f0ddbb;
+  --rose:#e0b3a4;
+  --rose-deep:#cf9a92;
+  --sage:#a9b9a7;
+  --line:rgba(185,143,78,.22);
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  overflow-x:hidden;
+}
+.serif{font-family:"Noto Serif SC","Songti SC","STSong",serif;}
+svg{display:block;}
+.carn-svg{width:100%;height:100%;}
+.carn-svg use{fill:currentColor;}
+
+/* 顶部进度 */
+#progress{position:fixed;top:0;left:0;height:2px;width:0;z-index:600;
+  background:linear-gradient(90deg,var(--rose),var(--gold));transition:width .08s linear;}
+
+/* ========== 开机 ========== */
+#boot{
+  position:fixed;inset:0;z-index:1000;
+  background:radial-gradient(95% 75% at 50% 14%, #fffaf2 0%, #fcecdd 38%, #f8dcc8 68%, #f4ceb6 100%);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  transition:opacity 1s ease, transform 1.2s cubic-bezier(.3,.9,.2,1), visibility 1s;
+  overflow:hidden;
+}
+#boot.hide{opacity:0;transform:scale(1.08);visibility:hidden;pointer-events:none;}
+#boot::before,#boot::after{content:"";position:absolute;border-radius:50%;filter:blur(70px);opacity:.6;}
+#boot::before{width:62vw;height:62vw;left:-20vw;top:-16vw;background:rgba(224,179,164,.45);}
+#boot::after{width:58vw;height:58vw;right:-18vw;bottom:-14vw;background:rgba(220,192,148,.46);}
+
+.boot-inner{position:relative;z-index:2;text-align:center;padding:0 24px;}
+.bloom{width:min(50vw,220px);height:min(50vw,220px);margin:0 auto 18px;position:relative;}
+.bloom svg{width:100%;height:100%;overflow:visible;}
+.bloom path,.bloom circle{
+  stroke:var(--gold);fill:none;stroke-width:1.2;stroke-linecap:round;
+  stroke-dasharray:900;stroke-dashoffset:900;
+  animation:draw 2.8s cubic-bezier(.4,.05,.3,1) forwards;
+}
+.bloom path:nth-child(2n){animation-delay:.2s;stroke:rgba(224,179,164,.95);}
+.bloom .halo{position:absolute;inset:-24%;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,240,222,.95),transparent 64%);
+  animation:halo 4.2s ease-in-out infinite;}
+@keyframes halo{0%,100%{transform:scale(.94);opacity:.7;}50%{transform:scale(1.08);opacity:1;}}
+@keyframes draw{to{stroke-dashoffset:0;}}
+.boot-kicker{font-size:11px;letter-spacing:.42em;color:var(--gold);margin-bottom:14px;
+  opacity:0;animation:up .9s .3s ease forwards;}
+.boot-name{font-size:clamp(30px,7.4vw,46px);font-weight:300;letter-spacing:.32em;color:var(--ink);
+  opacity:0;animation:up 1.1s .5s ease forwards;}
+.boot-sub{margin-top:14px;font-size:12px;letter-spacing:.24em;color:var(--ink-2);line-height:2.1;
+  opacity:0;animation:up 1s .8s ease forwards;}
+.boot-btn{
+  margin-top:32px;padding:15px 46px;border-radius:100px;
+  border:1px solid rgba(185,143,78,.55);
+  background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(255,241,228,.88));
+  color:var(--ink);font-size:13px;letter-spacing:.32em;font-family:inherit;cursor:pointer;
+  box-shadow:0 18px 40px -24px rgba(185,143,78,.9);
+  opacity:0;animation:up 1s 1.1s ease forwards, pulse 2.6s 1.6s ease-in-out infinite;
+  transition:transform .3s ease,box-shadow .3s ease;
+}
+.boot-btn:hover{transform:translateY(-2px);}
+.boot-mute{display:block;margin:18px auto 0;background:none;border:none;cursor:pointer;
+  font-size:11px;letter-spacing:.2em;color:var(--ink-3);font-family:inherit;
+  opacity:0;animation:up 1s 1.35s ease forwards;}
+@keyframes pulse{0%,100%{box-shadow:0 18px 40px -24px rgba(185,143,78,.7);}50%{box-shadow:0 18px 56px -20px rgba(185,143,78,1);}}
+@keyframes up{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:none;}}
+
+/* ========== 下滑引导 ========== */
+#scrollGuide{
+  position:fixed;left:50%;bottom:26px;transform:translateX(-50%);z-index:700;
+  display:flex;flex-direction:column;align-items:center;gap:8px;
+  padding:10px 24px;border-radius:100px;
+  background:rgba(255,250,243,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  border:1px solid rgba(185,143,78,.28);
+  color:var(--ink-2);font-size:10px;letter-spacing:.24em;
+  opacity:0;transition:opacity .6s ease, transform .6s ease;
+  pointer-events:none;
+}
+#scrollGuide.show{opacity:1;transform:translateX(-50%) translateY(0);}
+#scrollGuide.hide{opacity:0;transform:translateX(-50%) translateY(20px);}
+#scrollGuide .chev{display:flex;flex-direction:column;align-items:center;gap:2px;}
+#scrollGuide .chev span{
+  display:block;width:7px;height:7px;border-right:1px solid var(--gold);border-bottom:1px solid var(--gold);
+  transform:rotate(45deg);animation:chev 1.8s ease-in-out infinite;
+}
+#scrollGuide .chev span:nth-child(2){animation-delay:.2s;opacity:.7;}
+#scrollGuide .chev span:nth-child(3){animation-delay:.4s;opacity:.4;}
+@keyframes chev{0%,100%{transform:rotate(45deg) translate(0,0);}50%{transform:rotate(45deg) translate(4px,4px);}}
+
+/* ========== 音乐播放器 ========== */
+#player{
+  position:fixed;right:18px;bottom:18px;z-index:800;
+  display:flex;align-items:center;gap:9px;
+  padding:9px 13px 9px 11px;border-radius:100px;
+  background:rgba(255,251,245,.82);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  border:1px solid rgba(185,143,78,.22);
+  box-shadow:0 16px 40px -26px rgba(58,45,38,.6);
+  transform:translateY(120px);opacity:0;transition:all .8s cubic-bezier(.2,.9,.3,1);
+}
+#player.show{transform:none;opacity:1;}
+.pl-disc{width:28px;height:28px;border-radius:50%;flex:0 0 auto;position:relative;
+  background:conic-gradient(from 0deg,#f4e3cf,#e7c9ae,#f4e3cf,#dcbb9d,#f4e3cf);
+  box-shadow:inset 0 0 0 3px rgba(255,252,247,.9),0 2px 8px rgba(58,45,38,.16);}
+.pl-disc::after{content:"";position:absolute;inset:9px;border-radius:50%;background:#fff9f1;
+  box-shadow:inset 0 0 0 2px rgba(185,143,78,.35);}
+.pl-disc.spin{animation:spin 8s linear infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.pl-mid{display:flex;flex-direction:column;gap:4px;min-width:68px;}
+.pl-name{font-size:11px;letter-spacing:.16em;color:var(--ink);}
+.pl-bars{display:flex;align-items:flex-end;gap:2px;height:9px;}
+.pl-bars span{width:2px;height:3px;background:var(--gold);opacity:.55;border-radius:1px;transition:height .12s linear;}
+.pl-btn{width:27px;height:27px;border-radius:50%;border:none;background:transparent;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink-2);
+  transition:background .25s ease,color .25s ease;}
+.pl-btn:hover{background:rgba(185,143,78,.12);color:var(--ink);}
+.pl-btn svg{width:12px;height:12px;fill:currentColor;}
+.pl-btn.off{opacity:.42;}
+.pl-vol{width:50px;display:flex;align-items:center;}
+.pl-vol input{-webkit-appearance:none;appearance:none;width:50px;height:2px;border-radius:2px;
+  background:rgba(185,143,78,.3);outline:none;}
+.pl-vol input::-webkit-slider-thumb{-webkit-appearance:none;width:9px;height:9px;border-radius:50%;
+  background:var(--gold);box-shadow:0 0 0 3px rgba(255,251,245,.9);cursor:pointer;}
+@media(max-width:640px){
+  #player{left:50%;right:auto;transform:translate(-50%,120px);bottom:12px;padding:8px 10px;gap:6px;}
+  #player.show{transform:translate(-50%,0);}
+  .pl-vol{display:none;}
+  .pl-mid{min-width:56px;}
+  #scrollGuide{bottom:70px;}
+}
+
+/* ========== 侧边工具 ========== */
+#tools{position:fixed;right:16px;top:16px;z-index:800;display:flex;flex-direction:column;gap:8px;
+  opacity:0;transition:opacity .7s ease .3s;}
+#tools.show{opacity:1;}
+.tool{width:33px;height:33px;border-radius:50%;border:1px solid rgba(185,143,78,.25);
+  background:rgba(255,251,245,.8);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--ink-2);
+  box-shadow:0 10px 26px -20px rgba(58,45,38,.6);transition:all .25s ease;}
+.tool:hover{color:var(--ink);border-color:rgba(185,143,78,.5);}
+.tool svg{width:13px;height:13px;fill:currentColor;}
+
+/* ========== 背景 ========== */
+.bg{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+.bg .orb{border-radius:50%;filter:blur(74px);position:absolute;}
+.orb1{width:58vw;height:58vw;left:-16vw;top:-12vh;background:rgba(224,179,164,.34);}
+.orb2{width:50vw;height:50vw;right:-14vw;top:26vh;background:rgba(220,192,148,.32);}
+.orb3{width:52vw;height:52vw;left:14vw;bottom:-20vh;background:rgba(169,185,167,.22);}
+#petals{position:fixed;inset:0;z-index:1;pointer-events:none;}
+#confetti{position:fixed;inset:0;z-index:900;pointer-events:none;}
+
+/* ========== 通用 ========== */
+main{position:relative;z-index:2;}
+.reveal{opacity:0;transform:translateY(32px);transition:opacity 1.1s ease,transform 1.1s cubic-bezier(.2,.9,.3,1);}
+.reveal.in{opacity:1;transform:none;}
+.reveal.d1{transition-delay:.12s;}
+.reveal.d2{transition-delay:.24s;}
+.head{text-align:center;margin-bottom:42px;position:relative;}
+.head .kicker{font-size:11px;color:var(--gold);letter-spacing:.42em;margin-bottom:12px;}
+.head h2{font-size:clamp(20px,4.2vw,28px);font-weight:300;letter-spacing:.26em;}
+.head p{margin-top:14px;font-size:12px;letter-spacing:.16em;color:var(--ink-3);line-height:2;}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 auto 34px;width:min(64vw,300px);}
+.orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(185,143,78,.5));}
+.orn i:last-child{background:linear-gradient(90deg,rgba(185,143,78,.5),transparent);}
+.orn b{width:6px;height:6px;border:1px solid var(--gold);transform:rotate(45deg);}
+
+/* ========== 首屏 ========== */
+.hero{
+  min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:13vh 24px 16vh;text-align:center;position:relative;
+  background:
+    radial-gradient(120% 80% at 50% 0%, #fffaf3 0%, #fdf0e4 44%, #fbe2d2 100%);
+}
+.hero-frame{position:absolute;inset:22px;border:1px solid rgba(185,143,78,.18);pointer-events:none;}
+.hero-frame::before,.hero-frame::after{content:"";position:absolute;width:56px;height:56px;
+  border:1px solid rgba(185,143,78,.42);}
+.hero-frame::before{left:-1px;top:-1px;border-right:none;border-bottom:none;}
+.hero-frame::after{right:-1px;bottom:-1px;border-left:none;border-top:none;}
+.hero-carn{position:absolute;width:92px;color:#e4b6b0;opacity:.5;pointer-events:none;will-change:transform;}
+.hero-carn.l1{left:4%;bottom:12%;transform:rotate(-14deg);}
+.hero-carn.l2{right:4%;top:12%;transform:rotate(140deg);}
+.hero-carn.l3{left:11%;top:11%;width:58px;transform:rotate(18deg);opacity:.3;}
+.hero-kicker{font-size:10px;letter-spacing:.42em;color:var(--gold);margin-bottom:22px;
+  opacity:0;animation:up 1s .2s ease forwards;}
+.hero-name{font-size:clamp(14px,3.2vw,18px);letter-spacing:.42em;color:var(--ink-2);margin-bottom:10px;
+  opacity:0;animation:up 1s .55s ease forwards;}
+.hero-title{font-size:clamp(48px,12.4vw,100px);font-weight:200;letter-spacing:.08em;line-height:1.16;
+  opacity:0;animation:up 1.3s .8s ease forwards;}
+.hero-rule{width:0;height:1px;margin:30px auto 20px;
+  background:linear-gradient(90deg,transparent,rgba(185,143,78,.7),transparent);
+  animation:grow 1.6s 1.25s ease forwards;}
+@keyframes grow{to{width:min(66vw,320px);}}
+.hero-sub{font-size:12px;letter-spacing:.22em;color:var(--ink-2);line-height:2.1;
+  opacity:0;animation:up 1s 1.4s ease forwards;}
+.hero-sub b{font-weight:400;color:var(--gold);}
+.hero-tags{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;
+  opacity:0;animation:up 1s 1.6s ease forwards;}
+.hero-tags span{font-size:10px;letter-spacing:.18em;color:var(--ink-3);
+  border:1px solid rgba(185,143,78,.24);border-radius:100px;padding:6px 14px;background:rgba(255,252,246,.5);}
+.hero-down{
+  margin-top:38px;display:inline-flex;align-items:center;gap:10px;
+  padding:12px 28px;border-radius:100px;border:1px solid rgba(185,143,78,.4);
+  background:rgba(255,252,247,.65);color:var(--ink-2);font-size:11px;letter-spacing:.24em;
+  cursor:pointer;font-family:inherit;opacity:0;animation:up 1s 1.85s ease forwards;
+  transition:all .3s ease;
+}
+.hero-down:hover{background:rgba(255,247,238,.95);border-color:var(--gold);color:var(--ink);}
+.hero-down .arrow{display:inline-block;transform:translateY(-2px);animation:bob 1.8s ease-in-out infinite;}
+@keyframes bob{0%,100%{transform:translateY(-2px);}50%{transform:translateY(3px);}}
+
+/* ========== 相片 & 实时 ========== */
+.portrait-sec{padding:11vh 22px 12vh;background:linear-gradient(180deg,#fbe2d2 0%,#fff9f1 26%,#fffaf3 100%);}
+.portrait-wrap{max-width:1000px;margin:0 auto;display:grid;
+  grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:clamp(26px,4.5vw,60px);align-items:center;}
+.frame-wrap{position:relative;}
+.frame{position:relative;padding:13px;background:linear-gradient(150deg,#fffdfa,#f6ead9);
+  border:1px solid rgba(185,143,78,.36);
+  box-shadow:0 34px 74px -46px rgba(58,45,38,.62);}
+.frame::before{content:"";position:absolute;inset:6px;border:1px solid rgba(185,143,78,.2);z-index:2;pointer-events:none;}
+.frame img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover;object-position:50% 28%;}
+.frame .frame-carn{position:absolute;width:72px;height:100px;color:#e6b7b2;z-index:3;pointer-events:none;opacity:.92;}
+.frame .frame-carn.fc1{right:-16px;bottom:-20px;transform:rotate(24deg);}
+.frame .frame-carn.fc2{left:-14px;top:-16px;transform:rotate(200deg);width:54px;height:76px;opacity:.6;}
+.caption{margin-top:16px;text-align:center;font-size:11px;letter-spacing:.24em;color:var(--ink-3);line-height:2;}
+.portrait-copy .kicker{font-size:11px;color:var(--gold);letter-spacing:.42em;margin-bottom:14px;}
+.portrait-copy h2{font-size:clamp(22px,4.6vw,30px);font-weight:300;letter-spacing:.2em;line-height:1.72;}
+.portrait-copy .quote{margin-top:18px;font-size:clamp(13px,3.1vw,15px);line-height:2.3;letter-spacing:.1em;
+  color:var(--ink-2);padding-left:16px;border-left:1px solid rgba(185,143,78,.42);}
+.live-panel{margin-top:32px;}
+.live-label{display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.24em;color:var(--ink-3);}
+.live-dot{width:6px;height:6px;border-radius:50%;background:var(--rose-deep);animation:dotPulse 2s infinite;}
+@keyframes dotPulse{0%{box-shadow:0 0 0 0 rgba(207,154,146,.65);}70%{box-shadow:0 0 0 10px rgba(207,154,146,0);}100%{box-shadow:0 0 0 0 rgba(207,154,146,0);}}
+.live-title{margin-top:12px;font-size:clamp(14px,3.3vw,16px);letter-spacing:.1em;line-height:1.95;color:var(--ink);}
+.live-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:7px;margin-top:15px;}
+.live-cell{background:linear-gradient(#fffdfa,#fdf4ea);border:1px solid rgba(185,143,78,.2);
+  padding:11px 3px 9px;text-align:center;position:relative;overflow:hidden;}
+.live-cell .v{font-family:"Noto Serif SC",serif;font-size:clamp(18px,4.3vw,27px);font-weight:300;line-height:1;
+  font-variant-numeric:tabular-nums;}
+.live-cell .k{margin-top:6px;font-size:9px;letter-spacing:.16em;color:var(--ink-3);}
+.live-cell.flash{animation:flash .9s ease;}
+@keyframes flash{0%{background:#fbe9dc;}100%{background:linear-gradient(#fffdfa,#fdf4ea);}}
+.bj-time{margin-top:13px;font-size:10px;letter-spacing:.18em;color:var(--ink-3);font-variant-numeric:tabular-nums;}
+.bj-time b{font-weight:400;color:var(--gold);}
+@media(max-width:780px){
+  .portrait-wrap{grid-template-columns:1fr;}
+  .frame-wrap{max-width:310px;margin:0 auto;}
+}
+
+/* ========== 数字 ========== */
+.stats{padding:13vh 22px 9vh;text-align:center;background:#fffaf3;}
+.stats-grid{display:flex;flex-wrap:wrap;justify-content:center;max-width:800px;margin:38px auto 0;}
+.stat{flex:1 1 200px;padding:10px 18px;position:relative;}
+.stat+.stat::before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);
+  width:1px;height:52px;background:var(--line);}
+.stat .num{font-size:clamp(38px,8.6vw,60px);font-weight:200;line-height:1.1;font-variant-numeric:tabular-nums;}
+.stat .unit{font-size:12px;letter-spacing:.2em;color:var(--ink-3);margin-left:5px;}
+.stat .cap{margin-top:8px;font-size:11px;letter-spacing:.22em;color:var(--ink-2);}
+@media(max-width:560px){
+  .stat{flex:1 1 100%;padding:16px 10px;}
+  .stat+.stat::before{display:none;}
+}
+
+/* ========== 生日蛋糕 ========== */
+.cake-sec{padding:11vh 22px 13vh;text-align:center;position:relative;overflow:hidden;
+  background:radial-gradient(100% 70% at 50% 30%,#fdf1e4 0%,#fff9f1 60%,#fffaf3 100%);}
+.cake-stage{position:relative;width:min(88vw,360px);height:340px;margin:10px auto 0;}
+.cake-glow{position:absolute;left:50%;top:36%;transform:translate(-50%,-50%);
+  width:300px;height:300px;border-radius:50%;filter:blur(40px);
+  background:radial-gradient(circle,rgba(255,214,160,.45),transparent 66%);
+  opacity:.45;transition:opacity .8s ease;}
+.cake-stage.lit .cake-glow{opacity:.95;}
+.plate{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);
+  width:292px;height:20px;border-radius:50%;
+  background:linear-gradient(#f7ecdc,#e3d2bb);
+  box-shadow:0 22px 40px -20px rgba(58,45,38,.42),inset 0 2px 0 rgba(255,255,255,.7);}
+.tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:10px;
+  background:linear-gradient(180deg,#fffaf2,#f2e0c9);
+  box-shadow:inset 0 -10px 18px rgba(203,175,136,.24),0 14px 26px -18px rgba(58,45,38,.4);}
+.tier::before{content:"";position:absolute;left:0;right:0;top:0;height:26%;
+  border-radius:10px 10px 46% 46%/10px 10px 26% 26%;
+  background:linear-gradient(#fffdf8,#fff6e9);
+  box-shadow:0 4px 8px rgba(255,255,255,.7);}
+.tier::after{content:"";position:absolute;left:6%;right:6%;top:14%;height:12px;
+  background:radial-gradient(circle at 10% 50%,rgba(224,179,164,.55) 0 3px,transparent 3px) repeat-x;
+  background-size:22px 12px;opacity:.8;}
+.tier.bot{width:244px;height:88px;bottom:36px;}
+.tier.mid{width:190px;height:74px;bottom:118px;}
+.tier.top{width:138px;height:64px;bottom:188px;}
+.tier.top::after{opacity:.6;}
+.cherry{position:absolute;width:14px;height:14px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#f08b81,#c9504b);
+  box-shadow:0 2px 4px rgba(120,40,35,.3);}
+.cherry.c1{left:12%;bottom:78px;}
+.cherry.c2{right:14%;bottom:70px;}
+.cherry.c3{left:22%;bottom:150px;}
+.cherry.c4{right:20%;bottom:146px;}
+.candles{position:absolute;bottom:246px;left:50%;transform:translateX(-50%);
+  display:flex;gap:16px;align-items:flex-end;}
+.candle{position:relative;width:10px;height:56px;border-radius:5px;
+  background:linear-gradient(90deg,#f8e9d2,#fffaf1,#eeddc1);
+  box-shadow:0 2px 8px rgba(58,45,38,.14);}
+.candle .fl{position:absolute;top:-24px;left:50%;transform:translateX(-50%) scale(.2);
+  width:17px;height:26px;border-radius:50% 50% 46% 46%/62% 62% 38% 38%;
+  background:radial-gradient(circle at 50% 66%,#fffce8 0%,#ffe3a0 44%,#f6ad4e 76%,rgba(246,173,78,0) 92%);
+  opacity:0;transition:opacity .45s ease,transform .8s cubic-bezier(.2,1.6,.4,1);
+  box-shadow:0 0 26px 8px rgba(255,196,110,.4);}
+.cake-stage.lit .candle .fl{opacity:1;transform:translateX(-50%) scale(1);animation:flick 1.5s ease-in-out infinite;}
+@keyframes flick{0%,100%{transform:translateX(-50%) scale(1) rotate(-1.4deg);}50%{transform:translateX(-50%) scale(1.07,.93) rotate(1.4deg);}}
+.topper{position:absolute;bottom:268px;left:50%;transform:translateX(-50%);
+  padding:4px 14px;border-radius:100px;border:1px solid rgba(185,143,78,.4);
+  background:rgba(255,251,243,.9);font-family:"Noto Serif SC",serif;
+  font-size:13px;letter-spacing:.2em;color:var(--gold);box-shadow:0 8px 18px -12px rgba(58,45,38,.4);}
+.spark{position:absolute;width:5px;height:5px;border-radius:50%;background:var(--gold-2);
+  opacity:.5;animation:spark 3.6s ease-in-out infinite;}
+.spark.s1{left:5%;top:34%;animation-delay:.4s;}
+.spark.s2{right:6%;top:46%;animation-delay:1.2s;}
+.spark.s3{left:14%;top:66%;animation-delay:2s;}
+.spark.s4{right:13%;top:24%;animation-delay:2.6s;}
+@keyframes spark{0%,100%{opacity:.2;transform:scale(.8);}50%{opacity:.9;transform:scale(1.35);}}
+.cake-actions{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+.act{padding:14px 34px;border-radius:100px;border:1px solid rgba(185,143,78,.5);
+  background:rgba(255,255,255,.6);color:var(--ink);font-size:12px;letter-spacing:.24em;
+  font-family:inherit;cursor:pointer;transition:all .4s ease;backdrop-filter:blur(6px);}
+.act:hover{background:rgba(224,179,164,.18);border-color:var(--gold);}
+.act:active{transform:scale(.97);}
+.wish-line{max-width:430px;margin:26px auto 0;font-size:13px;letter-spacing:.16em;line-height:2.3;
+  color:var(--ink-2);opacity:0;transform:translateY(12px);transition:all 1s ease .2s;}
+.wish-line.in{opacity:1;transform:none;}
+
+/* ========== 康乃馨 ========== */
+.carnation{padding:10vh 22px 12vh;text-align:center;background:#fffaf3;position:relative;overflow:hidden;}
+.bouquet{position:relative;width:min(78vw,330px);height:320px;margin:8px auto 0;}
+.bouquet .flower{position:absolute;bottom:0;width:84px;height:120px;color:#e6b7b2;
+  transform-origin:50% 100%;opacity:0;transform:scale(.55) translateY(16px);
+  transition:opacity .9s ease,transform .9s cubic-bezier(.2,.9,.3,1);}
+.bouquet .flower.in{opacity:1;transform:none;}
+.bouquet .flower:nth-child(2n){color:#dc9f99;}
+.bouquet .flower:nth-child(3n){color:#f0cdc7;}
+.bouquet .wrap{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);
+  width:112px;height:112px;border-radius:0 0 58px 58px;
+  background:linear-gradient(160deg,#f8e8d4,#eed6bb);
+  clip-path:polygon(0 0,100% 0,64% 100%,36% 100%);
+  box-shadow:0 18px 36px -24px rgba(58,45,38,.4);}
+.bouquet .ribbon{position:absolute;left:50%;bottom:50px;transform:translateX(-50%);
+  width:74px;height:15px;border-radius:8px;
+  background:linear-gradient(90deg,#d9a8a0,#efc9c3,#d9a8a0);
+  box-shadow:0 4px 10px -6px rgba(58,45,38,.28);}
+.carn-count{margin-top:20px;font-size:11px;letter-spacing:.2em;color:var(--ink-3);}
+.carn-count b{color:var(--gold);font-weight:400;}
+
+/* ========== 祝福卡 ========== */
+.wishes{padding:6vh 22px 13vh;background:#fffaf3;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:17px;
+  max-width:1080px;margin:0 auto;perspective:1000px;}
+.card{position:relative;padding:32px 26px 30px;min-height:214px;border-radius:4px;
+  background:linear-gradient(155deg,#fffdfa 0%,#fdf4ea 100%);
+  border:1px solid rgba(185,143,78,.18);
+  box-shadow:0 24px 56px -40px rgba(58,45,38,.45);
+  transform-style:preserve-3d;
+  transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s ease;overflow:hidden;}
+.card::after{content:"";position:absolute;inset:8px;border:1px solid rgba(185,143,78,.12);pointer-events:none;}
+.card .idx{display:block;font-size:10px;letter-spacing:.28em;color:var(--gold-2);margin-bottom:16px;}
+.card h3{font-size:clamp(16px,3.1vw,19px);font-weight:300;letter-spacing:.12em;line-height:1.95;}
+.card h3 b{font-weight:400;color:var(--gold);}
+.card p{margin-top:14px;font-size:12px;line-height:2;letter-spacing:.12em;color:var(--ink-3);}
+.card .carn{position:absolute;right:15px;bottom:13px;width:32px;height:44px;color:#e7bcb6;opacity:.5;}
+
+/* ========== 信 ========== */
+.letter{padding:11vh 22px 13vh;background:linear-gradient(180deg,#fffaf3,#fdf1e6 40%,#fff8ef);}
+.paper{max-width:620px;margin:0 auto;padding:48px clamp(22px,6vw,54px) 42px;
+  background:linear-gradient(#fffdf9,#fffbf3);
+  border:1px solid rgba(185,143,78,.2);
+  box-shadow:0 30px 70px -50px rgba(58,45,38,.5);position:relative;}
+.paper::before{content:"";position:absolute;inset:11px;border:1px solid rgba(185,143,78,.13);pointer-events:none;}
+.paper .to{font-size:13px;letter-spacing:.24em;color:var(--ink-3);margin-bottom:20px;}
+#letterText{font-size:clamp(14px,3.3vw,16px);line-height:2.4;letter-spacing:.1em;color:var(--ink);
+  white-space:pre-wrap;min-height:270px;}
+#letterText .cursor{color:var(--gold);animation:blink 1s steps(1) infinite;}
+@keyframes blink{50%{opacity:0;}}
+.paper .sign{margin-top:26px;text-align:right;font-size:13px;letter-spacing:.2em;color:var(--ink-2);
+  opacity:0;transition:opacity 1s ease .4s;}
+.paper .sign.in{opacity:1;}
+
+/* ========== 抽签 ========== */
+.fortune{padding:5vh 22px 12vh;text-align:center;background:#fffaf3;}
+.fortune-card{max-width:440px;margin:34px auto 0;padding:40px 30px 34px;border-radius:4px;
+  background:linear-gradient(160deg,#fffdfa,#fdf2e6);
+  border:1px solid rgba(185,143,78,.25);
+  box-shadow:0 26px 60px -46px rgba(58,45,38,.5);
+  transition:opacity .45s ease,transform .45s ease;}
+.fortune-card.swap{opacity:0;transform:translateY(10px);}
+.fortune-card .fc-label{font-size:10px;letter-spacing:.32em;color:var(--gold);margin-bottom:16px;}
+.fortune-card .fc-text{font-family:"Noto Serif SC",serif;font-size:clamp(17px,3.9vw,22px);
+  font-weight:300;letter-spacing:.14em;line-height:2;color:var(--ink);}
+.fortune-card .fc-sub{margin-top:15px;font-size:11px;letter-spacing:.12em;color:var(--ink-3);}
+
+/* ========== 生成贺卡 ========== */
+.maker{padding:6vh 22px 11vh;text-align:center;background:linear-gradient(180deg,#fffaf3,#fdf0e5);}
+.maker-note{margin-top:15px;font-size:10px;letter-spacing:.16em;color:var(--ink-3);}
+
+/* ========== 尾 ========== */
+footer{padding:9vh 24px 10vh;text-align:center;
+  background:linear-gradient(180deg,#fff8ef,#fbe8d9);border-top:1px solid rgba(185,143,78,.16);}
+footer .f-carn{width:50px;height:68px;margin:0 auto 16px;color:#e6b7b2;opacity:.75;}
+footer .f1{font-size:11px;letter-spacing:.32em;color:var(--ink-2);line-height:2.3;}
+footer .f2{font-size:clamp(19px,4.6vw,26px);font-weight:300;letter-spacing:.3em;color:var(--gold);margin:16px 0 10px;}
+footer .f3{font-size:10px;letter-spacing:.24em;color:var(--ink-3);}
+footer .copyright{margin-top:28px;padding-top:19px;border-top:1px solid rgba(185,143,78,.18);
+  font-size:10px;line-height:2;letter-spacing:.1em;color:#a99a8d;}
+footer .copyright strong{display:block;font-weight:400;color:var(--ink-3);letter-spacing:.16em;margin-bottom:6px;}
+</style>
+</head>
+<body data-inspector-id="html:23226890:5">
+
+<!-- 康乃馨图形 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" data-inspector-id="html:23226890:6">
+  <defs data-inspector-id="html:23226890:7">
+    <symbol id="carn" viewBox="0 0 120 170" data-inspector-id="html:23226890:8">
+      <path d="M60 92 C 58 116 63 142 60 166" stroke="currentColor" stroke-width="2.4" stroke-opacity=".55" fill="none" data-inspector-id="html:23226890:9"/>
+      <path d="M60 126 C 44 122 31 130 25 146 C 40 149 54 140 60 126Z" fill="currentColor" fill-opacity=".34" data-inspector-id="html:23226890:10"/>
+      <path d="M60 142 C 76 138 89 146 95 162 C 80 165 66 156 60 142Z" fill="currentColor" fill-opacity=".34" data-inspector-id="html:23226890:11"/>
+      <g fill="currentColor" fill-opacity=".9" data-inspector-id="html:23226890:12">
+        <ellipse cx="60" cy="34" rx="21" ry="12" data-inspector-id="html:23226890:13"/>
+        <ellipse cx="60" cy="34" rx="21" ry="12" transform="rotate(45 60 42)" data-inspector-id="html:23226890:14"/>
+        <ellipse cx="60" cy="34" rx="21" ry="12" transform="rotate(90 60 42)" data-inspector-id="html:23226890:15"/>
+        <ellipse cx="60" cy="34" rx="21" ry="12" transform="rotate(135 60 42)" data-inspector-id="html:23226890:16"/>
+        <ellipse cx="60" cy="34" rx="21" ry="12" transform="rotate(180 60 42)" data-inspector-id="html:23226890:17"/>
+        <ellipse cx="60" cy="34" rx="21" ry="12" transform="rotate(225 60 42)" data-inspector-id="html:23226890:18"/>
+        <ellipse cx="60" cy="34" rx="21" ry="12" transform="rotate(270 60 42)" data-inspector-id="html:23226890:19"/>
+        <ellipse cx="60" cy="34" rx="21" ry="12" transform="rotate(315 60 42)" data-inspector-id="html:23226890:20"/>
+      </g>
+      <g fill="currentColor" fill-opacity=".55" data-inspector-id="html:23226890:21">
+        <ellipse cx="60" cy="40" rx="14" ry="8" data-inspector-id="html:23226890:22"/>
+        <ellipse cx="60" cy="40" rx="14" ry="8" transform="rotate(40 60 44)" data-inspector-id="html:23226890:23"/>
+        <ellipse cx="60" cy="40" rx="14" ry="8" transform="rotate(80 60 44)" data-inspector-id="html:23226890:24"/>
+        <ellipse cx="60" cy="40" rx="14" ry="8" transform="rotate(120 60 44)" data-inspector-id="html:23226890:25"/>
+        <ellipse cx="60" cy="40" rx="14" ry="8" transform="rotate(160 60 44)" data-inspector-id="html:23226890:26"/>
+        <ellipse cx="60" cy="40" rx="14" ry="8" transform="rotate(200 60 44)" data-inspector-id="html:23226890:27"/>
+        <ellipse cx="60" cy="40" rx="14" ry="8" transform="rotate(240 60 44)" data-inspector-id="html:23226890:28"/>
+        <ellipse cx="60" cy="40" rx="14" ry="8" transform="rotate(280 60 44)" data-inspector-id="html:23226890:29"/>
+        <ellipse cx="60" cy="40" rx="14" ry="8" transform="rotate(320 60 44)" data-inspector-id="html:23226890:30"/>
+      </g>
+      <circle cx="60" cy="44" r="9" fill="currentColor" fill-opacity=".35" data-inspector-id="html:23226890:31"/>
+      <circle cx="60" cy="44" r="4.5" fill="#fff6ef" fill-opacity=".5" data-inspector-id="html:23226890:32"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div id="progress" data-inspector-id="html:23226890:33"></div>
+
+<!-- 开机 -->
+<div id="boot" data-inspector-id="html:23226890:34">
+  <div class="boot-inner" data-inspector-id="html:23226890:35">
+    <div class="bloom" data-inspector-id="html:23226890:36">
+      <div class="halo" data-inspector-id="html:23226890:37"></div>
+      <svg viewBox="0 0 200 200" data-inspector-id="html:23226890:38">
+        <circle cx="100" cy="100" r="24" data-inspector-id="html:23226890:39"/>
+        <circle cx="100" cy="100" r="46" opacity=".5" data-inspector-id="html:23226890:40"/>
+        <path d="M100 76 C 86 52, 90 30, 100 14 C 110 30, 114 52, 100 76" data-inspector-id="html:23226890:41"/>
+        <path d="M124 100 C 148 86, 170 90, 186 100 C 170 110, 148 114, 124 100" data-inspector-id="html:23226890:42"/>
+        <path d="M100 124 C 114 148, 110 170, 100 186 C 90 170, 86 148, 100 124" data-inspector-id="html:23226890:43"/>
+        <path d="M76 100 C 52 114, 30 110, 14 100 C 30 90, 52 86, 76 100" data-inspector-id="html:23226890:44"/>
+        <path d="M117 83 C 136 64, 154 56, 168 58 C 166 74, 154 92, 117 83" data-inspector-id="html:23226890:45"/>
+        <path d="M83 117 C 64 136, 46 144, 32 142 C 34 126, 46 108, 83 117" data-inspector-id="html:23226890:46"/>
+        <path d="M83 83 C 64 64, 46 56, 32 58 C 34 74, 46 92, 83 83" data-inspector-id="html:23226890:47"/>
+        <path d="M117 117 C 136 136, 154 144, 168 142 C 166 126, 154 108, 117 117" data-inspector-id="html:23226890:48"/>
+      </svg>
+    </div>
+    <div class="boot-kicker" data-inspector-id="html:23226890:49">今天，是属于妈妈的日子</div>
+    <div class="boot-name serif" data-inspector-id="html:23226890:50">妈 妈</div>
+    <div class="boot-sub" data-inspector-id="html:23226890:51">农历十月廿二 · 为您准备了一段小时光</div>
+    <button class="boot-btn" id="bootBtn" data-inspector-id="html:23226890:52">轻 触 · 花 开</button>
+    <button class="boot-mute" id="bootMute" data-inspector-id="html:23226890:53">静音进入</button>
+  </div>
+</div>
+
+<!-- 背景 -->
+<div class="bg" data-inspector-id="html:23226890:54">
+  <div class="orb orb1" data-inspector-id="html:23226890:55"></div>
+  <div class="orb orb2" data-inspector-id="html:23226890:56"></div>
+  <div class="orb orb3" data-inspector-id="html:23226890:57"></div>
+</div>
+<canvas id="petals" data-inspector-id="html:23226890:58"></canvas>
+<canvas id="confetti" data-inspector-id="html:23226890:59"></canvas>
+
+<!-- 下滑引导 -->
+<div id="scrollGuide" data-inspector-id="html:23226890:60">
+  <span data-inspector-id="html:23226890:61">往下滑，还有惊喜</span>
+  <div class="chev" data-inspector-id="html:23226890:62"><span data-inspector-id="html:23226890:63"></span><span data-inspector-id="html:23226890:64"></span><span data-inspector-id="html:23226890:65"></span></div>
+</div>
+
+<!-- 侧边工具 -->
+<div id="tools" data-inspector-id="html:23226890:66">
+  <button class="tool" id="btnFull" aria-label="全屏" data-inspector-id="html:23226890:67">
+    <svg viewBox="0 0 24 24" data-inspector-id="html:23226890:68"><path d="M4 9V4h5v2H6v3H4zm10-5h6v5h-2V6h-4V4zM4 15h2v3h4v2H4v-5zm14 0h2v5h-6v-2h4v-3z" data-inspector-id="html:23226890:69"/></svg>
+  </button>
+  <button class="tool" id="btnTop" aria-label="回到顶部" data-inspector-id="html:23226890:70">
+    <svg viewBox="0 0 24 24" data-inspector-id="html:23226890:71"><path d="M12 4l7 8h-5v8h-4v-8H5z" data-inspector-id="html:23226890:72"/></svg>
+  </button>
+</div>
+
+<!-- 音乐 -->
+<div id="player" data-inspector-id="html:23226890:73">
+  <div class="pl-disc" id="plDisc" data-inspector-id="html:23226890:74"></div>
+  <div class="pl-mid" data-inspector-id="html:23226890:75">
+    <div class="pl-name" id="plName" data-inspector-id="html:23226890:76">晨光</div>
+    <div class="pl-bars" id="plBars" data-inspector-id="html:23226890:77"><span data-inspector-id="html:23226890:78"></span><span data-inspector-id="html:23226890:79"></span><span data-inspector-id="html:23226890:80"></span><span data-inspector-id="html:23226890:81"></span><span data-inspector-id="html:23226890:82"></span></div>
+  </div>
+  <button class="pl-btn" id="btnPlay" aria-label="播放暂停" data-inspector-id="html:23226890:83">
+    <svg viewBox="0 0 24 24" id="playIcon" data-inspector-id="html:23226890:84"><path d="M8 5v14l11-7z" data-inspector-id="html:23226890:85"/></svg>
+  </button>
+  <button class="pl-btn" id="btnNext" aria-label="下一首" data-inspector-id="html:23226890:86">
+    <svg viewBox="0 0 24 24" data-inspector-id="html:23226890:87"><path d="M6 5l9 7-9 7V5zm10 0h2v14h-2V5z" data-inspector-id="html:23226890:88"/></svg>
+  </button>
+  <button class="pl-btn" id="btnMute" aria-label="静音" data-inspector-id="html:23226890:89">
+    <svg viewBox="0 0 24 24" id="volIcon" data-inspector-id="html:23226890:90"><path d="M4 9h3l4-4v14l-4-4H4z" data-inspector-id="html:23226890:91"/></svg>
+  </button>
+  <div class="pl-vol" data-inspector-id="html:23226890:92"><input type="range" id="volRange" min="0" max="100" value="60" aria-label="音量" data-inspector-id="html:23226890:93"></div>
+</div>
+
+<main data-inspector-id="html:23226890:94">
+  <!-- 首屏 -->
+  <section class="hero" data-inspector-id="html:23226890:95">
+    <div class="hero-frame" data-inspector-id="html:23226890:96"></div>
+    <div class="hero-carn l1" data-inspector-id="html:23226890:97"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:98"><use href="#carn" data-inspector-id="html:23226890:99"/></svg></div>
+    <div class="hero-carn l2" data-inspector-id="html:23226890:100"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:101"><use href="#carn" data-inspector-id="html:23226890:102"/></svg></div>
+    <div class="hero-carn l3" data-inspector-id="html:23226890:103"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:104"><use href="#carn" data-inspector-id="html:23226890:105"/></svg></div>
+
+    <div class="hero-kicker" data-inspector-id="html:23226890:106">致 妈 妈 · 一九八二 — 二〇二六</div>
+    <div class="hero-name" data-inspector-id="html:23226890:107">亲 爱 的 妈 妈</div>
+    <h1 class="hero-title serif" data-inspector-id="html:23226890:108">生日快乐</h1>
+    <div class="hero-rule" data-inspector-id="html:23226890:109"></div>
+    <p class="hero-sub" data-inspector-id="html:23226890:110">
+      农历 <b data-inspector-id="html:23226890:111">一九八二年十月廿二</b><br data-inspector-id="html:23226890:112">
+      谢谢您来到这个世界，也谢谢您一直在这里
+    </p>
+    <div class="hero-tags" data-inspector-id="html:23226890:113">
+      <span data-inspector-id="html:23226890:114">照片</span><span data-inspector-id="html:23226890:115">烛光</span><span data-inspector-id="html:23226890:116">家书</span><span data-inspector-id="html:23226890:117">康乃馨</span><span data-inspector-id="html:23226890:118">祝福签</span>
+    </div>
+    <button class="hero-down" onclick="document.getElementById('portrait').scrollIntoView({behavior:'smooth'})" data-inspector-id="html:23226890:119">
+      往下滑，先看看您 <span class="arrow" data-inspector-id="html:23226890:120">↓</span>
+    </button>
+  </section>
+
+  <!-- 相片 + 实时计时 -->
+  <section class="portrait-sec" id="portrait" data-inspector-id="html:23226890:121">
+    <div class="portrait-wrap" data-inspector-id="html:23226890:122">
+      <div class="frame-wrap reveal" data-inspector-id="html:23226890:123">
+        <div class="frame" data-inspector-id="html:23226890:124">
+          <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SB0ebxOpao4CZwxloVCcf8Mhngc" alt="妈妈在蔷薇花下" data-inspector-id="html:23226890:125">
+          <div class="frame-carn fc1" data-inspector-id="html:23226890:126"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:127"><use href="#carn" data-inspector-id="html:23226890:128"/></svg></div>
+          <div class="frame-carn fc2" data-inspector-id="html:23226890:129"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:130"><use href="#carn" data-inspector-id="html:23226890:131"/></svg></div>
+        </div>
+        <p class="caption" data-inspector-id="html:23226890:132">蔷薇花下 · 二〇二五年春</p>
+      </div>
+
+      <div class="portrait-copy reveal d1" data-inspector-id="html:23226890:133">
+        <div class="kicker" data-inspector-id="html:23226890:134">照 片</div>
+        <h2 class="serif" data-inspector-id="html:23226890:135">这张照片里的您，<br data-inspector-id="html:23226890:136">笑得正好。</h2>
+        <p class="quote" data-inspector-id="html:23226890:137">
+          花每年都会再开一次，<br data-inspector-id="html:23226890:138">
+          而您站在花下面的样子，<br data-inspector-id="html:23226890:139">
+          值得被好好留下来。
+        </p>
+
+        <div class="live-panel" data-inspector-id="html:23226890:140">
+          <div class="live-label" data-inspector-id="html:23226890:141"><span class="live-dot" data-inspector-id="html:23226890:142"></span><span data-inspector-id="html:23226890:143">实时 · 北京时间</span></div>
+          <p class="live-title" data-inspector-id="html:23226890:144">自一九八二年农历十月廿二起，<br data-inspector-id="html:23226890:145">您已陪伴这个世界</p>
+          <div class="live-grid" data-inspector-id="html:23226890:146">
+            <div class="live-cell" data-inspector-id="html:23226890:147"><div class="v" id="tYear" data-inspector-id="html:23226890:148">0</div><div class="k" data-inspector-id="html:23226890:149">年</div></div>
+            <div class="live-cell" data-inspector-id="html:23226890:150"><div class="v" id="tDay" data-inspector-id="html:23226890:151">0</div><div class="k" data-inspector-id="html:23226890:152">天</div></div>
+            <div class="live-cell" data-inspector-id="html:23226890:153"><div class="v" id="tHour" data-inspector-id="html:23226890:154">0</div><div class="k" data-inspector-id="html:23226890:155">时</div></div>
+            <div class="live-cell" data-inspector-id="html:23226890:156"><div class="v" id="tMin" data-inspector-id="html:23226890:157">0</div><div class="k" data-inspector-id="html:23226890:158">分</div></div>
+            <div class="live-cell" data-inspector-id="html:23226890:159"><div class="v" id="tSec" data-inspector-id="html:23226890:160">0</div><div class="k" data-inspector-id="html:23226890:161">秒</div></div>
+          </div>
+          <div class="bj-time" data-inspector-id="html:23226890:162">北京时间 <b id="bjClock" data-inspector-id="html:23226890:163">--:--:--</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数字 -->
+  <section class="stats" data-inspector-id="html:23226890:164">
+    <div class="head reveal" data-inspector-id="html:23226890:165">
+      <div class="kicker" data-inspector-id="html:23226890:166">时 光 的 刻 度</div>
+      <h2 class="serif" data-inspector-id="html:23226890:167">时间替您记着</h2>
+    </div>
+    <div class="stats-grid" data-inspector-id="html:23226890:168">
+      <div class="stat reveal" data-inspector-id="html:23226890:169">
+        <div class="num serif" data-inspector-id="html:23226890:170"><span id="ageNum" data-inspector-id="html:23226890:171">0</span><span class="unit" data-inspector-id="html:23226890:172">岁</span></div>
+        <div class="cap" data-inspector-id="html:23226890:173">第四十四个生日</div>
+      </div>
+      <div class="stat reveal d1" data-inspector-id="html:23226890:174">
+        <div class="num serif" data-inspector-id="html:23226890:175"><span id="dayNum" data-inspector-id="html:23226890:176">0</span><span class="unit" data-inspector-id="html:23226890:177">天</span></div>
+        <div class="cap" data-inspector-id="html:23226890:178">来到这个世界</div>
+      </div>
+      <div class="stat reveal d2" data-inspector-id="html:23226890:179">
+        <div class="num serif" data-inspector-id="html:23226890:180"><span data-inspector-id="html:23226890:181">四十四</span><span class="unit" data-inspector-id="html:23226890:182">年</span></div>
+        <div class="cap" data-inspector-id="html:23226890:183">一九八二 · 至今</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 生日蛋糕 -->
+  <section class="cake-sec" data-inspector-id="html:23226890:184">
+    <div class="head reveal" data-inspector-id="html:23226890:185">
+      <div class="kicker" data-inspector-id="html:23226890:186">生 日 蛋 糕</div>
+      <h2 class="serif" data-inspector-id="html:23226890:187">点一支蜡烛吧</h2>
+      <p data-inspector-id="html:23226890:188">三层奶油，几支细烛，许一个不着急的愿</p>
+    </div>
+
+    <div class="cake-stage reveal" id="cakeStage" data-inspector-id="html:23226890:189">
+      <div class="cake-glow" data-inspector-id="html:23226890:190"></div>
+      <div class="plate" data-inspector-id="html:23226890:191"></div>
+      <div class="tier bot" data-inspector-id="html:23226890:192"></div>
+      <div class="tier mid" data-inspector-id="html:23226890:193"></div>
+      <div class="tier top" data-inspector-id="html:23226890:194"></div>
+      <div class="cherry c1" data-inspector-id="html:23226890:195"></div>
+      <div class="cherry c2" data-inspector-id="html:23226890:196"></div>
+      <div class="cherry c3" data-inspector-id="html:23226890:197"></div>
+      <div class="cherry c4" data-inspector-id="html:23226890:198"></div>
+      <div class="topper" data-inspector-id="html:23226890:199">妈妈 · 四十四</div>
+      <div class="candles" data-inspector-id="html:23226890:200">
+        <div class="candle" data-inspector-id="html:23226890:201"><div class="fl" data-inspector-id="html:23226890:202"></div></div>
+        <div class="candle" data-inspector-id="html:23226890:203"><div class="fl" data-inspector-id="html:23226890:204"></div></div>
+        <div class="candle" data-inspector-id="html:23226890:205"><div class="fl" data-inspector-id="html:23226890:206"></div></div>
+        <div class="candle" data-inspector-id="html:23226890:207"><div class="fl" data-inspector-id="html:23226890:208"></div></div>
+      </div>
+      <div class="spark s1" data-inspector-id="html:23226890:209"></div>
+      <div class="spark s2" data-inspector-id="html:23226890:210"></div>
+      <div class="spark s3" data-inspector-id="html:23226890:211"></div>
+      <div class="spark s4" data-inspector-id="html:23226890:212"></div>
+    </div>
+
+    <div class="cake-actions" data-inspector-id="html:23226890:213">
+      <button class="act" id="lightBtn" data-inspector-id="html:23226890:214">点 亮 蜡 烛</button>
+    </div>
+    <p class="wish-line" id="wishLine" data-inspector-id="html:23226890:215">愿望不必说出口，<br data-inspector-id="html:23226890:216">风会替您带到该去的地方。</p>
+  </section>
+
+  <!-- 康乃馨 -->
+  <section class="carnation" data-inspector-id="html:23226890:217">
+    <div class="head reveal" data-inspector-id="html:23226890:218">
+      <div class="kicker" data-inspector-id="html:23226890:219">康 乃 馨</div>
+      <h2 class="serif" data-inspector-id="html:23226890:220">送您一束康乃馨</h2>
+      <p data-inspector-id="html:23226890:221">康乃馨的花语是：母亲的爱，温柔而长久。<br data-inspector-id="html:23226890:222">每轻触一次，就为您添一支。</p>
+    </div>
+
+    <div class="bouquet" id="bouquet" data-inspector-id="html:23226890:223">
+      <div class="flower" style="left:50%;bottom:104px;" data-inspector-id="html:23226890:224"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:225"><use href="#carn" data-inspector-id="html:23226890:226"/></svg></div>
+      <div class="flower" style="left:26%;bottom:86px;" data-inspector-id="html:23226890:227"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:228"><use href="#carn" data-inspector-id="html:23226890:229"/></svg></div>
+      <div class="flower" style="left:66%;bottom:78px;" data-inspector-id="html:23226890:230"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:231"><use href="#carn" data-inspector-id="html:23226890:232"/></svg></div>
+      <div class="flower" style="left:14%;bottom:52px;" data-inspector-id="html:23226890:233"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:234"><use href="#carn" data-inspector-id="html:23226890:235"/></svg></div>
+      <div class="flower" style="left:78%;bottom:44px;" data-inspector-id="html:23226890:236"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:237"><use href="#carn" data-inspector-id="html:23226890:238"/></svg></div>
+      <div class="flower" style="left:36%;bottom:40px;" data-inspector-id="html:23226890:239"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:240"><use href="#carn" data-inspector-id="html:23226890:241"/></svg></div>
+      <div class="flower" style="left:60%;bottom:26px;" data-inspector-id="html:23226890:242"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:243"><use href="#carn" data-inspector-id="html:23226890:244"/></svg></div>
+      <div class="wrap" data-inspector-id="html:23226890:245"></div>
+      <div class="ribbon" data-inspector-id="html:23226890:246"></div>
+    </div>
+
+    <div class="cake-actions" data-inspector-id="html:23226890:247">
+      <button class="act" id="giveBtn" data-inspector-id="html:23226890:248">送 一 支 康 乃 馨</button>
+    </div>
+    <div class="carn-count" data-inspector-id="html:23226890:249">已为您送出 <b id="carnCount" data-inspector-id="html:23226890:250">0</b> 支康乃馨</div>
+  </section>
+
+  <!-- 祝福卡 -->
+  <section class="wishes" data-inspector-id="html:23226890:251">
+    <div class="head reveal" data-inspector-id="html:23226890:252">
+      <div class="kicker" data-inspector-id="html:23226890:253">六 句 祝 福</div>
+      <h2 class="serif" data-inspector-id="html:23226890:254">写给您的六句话</h2>
+      <p data-inspector-id="html:23226890:255">不用都做到，先好好收着</p>
+    </div>
+    <div class="cards" data-inspector-id="html:23226890:256">
+      <article class="card reveal" data-inspector-id="html:23226890:257">
+        <span class="idx" data-inspector-id="html:23226890:258">之一</span>
+        <h3 class="serif" data-inspector-id="html:23226890:259">愿您<b data-inspector-id="html:23226890:260">身体康健</b><br data-inspector-id="html:23226890:261">每个清晨醒来，身上都不带一点疼</h3>
+        <p data-inspector-id="html:23226890:262">这是最贪心的一句，也是最真心的一句。</p>
+        <div class="carn" data-inspector-id="html:23226890:263"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:264"><use href="#carn" data-inspector-id="html:23226890:265"/></svg></div>
+      </article>
+      <article class="card reveal d1" data-inspector-id="html:23226890:266">
+        <span class="idx" data-inspector-id="html:23226890:267">之二</span>
+        <h3 class="serif" data-inspector-id="html:23226890:268">愿您<b data-inspector-id="html:23226890:269">少操点心</b><br data-inspector-id="html:23226890:270">把省下来的时间，留一点给自己</h3>
+        <p data-inspector-id="html:23226890:271">您总把好的先给别人，这次先留给自己。</p>
+        <div class="carn" data-inspector-id="html:23226890:272"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:273"><use href="#carn" data-inspector-id="html:23226890:274"/></svg></div>
+      </article>
+      <article class="card reveal d2" data-inspector-id="html:23226890:275">
+        <span class="idx" data-inspector-id="html:23226890:276">之三</span>
+        <h3 class="serif" data-inspector-id="html:23226890:277">愿您<b data-inspector-id="html:23226890:278">常欢喜</b><br data-inspector-id="html:23226890:279">想笑的时候，就痛痛快快笑出声</h3>
+        <p data-inspector-id="html:23226890:280">不必端着，不必忍着，笑声大一点也没关系。</p>
+        <div class="carn" data-inspector-id="html:23226890:281"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:282"><use href="#carn" data-inspector-id="html:23226890:283"/></svg></div>
+      </article>
+      <article class="card reveal" data-inspector-id="html:23226890:284">
+        <span class="idx" data-inspector-id="html:23226890:285">之四</span>
+        <h3 class="serif" data-inspector-id="html:23226890:286">愿您<b data-inspector-id="html:23226890:287">有人陪</b><br data-inspector-id="html:23226890:288">吃饭、散步，说些不相干的闲话</h3>
+        <p data-inspector-id="html:23226890:289">热闹不必大，只要身边一直有人。</p>
+        <div class="carn" data-inspector-id="html:23226890:290"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:291"><use href="#carn" data-inspector-id="html:23226890:292"/></svg></div>
+      </article>
+      <article class="card reveal d1" data-inspector-id="html:23226890:293">
+        <span class="idx" data-inspector-id="html:23226890:294">之五</span>
+        <h3 class="serif" data-inspector-id="html:23226890:295">愿您<b data-inspector-id="html:23226890:296">被岁月温柔</b><br data-inspector-id="html:23226890:297">皱纹里只长故事，不长辛苦</h3>
+        <p data-inspector-id="html:23226890:298">年纪往前走，日子往轻里过。</p>
+        <div class="carn" data-inspector-id="html:23226890:299"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:300"><use href="#carn" data-inspector-id="html:23226890:301"/></svg></div>
+      </article>
+      <article class="card reveal d2" data-inspector-id="html:23226890:302">
+        <span class="idx" data-inspector-id="html:23226890:303">之六</span>
+        <h3 class="serif" data-inspector-id="html:23226890:304">愿您<b data-inspector-id="html:23226890:305">一直有得选</b><br data-inspector-id="html:23226890:306">想去哪儿，就还能去哪儿</h3>
+        <p data-inspector-id="html:23226890:307">腿脚还利索，心还热着，路就还长着。</p>
+        <div class="carn" data-inspector-id="html:23226890:308"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:309"><use href="#carn" data-inspector-id="html:23226890:310"/></svg></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 信 -->
+  <section class="letter" data-inspector-id="html:23226890:311">
+    <div class="head reveal" data-inspector-id="html:23226890:312">
+      <div class="kicker" data-inspector-id="html:23226890:313">一 封 家 书</div>
+      <h2 class="serif" data-inspector-id="html:23226890:314">写给您的信</h2>
+    </div>
+    <div class="paper reveal" id="paper" data-inspector-id="html:23226890:315">
+      <div class="to" data-inspector-id="html:23226890:316">妈：</div>
+      <div id="letterText" data-inspector-id="html:23226890:317"></div>
+      <div class="sign serif" id="sign" data-inspector-id="html:23226890:318">—— 您的孩子</div>
+    </div>
+  </section>
+
+  <!-- 抽签 -->
+  <section class="fortune" data-inspector-id="html:23226890:319">
+    <div class="head reveal" data-inspector-id="html:23226890:320">
+      <div class="kicker" data-inspector-id="html:23226890:321">今 日 一 签</div>
+      <h2 class="serif" data-inspector-id="html:23226890:322">抽一张今天的祝福</h2>
+    </div>
+    <div class="fortune-card reveal" id="fortuneCard" data-inspector-id="html:23226890:323">
+      <div class="fc-label" data-inspector-id="html:23226890:324">今 日 祝 福</div>
+      <div class="fc-text" id="fcText" data-inspector-id="html:23226890:325">愿您今天，<br data-inspector-id="html:23226890:326">被温柔以待。</div>
+      <div class="fc-sub" id="fcSub" data-inspector-id="html:23226890:327">轻触下方，换一张</div>
+    </div>
+    <button class="act" id="drawBtn" style="margin-top:30px;" data-inspector-id="html:23226890:328">再 抽 一 张</button>
+  </section>
+
+  <!-- 生成贺卡 -->
+  <section class="maker" data-inspector-id="html:23226890:329">
+    <div class="head reveal" data-inspector-id="html:23226890:330">
+      <div class="kicker" data-inspector-id="html:23226890:331">留 个 念 想</div>
+      <h2 class="serif" data-inspector-id="html:23226890:332">把这张祝福存下来</h2>
+      <p data-inspector-id="html:23226890:333">生成一张祝福卡图片，可以直接发给她</p>
+    </div>
+    <button class="act reveal" id="saveBtn" data-inspector-id="html:23226890:334">生 成 祝 福 卡</button>
+    <p class="maker-note reveal" data-inspector-id="html:23226890:335">图片会下载到手机或电脑</p>
+  </section>
+</main>
+
+<footer data-inspector-id="html:23226890:336">
+  <div class="f-carn" data-inspector-id="html:23226890:337"><svg class="carn-svg" viewBox="0 0 120 170" data-inspector-id="html:23226890:338"><use href="#carn" data-inspector-id="html:23226890:339"/></svg></div>
+  <p class="f1" data-inspector-id="html:23226890:340">一九八二 · 农历十月廿二 · 二〇二六</p>
+  <p class="f2 serif" data-inspector-id="html:23226890:341">妈 妈，生 日 快 乐</p>
+  <p class="f3" data-inspector-id="html:23226890:342">用 心 制 作</p>
+  <div class="copyright" data-inspector-id="html:23226890:343">
+    <strong data-inspector-id="html:23226890:344">© 2026 妈妈生日纪念页</strong>
+    本页面为家人之间的私人祝福，保留所有心意，不作任何商业用途。<br data-inspector-id="html:23226890:345">
+    页面内音乐为实时生成，无第三方音源。
+  </div>
+</footer>
+
+<script>
+/* =========================================================
+   音乐
+   ========================================================= */
+var AC = null, master = null, analyser = null, freqData = null;
+var playing = false, muted = false, trackIdx = 0, step = 0, nextTime = 0, loopTimer = null;
+var volume = 0.6;
+
+var TRACKS = [
+  { name:'晨光', tempo:62, root:60, type:'sine',
+    pattern:[0,4,7,4,9,7,4,2, 0,4,9,12,9,7,4,2] },
+  { name:'花园', tempo:72, root:65, type:'triangle',
+    pattern:[0,3,7,10,7,3,0,5, 0,5,9,12,9,5,3,0] },
+  { name:'星河', tempo:52, root:69, type:'sine',
+    pattern:[0,3,7,3,10,7,3,5, 0,5,8,12,8,5,3,0] }
+];
+
+function initAudio(){
+  if(AC) return;
+  var Ctx = window.AudioContext || window.webkitAudioContext;
+  AC = new Ctx();
+  master = AC.createGain();
+  master.gain.value = 0;
+  analyser = AC.createAnalyser();
+  analyser.fftSize = 64;
+  freqData = new Uint8Array(analyser.frequencyBinCount);
+  master.connect(analyser);
+  analyser.connect(AC.destination);
+}
+function note(midi, t, dur, vol, type, detune){
+  var osc = AC.createOscillator(), g = AC.createGain();
+  osc.type = type || 'sine';
+  osc.frequency.value = 440 * Math.pow(2, (midi - 69) / 12);
+  if(detune) osc.detune.value = detune;
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.linearRampToValueAtTime(vol, t + 0.22);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  osc.connect(g); g.connect(master);
+  osc.start(t); osc.stop(t + dur + 0.08);
+}
+function schedule(){
+  var tr = TRACKS[trackIdx], beat = 60 / tr.tempo;
+  while(nextTime < AC.currentTime + 0.7){
+    var p = tr.pattern[step % tr.pattern.length];
+    var oct = (step % 16 >= 8) ? 12 : 0;
+    note(tr.root + p + oct, nextTime, 2.0, 0.075, tr.type, 6);
+    note(tr.root + p + oct + 12, nextTime + 0.02, 1.4, 0.022, 'sine', -4);
+    if(step % 8 === 0) note(tr.root - 12, nextTime, 3.4, 0.05, 'sine', 0);
+    nextTime += beat; step++;
+  }
+  loopTimer = setTimeout(schedule, 150);
+}
+function targetGain(){ return muted ? 0 : volume * 1.5; }
+function startMusic(){
+  initAudio();
+  if(AC.state === 'suspended') AC.resume();
+  if(playing) return;
+  playing = true;
+  nextTime = AC.currentTime + 0.12;
+  master.gain.cancelScheduledValues(AC.currentTime);
+  master.gain.setTargetAtTime(targetGain(), AC.currentTime, 0.4);
+  schedule();
+  updatePlayerUI();
+}
+function pauseMusic(){
+  if(!AC) return;
+  playing = false; clearTimeout(loopTimer);
+  master.gain.setTargetAtTime(0, AC.currentTime, 0.25);
+  updatePlayerUI();
+}
+function togglePlay(){ playing ? pauseMusic() : startMusic(); }
+function switchTrack(dir){
+  trackIdx = (trackIdx + dir + TRACKS.length) % TRACKS.length;
+  step = 0;
+  if(AC) nextTime = AC.currentTime + 0.1;
+  updatePlayerUI();
+}
+function toggleMute(){
+  muted = !muted;
+  if(AC && playing) master.gain.setTargetAtTime(targetGain(), AC.currentTime, 0.3);
+  updatePlayerUI();
+}
+
+var playIcon = document.getElementById('playIcon');
+var volIcon = document.getElementById('volIcon');
+var plName = document.getElementById('plName');
+var plDisc = document.getElementById('plDisc');
+
+function updatePlayerUI(){
+  plName.textContent = TRACKS[trackIdx].name;
+  playIcon.innerHTML = playing
+    ? '<path d="M7 5h3v14H7zM14 5h3v14h-3z"/>'
+    : '<path d="M8 5v14l11-7z"/>';
+  volIcon.innerHTML = muted
+    ? '<path d="M4 9h3l4-4v14l-4-4H4z"/><path d="M15 9l6 6M21 9l-6 6" stroke="currentColor" stroke-width="1.6" fill="none"/>'
+    : '<path d="M4 9h3l4-4v14l-4-4H4z"/><path d="M15 8.5a4.5 4.5 0 010 7" stroke="currentColor" stroke-width="1.6" fill="none"/>';
+  plDisc.classList.toggle('spin', playing);
+  document.getElementById('btnMute').classList.toggle('off', muted);
+  document.getElementById('player').classList.add('show');
+}
+
+var bars = document.querySelectorAll('#plBars span');
+(function drawBars(){
+  if(AC && analyser && playing){
+    analyser.getByteFrequencyData(freqData);
+    for(var i=0;i<bars.length;i++){
+      var v = freqData[i*2+1] || 0;
+      bars[i].style.height = (3 + v/255*8) + 'px';
+    }
+  } else {
+    for(var j=0;j<bars.length;j++) bars[j].style.height = '3px';
+  }
+  requestAnimationFrame(drawBars);
+})();
+
+document.getElementById('btnPlay').addEventListener('click', togglePlay);
+document.getElementById('btnNext').addEventListener('click', function(){ switchTrack(1); });
+document.getElementById('btnMute').addEventListener('click', toggleMute);
+document.getElementById('volRange').addEventListener('input', function(e){
+  volume = +e.target.value / 100;
+  if(AC && playing) master.gain.setTargetAtTime(targetGain(), AC.currentTime, 0.2);
+});
+
+/* =========================================================
+   开机 & 下滑引导
+   ========================================================= */
+var boot = document.getElementById('boot');
+var scrollGuide = document.getElementById('scrollGuide');
+var booted = false;
+function enter(withMusic){
+  if(booted) return;
+  booted = true;
+  boot.classList.add('hide');
+  setTimeout(function(){ boot.style.display = 'none'; }, 1050);
+  document.getElementById('player').classList.add('show');
+  document.getElementById('tools').classList.add('show');
+  if(withMusic){
+    try{ startMusic(); }catch(e){}
+  } else {
+    muted = true; initAudio(); updatePlayerUI();
+  }
+  confettiBurst(0.42);
+  setTimeout(bloomBouquet, 700);
+  setTimeout(function(){
+    if(window.scrollY < 80) scrollGuide.classList.add('show');
+  }, 900);
+}
+document.getElementById('bootBtn').addEventListener('click', function(){ enter(true); });
+document.getElementById('bootMute').addEventListener('click', function(){ enter(false); });
+
+window.addEventListener('scroll', function(){
+  var h = document.documentElement.scrollHeight - window.innerHeight;
+  var p = h > 0 ? (window.scrollY / h) * 100 : 0;
+  document.getElementById('progress').style.width = p + '%';
+
+  if(window.scrollY > 120){
+    scrollGuide.classList.add('hide');
+    scrollGuide.classList.remove('show');
+  }
+
+  var hc1 = document.querySelector('.hero-carn.l1');
+  var hc2 = document.querySelector('.hero-carn.l2');
+  if(hc1 && window.scrollY < window.innerHeight * 1.2){
+    hc1.style.transform = 'translateY(' + (window.scrollY * 0.28) + 'px) rotate(-14deg)';
+    hc2.style.transform = 'translateY(' + (-window.scrollY * 0.18) + 'px) rotate(140deg)';
+  }
+}, {passive:true});
+
+/* =========================================================
+   显现
+   ========================================================= */
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+  });
+},{threshold:.16, rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+/* =========================================================
+   数字
+   ========================================================= */
+function countTo(el, target, dur){
+  var start = null;
+  function tick(ts){
+    if(!start) start = ts;
+    var p = Math.min((ts - start) / dur, 1);
+    var eased = 1 - Math.pow(1 - p, 3);
+    var v = Math.round(target * eased);
+    el.textContent = v.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+    if(p < 1) requestAnimationFrame(tick);
+  }
+  requestAnimationFrame(tick);
+}
+var statsDone = false;
+var statsIO = new IntersectionObserver(function(e){
+  if(e[0].isIntersecting && !statsDone){
+    statsDone = true;
+    countTo(document.getElementById('ageNum'), 44, 1200);
+    var birth = new Date(1982, 11, 6);
+    var days = Math.floor((new Date() - birth) / 86400000);
+    countTo(document.getElementById('dayNum'), days, 1900);
+  }
+},{threshold:.4});
+statsIO.observe(document.querySelector('.stats'));
+
+/* =========================================================
+   实时计时（北京时间，公历 1982-12-06）
+   ========================================================= */
+(function(){
+  var eY = document.getElementById('tYear');
+  var eD = document.getElementById('tDay');
+  var eH = document.getElementById('tHour');
+  var eM = document.getElementById('tMin');
+  var eS = document.getElementById('tSec');
+  var clock = document.getElementById('bjClock');
+  var lastSec = -1;
+  function pad(n){ return n < 10 ? '0' + n : '' + n; }
+
+  function tick(){
+    var nowMs = Date.now();
+    var cst = new Date(nowMs + 8 * 3600000);
+
+    var y = cst.getUTCFullYear() - 1982;
+    var mo = cst.getUTCMonth(), da = cst.getUTCDate();
+    if(mo < 11 || (mo === 11 && da < 6)) y--;
+    if(y < 0) y = 0;
+
+    var anniv = Date.UTC(1982 + y, 11, 5, 16, 0, 0);
+    var rem = nowMs - anniv;
+    if(rem < 0){
+      y--;
+      anniv = Date.UTC(1982 + y, 11, 5, 16, 0, 0);
+      rem = nowMs - anniv;
+    }
+
+    var days = Math.floor(rem / 86400000);
+    var hours = Math.floor(rem / 3600000) % 24;
+    var mins = Math.floor(rem / 60000) % 60;
+    var secs = Math.floor(rem / 1000) % 60;
+
+    eY.textContent = y;
+    eD.textContent = days;
+    eH.textContent = pad(hours);
+    eM.textContent = pad(mins);
+    if(secs !== lastSec){
+      eS.textContent = pad(secs);
+      eS.parentNode.classList.remove('flash');
+      void eS.parentNode.offsetWidth;
+      eS.parentNode.classList.add('flash');
+      lastSec = secs;
+    }
+    clock.textContent = pad(cst.getUTCHours()) + ':' + pad(cst.getUTCMinutes()) + ':' + pad(cst.getUTCSeconds());
+    setTimeout(tick, 1000 - (nowMs % 1000));
+  }
+  tick();
+})();
+
+/* =========================================================
+   信
+   ========================================================= */
+var LETTER = "小时候总觉得您什么都会，\n长大以后才知道，您也会累，也会怕，\n也有想停下来歇一歇的时候。\n\n今天是您的生日。\n不用做谁的妈妈，就做您自己：\n想吃点什么就吃，想去哪儿走走就去，\n想睡到几点，就睡到几点。\n\n往后的日子，换我来照顾您。";
+var letterEl = document.getElementById('letterText');
+var typed = false;
+var letterIO = new IntersectionObserver(function(e){
+  if(e[0].isIntersecting && !typed){
+    typed = true;
+    var i = 0, speed = 55;
+    (function type(){
+      if(i <= LETTER.length){
+        letterEl.innerHTML = LETTER.slice(0, i) + '<span class="cursor">|</span>';
+        i++;
+        setTimeout(type, LETTER[i-1] === '\n' ? speed * 2 : speed);
+      } else {
+        letterEl.textContent = LETTER;
+        document.getElementById('sign').classList.add('in');
+      }
+    })();
+  }
+},{threshold:.3});
+letterIO.observe(document.getElementById('paper'));
+
+/* =========================================================
+   康乃馨
+   ========================================================= */
+var bouquet = document.getElementById('bouquet');
+var flowers = bouquet.querySelectorAll('.flower');
+var carnCount = 0;
+var carnEl = document.getElementById('carnCount');
+function bloomBouquet(){
+  for(var i=0;i<flowers.length;i++){
+    (function(f, i){
+      setTimeout(function(){ f.classList.add('in'); }, i * 150);
+    })(flowers[i], i);
+  }
+}
+var bouquetIO = new IntersectionObserver(function(e){
+  if(e[0].isIntersecting && booted){ bloomBouquet(); bouquetIO.disconnect(); }
+},{threshold:.35});
+bouquetIO.observe(bouquet);
+
+document.getElementById('giveBtn').addEventListener('click', function(){
+  carnCount++;
+  carnEl.textContent = carnCount;
+  var f = document.createElement('div');
+  f.className = 'flower in';
+  f.style.left = (8 + Math.random()*76) + '%';
+  f.style.bottom = (14 + Math.random()*96) + 'px';
+  f.style.width = (58 + Math.random()*30) + 'px';
+  f.style.height = (84 + Math.random()*42) + 'px';
+  f.style.color = ['#e6b7b2','#dc9f99','#f0cdc7','#d99a95'][Math.floor(Math.random()*4)];
+  f.style.transform = 'rotate(' + ((Math.random()-0.5)*34) + 'deg)';
+  f.innerHTML = '<svg class="carn-svg" viewBox="0 0 120 170"><use href="#carn"/></svg>';
+  bouquet.appendChild(f);
+  confettiBurst(0.6);
+});
+
+/* =========================================================
+   蛋糕烛光
+   ========================================================= */
+var cakeStage = document.getElementById('cakeStage');
+var wishLine = document.getElementById('wishLine');
+var lightBtn = document.getElementById('lightBtn');
+var lit = false;
+lightBtn.addEventListener('click', function(){
+  lit = !lit;
+  cakeStage.classList.toggle('lit', lit);
+  wishLine.classList.toggle('in', lit);
+  lightBtn.textContent = lit ? '吹 灭 烛 光' : '点 亮 蜡 烛';
+  if(lit) confettiBurst(0.5);
+});
+var cakeIO = new IntersectionObserver(function(e){
+  if(e[0].isIntersecting){
+    setTimeout(function(){ cakeStage.classList.add('lit'); lit = true; lightBtn.textContent = '吹 灭 烛 光'; wishLine.classList.add('in'); }, 900);
+    cakeIO.disconnect();
+  }
+},{threshold:.45});
+cakeIO.observe(cakeStage);
+
+/* =========================================================
+   祝福签
+   ========================================================= */
+var FORTUNES = [
+  "愿您今天，\n被温柔以待。",
+  "愿您吃到的每一口，\n都刚好合口味。",
+  "愿您今晚睡个好觉，\n梦里没有要操心的事。",
+  "愿您走在路上，\n风是暖的，光是软的。",
+  "愿您被人惦记，\n也被人好好照顾。",
+  "愿您笑起来的时候，\n还是年轻时的样子。",
+  "愿您偶尔任性一次，\n也没人说您不对。",
+  "愿您想去的地方，\n都有人陪您走一段。",
+  "愿您的辛苦，\n都有人看见。",
+  "愿往后每一年，\n都比上一年更轻一点。",
+  "愿您手里有余钱，\n心里有余闲。",
+  "愿您被这世界，\n一直好好待着。"
+];
+var lastFortune = -1;
+var fcText = document.getElementById('fcText');
+var fcSub = document.getElementById('fcSub');
+var fCard = document.getElementById('fortuneCard');
+function drawFortune(){
+  var i;
+  do { i = Math.floor(Math.random() * FORTUNES.length); } while(i === lastFortune && FORTUNES.length > 1);
+  lastFortune = i;
+  fCard.classList.add('swap');
+  setTimeout(function(){
+    fcText.innerHTML = FORTUNES[i].replace(/\n/g,'<br>');
+    fCard.classList.remove('swap');
+  }, 380);
+  fcSub.textContent = '第 ' + (i + 1) + ' 签 · 只属于今天';
+}
+document.getElementById('drawBtn').addEventListener('click', drawFortune);
+
+/* =========================================================
+   花瓣
+   ========================================================= */
+var pc = document.getElementById('petals'), pctx = pc.getContext('2d');
+var petals = [], PW, PH;
+function sizeP(){
+  PW = pc.width = window.innerWidth * devicePixelRatio;
+  PH = pc.height = window.innerHeight * devicePixelRatio;
+  pc.style.width = window.innerWidth + 'px';
+  pc.style.height = window.innerHeight + 'px';
+}
+sizeP(); window.addEventListener('resize', sizeP);
+function addPetal(x, y, burstMode){
+  return {
+    x: x, y: y,
+    r: (Math.random()*4+2.2) * devicePixelRatio,
+    vy: (Math.random()*0.5 + 0.15) * devicePixelRatio,
+    vx: (Math.random()-0.5) * 0.3 * devicePixelRatio,
+    rot: Math.random()*Math.PI*2,
+    vr: (Math.random()-0.5)*0.02,
+    a: Math.random()*0.35 + 0.12,
+    col: Math.random() > 0.5 ? '224,179,164' : '220,192,148',
+    life: 1, decay: burstMode ? 0.012 : 0
+  };
+}
+for(var pi=0; pi<34; pi++) petals.push(addPetal(Math.random()*PW, Math.random()*PH, false));
+(function petalLoop(){
+  pctx.clearRect(0,0,PW,PH);
+  for(var i=petals.length-1;i>=0;i--){
+    var p = petals[i];
+    p.y -= p.vy; p.x += p.vx; p.rot += p.vr;
+    if(p.decay){ p.life -= p.decay; if(p.life<=0){ petals.splice(i,1); continue; } }
+    if(!p.decay){
+      if(p.y < -12){ p.y = PH + 12; p.x = Math.random()*PW; }
+      if(p.x < -12) p.x = PW + 12;
+      if(p.x > PW + 12) p.x = -12;
+    }
+    pctx.save();
+    pctx.globalAlpha = p.a * p.life;
+    pctx.translate(p.x, p.y);
+    pctx.rotate(p.rot);
+    pctx.fillStyle = 'rgb(' + p.col + ')';
+    pctx.beginPath();
+    pctx.ellipse(0, 0, p.r * 1.5, p.r * 0.8, 0, 0, Math.PI*2);
+    pctx.fill();
+    pctx.restore();
+  }
+  requestAnimationFrame(petalLoop);
+})();
+document.addEventListener('pointerdown', function(e){
+  if(!booted) return;
+  for(var i=0;i<6;i++) petals.push(addPetal(e.clientX*devicePixelRatio, e.clientY*devicePixelRatio, true));
+});
+
+/* =========================================================
+   彩纸
+   ========================================================= */
+var cc = document.getElementById('confetti'), cctx = cc.getContext('2d');
+var pieces = [], CW, CH;
+var COLORS = ['#dcc094','#b98f4e','#e0b3a4','#a9b9a7','#fff1dd','#e8cbb0'];
+function sizeC(){
+  CW = cc.width = window.innerWidth * devicePixelRatio;
+  CH = cc.height = window.innerHeight * devicePixelRatio;
+  cc.style.width = window.innerWidth + 'px';
+  cc.style.height = window.innerHeight + 'px';
+}
+sizeC(); window.addEventListener('resize', sizeC);
+function confettiBurst(originY){
+  var cx = CW / 2, cy = CH * (originY || 0.6);
+  var n = window.innerWidth < 600 ? 70 : 110;
+  for(var i=0;i<n;i++){
+    var ang = Math.random()*Math.PI*2;
+    var sp = (Math.random()*7 + 2.5) * devicePixelRatio;
+    pieces.push({
+      x: cx + (Math.random()-0.5)*40, y: cy,
+      vx: Math.cos(ang)*sp, vy: Math.sin(ang)*sp - 4.5*devicePixelRatio,
+      w: (Math.random()*5+3)*devicePixelRatio, h: (Math.random()*8+4)*devicePixelRatio,
+      rot: Math.random()*Math.PI, vr: (Math.random()-0.5)*0.28,
+      col: COLORS[Math.floor(Math.random()*COLORS.length)], life: 1
+    });
+  }
+}
+(function confettiLoop(){
+  cctx.clearRect(0,0,CW,CH);
+  for(var i=pieces.length-1;i>=0;i--){
+    var p = pieces[i];
+    p.vy += 0.16 * devicePixelRatio; p.vx *= 0.99;
+    p.x += p.vx; p.y += p.vy; p.rot += p.vr; p.life -= 0.013;
+    if(p.life <= 0){ pieces.splice(i,1); continue; }
+    cctx.save();
+    cctx.globalAlpha = Math.max(p.life, 0);
+    cctx.translate(p.x, p.y);
+    cctx.rotate(p.rot);
+    cctx.fillStyle = p.col;
+    cctx.fillRect(-p.w/2, -p.h/2, p.w, p.h);
+    cctx.restore();
+  }
+  requestAnimationFrame(confettiLoop);
+})();
+
+/* =========================================================
+   工具
+   ========================================================= */
+document.getElementById('btnFull').addEventListener('click', function(){
+  if(!document.fullscreenElement){
+    if(document.documentElement.requestFullscreen) document.documentElement.requestFullscreen();
+  } else if(document.exitFullscreen){
+    document.exitFullscreen();
+  }
+});
+document.getElementById('btnTop').addEventListener('click', function(){
+  window.scrollTo({top:0, behavior:'smooth'});
+});
+
+/* =========================================================
+   生成祝福卡
+   ========================================================= */
+document.getElementById('saveBtn').addEventListener('click', function(){
+  var W = 1080, H = 1440;
+  var cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
+  var x = cv.getContext('2d');
+
+  var g = x.createLinearGradient(0, 0, W, H);
+  g.addColorStop(0, '#fffaf3');
+  g.addColorStop(.45, '#fdf1e5');
+  g.addColorStop(1, '#f8ddca');
+  x.fillStyle = g; x.fillRect(0, 0, W, H);
+
+  x.strokeStyle = 'rgba(185,143,78,.45)'; x.lineWidth = 2;
+  x.strokeRect(52, 52, W-104, H-104);
+  x.strokeStyle = 'rgba(185,143,78,.25)'; x.lineWidth = 1;
+  x.strokeRect(70, 70, W-140, H-140);
+
+  function carn(cx, cy, s, color, alpha){
+    x.save();
+    x.globalAlpha = alpha;
+    x.translate(cx, cy); x.scale(s, s);
+    x.strokeStyle = color; x.lineWidth = 4;
+    x.beginPath(); x.moveTo(0, 0); x.quadraticCurveTo(6, 40, 0, 78); x.stroke();
+    x.fillStyle = color;
+    for(var i=0;i<9;i++){
+      x.save(); x.rotate(i * Math.PI * 2 / 9);
+      x.beginPath(); x.ellipse(0, -22, 26, 14, 0, 0, Math.PI*2); x.fill();
+      x.restore();
+    }
+    x.globalAlpha = alpha * 0.5;
+    for(var j=0;j<7;j++){
+      x.save(); x.rotate(j * Math.PI * 2 / 7 + .4);
+      x.beginPath(); x.ellipse(0, -14, 15, 9, 0, 0, Math.PI*2); x.fill();
+      x.restore();
+    }
+    x.restore();
+  }
+  carn(150, 250, 1.15, '#e0b3a4', .55);
+  carn(930, 300, 1.35, '#e6b7b2', .45);
+  carn(120, 1180, 1.5, '#dc9f99', .38);
+  carn(940, 1150, 1.05, '#e6b7b2', .5);
+
+  x.textAlign = 'center';
+  x.fillStyle = '#b98f4e';
+  x.font = '26px "Noto Serif SC", serif';
+  x.fillText('致 妈 妈', W/2, 200);
+  x.font = '20px "Noto Serif SC", serif';
+  x.fillText('一九八二 — 二〇二六', W/2, 290);
+
+  x.fillStyle = '#3a2d26';
+  x.font = '300 96px "Noto Serif SC", "Songti SC", serif';
+  x.fillText('生日快乐', W/2, 440);
+
+  x.fillStyle = '#6b5a4e';
+  x.font = '30px "Noto Serif SC", "Songti SC", serif';
+  x.fillText('农历一九八二年十月廿二', W/2, 520);
+
+  x.strokeStyle = 'rgba(185,143,78,.5)';
+  x.beginPath(); x.moveTo(W/2-160, 580); x.lineTo(W/2+160, 580); x.stroke();
+
+  x.fillStyle = '#3a2d26';
+  x.font = '300 42px "Noto Serif SC", "Songti SC", serif';
+  x.fillText('愿您身体康健', W/2, 690);
+  x.fillText('愿您少操点心', W/2, 762);
+  x.fillText('愿您常欢喜', W/2, 834);
+  x.fillText('愿您有人陪', W/2, 906);
+
+  x.fillStyle = '#a08d7e';
+  x.font = '24px "Noto Serif SC", serif';
+  x.fillText('往后的日子，换我来照顾您。', W/2, 990);
+
+  x.fillStyle = '#b98f4e';
+  x.font = '300 34px "Noto Serif SC", "Songti SC", serif';
+  x.fillText('妈 妈，生 日 快 乐', W/2, 1100);
+
+  x.fillStyle = '#a99a8d';
+  x.font = '18px "Noto Sans SC", sans-serif';
+  x.fillText('用 心 制 作 · 二〇二六', W/2, 1300);
+
+  var url = cv.toDataURL('image/png');
+  var a = document.createElement('a');
+  a.href = url;
+  a.download = '妈妈生日祝福卡.png';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  confettiBurst(0.5);
+});
+
+/* 卡片轻跟随 */
+if(window.matchMedia('(hover:hover)').matches){
+  document.querySelectorAll('.card').forEach(function(card){
+    card.addEventListener('mousemove', function(e){
+      var r = card.getBoundingClientRect();
+      var rx = ((e.clientY - r.top) / r.height - 0.5) * -5;
+      var ry = ((e.clientX - r.left) / r.width - 0.5) * 7;
+      card.style.transform = 'translateY(-6px) rotateX(' + rx + 'deg) rotateY(' + ry + 'deg)';
+    });
+    card.addEventListener('mouseleave', function(){ card.style.transform = ''; });
+  });
+}
+
+document.addEventListener('visibilitychange', function(){
+  if(!AC) return;
+  if(document.hidden && playing) AC.suspend();
+  else if(!document.hidden && playing) AC.resume();
+});
+</script>
+</body>
+</html>
+<iframe id="miaoda-html-comment" src="https://comment.doubao.link/iframe" title="评论" allow="clipboard-write; clipboard-read" referrerpolicy="no-referrer" style="position:fixed;inset:0;width:100%;height:100%;border:0;background:transparent;z-index:2147482000;clip-path:inset(100%);color-scheme:light"></iframe>
